@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Test Training Programs API</title>
+</head>
+<body>
+    <h1>Testing Training Programs API</h1>
+    <div id="results"></div>
+
+    <script>
+        async function testTrainingAPI() {
+            const results = document.getElementById('results');
+
+            try {
+                console.log('🔄 Testing training programs API...');
+
+                const response = await fetch('http://localhost:8000/api/training-programs');
+                const data = await response.json();
+
+                console.log('📊 Raw API response:', data);
+                console.log('✅ API Response Analysis:', {
+                    success: data.success,
+                    hasPrograms: !!(data.programs),
+                    programsCount: data.programs ? data.programs.length : 0,
+                    responseKeys: Object.keys(data)
+                });
+
+                if (data.programs && data.programs.length > 0) {
+                    console.log('🌐 SUCCESS: Backend data available!');
+                    console.log('✅ Programs found:', data.programs.length);
+
+                    results.innerHTML = `
+                        <h2>✅ API Test Results: SUCCESS</h2>
+                        <p><strong>Success:</strong> ${data.success}</p>
+                        <p><strong>Programs Found:</strong> ${data.programs.length}</p>
+                        <p><strong>First Program:</strong> ${data.programs[0].title}</p>
+                        <p><strong>Response Structure:</strong> programs are at root level</p>
+                        <h3>🎯 Component Fix Required:</h3>
+                        <p>Component should access <code>response.programs</code> directly, not <code>response.data.programs</code></p>
+                    `;
+                } else {
+                    console.log('⚠️ No programs in response');
+                    results.innerHTML = '<h2>⚠️ API Test: No Programs Found</h2>';
+                }
+
+            } catch (error) {
+                console.error('❌ API test failed:', error);
+                results.innerHTML = `<h2>❌ API Test Failed</h2><p>Error: ${error.message}</p>`;
+            }
+        }
+
+        testTrainingAPI();
+    </script>
+</body>
+</html>

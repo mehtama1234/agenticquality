@@ -1,0 +1,60 @@
+{
+  "analysis_type": "Ultimate Enhanced + Refined",
+  "extraction_metadata": {
+    "methods_used": [
+      "pdfplumber",
+      "camelot_lattice",
+      "camelot_stream",
+      "tabula"
+    ],
+    "total_tables_found": 29,
+    "processing_time": 30.000028610229492,
+    "confidence_scores": {}
+  },
+  "total_tables_processed": 29,
+  "acceptance_criteria_extracted": [
+    {
+      "category": "Naturalness",
+      "issue": "Most prompts should have no awkward / unnatural phrasing",
+      "description": "",
+      "threshold_percentage": 70.0,
+      "measurement_type": "Num no issue / total",
+      "confidence": 0.8
+    },
+    {
+      "category": "Most prompts should have no incorrect grammar or orthography",
+      "issue": "",
+      "description": "",
+      "threshold_percentage": 70.0,
+      "measurement_type": "Num no issue / total",
+      "confidence": 0.8
+    },
+    {
+      "category": "Clarity",
+      "issue": "",
+      "description": "Prompt should have a clear intent and should not be lacking any details (such as a reference to missing context)",
+      "threshold_percentage": 95.0,
+      "measurement_type": "Num no issue / total",
+      "confidence": 0.8
+    },
+    {
+      "category": "does the prompt have natural grammar and orthography?",
+      "issue": "does the prompt have natural phrasing?",
+      "description": "Does the prompt include at least one example of each PII type listed?",
+      "threshold_percentage": 70,
+      "measurement_type": "",
+      "confidence": 0.8
+    },
+    {
+      "category": "2. Prompt and completion annotation phase 2.1 PRODUCTION ANNOTATION Prompts and completions should be annotated based on the main task guidelines: [BDT] [Vendor-facing Guidelines] Multilingual Guardrails Fake PII Collection (Lang-Agnostic) v1.0 Each row of data should receive 3 independent annotation passes, or 2 passes in cases where no adjudication is needed. Annotators should not confer with each other during the task. The vendor is encouraged to send annotation questions to AWS for clarification. AWS will provide the model-generated completions to be annotated before the beginning of the annotation phase of the project. 2.1.1 Span annotation format Requirements: 1. The start and end indices of the annotated spans should correspond to their start and end indices in the source text. 2. The source text should not be modified in any way by the tooling/UI (for example, to strip white space, etc.) 3. Each span has four keys: pii_start, pii_end, pii_text, and pii_type 4. The start and end indices (pii_start and pii_end) should be zero-indexed and upper-bound exclusive. In other words, these indices should retrieve the intended text if used to slice into the source text with Python.",
+      "issue": "",
+      "description": "",
+      "threshold_percentage": 95,
+      "measurement_type": "",
+      "confidence": 0.8
+    }
+  ],
+  "batch_specifications": [],
+  "completeness_score": 75.0,
+  "sophistication_level": "12/10 - Enterprise Grade"
+}

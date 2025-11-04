@@ -1,0 +1,30 @@
+{
+  "timestamp": "2025-10-12T23:35:17.811Z",
+  "tests": [
+    {
+      "name": "Quality Rubrics AI Intelligence",
+      "screenshot": "dspy-quality-rubrics.png",
+      "description": "Quality rubrics builder with embedded AI quality intelligence panel showing validation agents and suggestions"
+    },
+    {
+      "name": "Platform Design AI Intelligence",
+      "screenshot": "dspy-platform-design.png",
+      "description": "Platform design builder with embedded AI design intelligence showing interface analysis and design metrics"
+    },
+    {
+      "name": "Workflow AI Process Intelligence",
+      "screenshot": "dspy-workflow-builder.png",
+      "description": "Workflow builder with embedded AI process intelligence showing step optimization and automation potential"
+    },
+    {
+      "name": "AI Agents Smart Recommendations",
+      "screenshot": "dspy-ai-agents.png",
+      "description": "AI agents builder with embedded smart agent recommendations showing detection reasoning and performance predictions"
+    },
+    {
+      "name": "Color Scheme Compliance",
+      "passed": true,
+      "description": "Verification that all AI intelligence panels use only purple, gray, and white colors"
+    }
+  ]
+}

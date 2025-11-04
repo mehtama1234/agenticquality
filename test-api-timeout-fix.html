@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>API Timeout Fix Verification</title>
+</head>
+<body>
+    <h1>API Timeout Fix Test</h1>
+    <div id="results"></div>
+    <button onclick="testAllAPIs()">Test All APIs</button>
+
+    <script>
+        // Test the timeout fix for main API endpoints
+        async function testAPI(name, url) {
+            const startTime = Date.now();
+            try {
+                console.log(`🔄 Testing ${name}...`);
+
+                const controller = new AbortController();
+                const timeoutId = setTimeout(() => controller.abort(), 30000);
+
+                const response = await fetch(url, {
+                    signal: controller.signal
+                });
+
+                clearTimeout(timeoutId);
+                const duration = Date.now() - startTime;
+
+                if (response.ok) {
+                    const data = await response.json();
+                    console.log(`✅ ${name} - SUCCESS (${duration}ms)`);
+                    return { success: true, duration, name };
+                } else {
+                    console.log(`⚠️ ${name} - HTTP Error: ${response.status} (${duration}ms)`);
+                    return { success: false, duration, name, error: `HTTP ${response.status}` };
+                }
+            } catch (error) {
+                const duration = Date.now() - startTime;
+                if (error.name === 'AbortError') {
+                    console.log(`❌ ${name} - TIMEOUT after ${duration}ms`);
+                    return { success: false, duration, name, error: 'TIMEOUT' };
+                } else {
+                    console.log(`❌ ${name} - ERROR: ${error.message} (${duration}ms)`);
+                    return { success: false, duration, name, error: error.message };
+                }
+            }
+        }
+
+        async function testAllAPIs() {
+            const results = document.getElementById('results');
+            results.innerHTML = '<h2>Testing APIs with 30s timeout...</h2>';
+
+            const apiTests = [
+                { name: 'Overview', url: 'http://localhost:8000/api/overview' },
+                { name: 'Quiz', url: 'http://localhost:8000/api/quiz' },
+                { name: 'Training Programs', url: 'http://localhost:8000/api/training-programs' },
+                { name: 'Quality Rubrics', url: 'http://localhost:8000/api/quality-rubrics' },
+                { name: 'Annotation Readiness', url: 'http://localhost:8000/api/annotation-readiness' },
+                { name: 'Extractions', url: 'http://localhost:8000/api/extractions' }
+            ];
+
+            const testResults = [];
+
+            // Test APIs in parallel to simulate concurrent requests
+            console.log('🚀 Starting parallel API tests...');
+            const promises = apiTests.map(test => testAPI(test.name, test.url));
+            const allResults = await Promise.allSettled(promises);
+
+            let html = '<h2>API Test Results:</h2><ul>';
+
+            allResults.forEach((result, index) => {
+                const testName = apiTests[index].name;
+                if (result.status === 'fulfilled') {
+                    const res = result.value;
+                    const status = res.success ? '✅' : '❌';
+                    const color = res.success ? 'green' : 'red';
+                    html += `<li><span style="color: ${color}">${status} ${res.name}: ${res.success ? 'SUCCESS' : res.error} (${res.duration}ms)</span></li>`;
+                    testResults.push(res);
+                } else {
+                    html += `<li><span style="color: red">❌ ${testName}: Promise rejected</span></li>`;
+                }
+            });
+
+            html += '</ul>';
+
+            const successCount = testResults.filter(r => r.success).length;
+            const successRate = Math.round((successCount / testResults.length) * 100);
+
+            html += `<h3>Summary:</h3>`;
+            html += `<p>Success Rate: ${successRate}% (${successCount}/${testResults.length})</p>`;
+
+            if (successRate >= 80) {
+                html += `<p style="color: green">🎉 <strong>TIMEOUT FIXES WORKING!</strong> Most APIs responding successfully.</p>`;
+            } else {
+                html += `<p style="color: orange">⚠️ <strong>Some APIs still having issues.</strong> Timeout fixes partially working.</p>`;
+            }
+
+            results.innerHTML = html;
+
+            console.log(`📊 Final Results: ${successRate}% success rate`);
+        }
+
+        // Auto-run test on load
+        testAllAPIs();
+    </script>
+</body>
+</html>

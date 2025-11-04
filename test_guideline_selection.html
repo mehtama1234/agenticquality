@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guideline Selection Test</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        select { padding: 10px; width: 100%; margin: 10px 0; }
+        .guideline-info { margin: 20px 0; padding: 15px; border: 1px solid #ccc; border-radius: 5px; background: #f9f9f9; }
+        .loading { color: #666; }
+        .error { color: red; }
+        .success { color: green; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎯 Guideline Selection Test</h1>
+        <p>Test the backend GEPA API integration for guideline selection</p>
+
+        <div>
+            <h3>Available Guidelines:</h3>
+            <select id="guidelineSelect">
+                <option value="">Loading guidelines...</option>
+            </select>
+        </div>
+
+        <div id="guidelineInfo" class="guideline-info" style="display: none;">
+            <h3>Selected Guideline Data:</h3>
+            <div id="guidelineDetails"></div>
+        </div>
+
+        <div id="status" class="loading">Loading available guidelines...</div>
+    </div>
+
+    <script>
+        const API_BASE = 'http://localhost:8000/api/v1/guidelines';
+        const statusDiv = document.getElementById('status');
+        const selectElement = document.getElementById('guidelineSelect');
+        const infoDiv = document.getElementById('guidelineInfo');
+        const detailsDiv = document.getElementById('guidelineDetails');
+
+        // Fetch available guidelines
+        async function loadGuidelines() {
+            try {
+                const response = await fetch(`${API_BASE}/available`);
+                if (!response.ok) throw new Error(`HTTP ${response.status}`);
+
+                const data = await response.json();
+                populateSelect(data.available_guidelines);
+                statusDiv.textContent = `✅ Loaded ${data.total_count} guidelines successfully`;
+                statusDiv.className = 'success';
+            } catch (error) {
+                statusDiv.textContent = `❌ Error loading guidelines: ${error.message}`;
+                statusDiv.className = 'error';
+            }
+        }
+
+        // Populate the select dropdown
+        function populateSelect(guidelines) {
+            selectElement.innerHTML = '<option value="">Select a guideline...</option>';
+
+            guidelines.forEach(guideline => {
+                const option = document.createElement('option');
+                option.value = guideline.id;
+                option.textContent = `${guideline.name} (${guideline.domain})`;
+                selectElement.appendChild(option);
+            });
+        }
+
+        // Load guideline data when selected
+        async function loadGuidelineData(guidelineId) {
+            if (!guidelineId) {
+                infoDiv.style.display = 'none';
+                return;
+            }
+
+            try {
+                statusDiv.textContent = `🔄 Loading data for ${guidelineId}...`;
+                statusDiv.className = 'loading';
+
+                const response = await fetch(`${API_BASE}/${guidelineId}/data`);
+                if (!response.ok) throw new Error(`HTTP ${response.status}`);
+
+                const data = await response.json();
+                displayGuidelineData(data);
+
+                statusDiv.textContent = `✅ Loaded data for: ${data.guideline_name}`;
+                statusDiv.className = 'success';
+            } catch (error) {
+                statusDiv.textContent = `❌ Error loading guideline data: ${error.message}`;
+                statusDiv.className = 'error';
+                infoDiv.style.display = 'none';
+            }
+        }
+
+        // Display guideline data
+        function displayGuidelineData(data) {
+            const frontendData = data.frontend_data;
+
+            detailsDiv.innerHTML = `
+                <h4>${data.guideline_name}</h4>
+                <p><strong>Domain:</strong> ${data.domain}</p>
+                <p><strong>Processing Time:</strong> ${(data.metadata.processing_time * 1000).toFixed(2)}ms</p>
+                <p><strong>GEPA Enhanced:</strong> ${data.metadata.gepa_enhanced ? '✅ Yes' : '❌ No'}</p>
+
+                <h5>Components:</h5>
+                <ul>
+                    <li><strong>Requirements:</strong> ${frontendData.requirements?.length || 0}</li>
+                    <li><strong>AI Agents:</strong> ${frontendData.ai_agents?.length || 0}</li>
+                    <li><strong>Quality Rubrics:</strong> ${frontendData.quality_rubrics?.length || 0}</li>
+                    <li><strong>Annotation Interfaces:</strong> ${frontendData.annotation_interfaces?.length || 0}</li>
+                </ul>
+
+                ${frontendData.requirements?.length > 0 ? `
+                    <h5>Sample Requirements:</h5>
+                    <ul>
+                        ${frontendData.requirements.slice(0, 3).map(req =>
+                            `<li><strong>${req.category}:</strong> ${req.text} (${(req.confidence * 100).toFixed(1)}%)</li>`
+                        ).join('')}
+                    </ul>
+                ` : ''}
+
+                ${frontendData.ai_agents?.length > 0 ? `
+                    <h5>Sample AI Agents:</h5>
+                    <ul>
+                        ${frontendData.ai_agents.slice(0, 3).map(agent =>
+                            `<li><strong>${agent.name}:</strong> ${agent.capability} (${(agent.confidence * 100).toFixed(1)}%)</li>`
+                        ).join('')}
+                    </ul>
+                ` : ''}
+            `;
+
+            infoDiv.style.display = 'block';
+        }
+
+        // Event listeners
+        selectElement.addEventListener('change', (e) => {
+            loadGuidelineData(e.target.value);
+        });
+
+        // Load guidelines on page load
+        loadGuidelines();
+    </script>
+</body>
+</html>
