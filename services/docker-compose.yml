@@ -1,0 +1,126 @@
+version: '3.8'
+
+services:
+  # Database
+  postgres:
+    image: postgres:15
+    environment:
+      POSTGRES_DB: agentic_quality
+      POSTGRES_USER: user
+      POSTGRES_PASSWORD: pass
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U user -d agentic_quality"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  # Redis for caching (optional)
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  # Skill Registry Service (Foundation)
+  skill-registry:
+    build: ./skill-registry
+    ports:
+      - "8001:8001"
+    environment:
+      - DATABASE_URL=postgresql://user:pass@postgres:5432/agentic_quality
+      - REDIS_URL=redis://redis:6379
+      - ENVIRONMENT=development
+    depends_on:
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8001/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+    restart: unless-stopped
+    volumes:
+      - ./shared:/app/shared
+
+  # Router MoE Service (Core Intelligence)
+  router-moe:
+    build: ./router-moe
+    ports:
+      - "8002:8002"
+    environment:
+      - DATABASE_URL=postgresql://user:pass@postgres:5432/agentic_quality
+      - SKILL_REGISTRY_URL=http://skill-registry:8001
+      - ENVIRONMENT=development
+    depends_on:
+      postgres:
+        condition: service_healthy
+      skill-registry:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8002/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+    restart: unless-stopped
+    volumes:
+      - ./shared:/app/shared
+
+  # Quality Aggregator Service
+  quality-aggregator:
+    build: ./quality-aggregator
+    ports:
+      - "8003:8003"
+    environment:
+      - DATABASE_URL=postgresql://user:pass@postgres:5432/agentic_quality
+      - ENVIRONMENT=development
+    depends_on:
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8003/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+    restart: unless-stopped
+    volumes:
+      - ./shared:/app/shared
+
+  # Guideline Extraction Service (Future)
+  # guideline-extraction:
+  #   build: ./guideline-extraction
+  #   ports:
+  #     - "8004:8004"
+  #   environment:
+  #     - DATABASE_URL=postgresql://user:pass@postgres:5432/agentic_quality
+  #   depends_on:
+  #     - postgres
+  #   volumes:
+  #     - ./shared:/app/shared
+
+  # API Gateway (Optional - for unified API access)
+  nginx:
+    image: nginx:alpine
+    ports:
+      - "8000:80"
+    volumes:
+      - ./nginx.conf:/etc/nginx/nginx.conf
+    depends_on:
+      - skill-registry
+      - router-moe
+      - quality-aggregator
+    restart: unless-stopped
+
+volumes:
+  postgres_data:
+
+networks:
+  default:
+    name: agentic_quality_network

@@ -1,0 +1,1273 @@
+{
+  "batch_info": {
+    "batch_number": 4,
+    "guideline_count": 20,
+    "element_count": 59,
+    "domains_covered": [
+      "legal_technology",
+      "logistics_optimization",
+      "environmental_monitoring",
+      "sports_analytics",
+      "cybersecurity",
+      "construction_safety",
+      "space_technology",
+      "computer_vision_retail",
+      "autonomous_vehicles",
+      "scientific_research",
+      "precision_agriculture",
+      "social_media_moderation",
+      "food_safety",
+      "healthcare_imaging",
+      "robotics_manufacturing",
+      "educational_technology",
+      "financial_trading",
+      "energy_optimization",
+      "voice_assistants",
+      "gaming_ai"
+    ],
+    "avg_complexity": 0.8699999999999999,
+    "analysis_date": "2025-09-04T10:50:23.260438"
+  },
+  "extracted_elements": [
+    {
+      "id": "AV-LIDAR-001-QR-001",
+      "category": "Quality Requirements",
+      "subcategory": "Performance Standards",
+      "description": "QUALITY REQUIREMENTS\n                - Point cloud density: minimum 100,000 points per frame\n                - Annotation accuracy: 95% for vehicles, 92% for pedestrians, 88% for cyclists\n                - 3D bounding box precision: within 10cm for vehicles, 5cm for pedestrians\n                - Temporal consistency: object tracking across 30 consecutive frames\n                \n                2.",
+      "importance_score": 0.95,
+      "complexity_score": 0.92,
+      "implementation_effort": "Medium",
+      "business_impact": "High - Direct quality impact",
+      "ai_agent_requirement": "Quality Assessment Agent needed",
+      "confidence_level": 0.92,
+      "guideline_reference": "Autonomous Vehicle LiDAR Point Cloud Annotation Guidelines - Section Quality",
+      "domain": "autonomous_vehicles"
+    },
+    {
+      "id": "AV-LIDAR-001-AI-002",
+      "category": "AI Agent Requirements",
+      "subcategory": "Intelligent Automation",
+      "description": "CLASSIFICATION TAXONOMY\n                - Vehicle types: car, truck, bus, motorcycle, bicycle\n                - Road users: pedestrian, cyclist, skateboarder, wheelchair\n                - Infrastructure: traffic_light, sign, barrier, cone, pole\n                - Road surface: drivable, sidewalk, grass, building\n                \n                4.",
+      "importance_score": 0.93,
+      "complexity_score": 1.0120000000000002,
+      "implementation_effort": "Very High",
+      "business_impact": "Very High - Core capability",
+      "ai_agent_requirement": "Specialized domain agent required",
+      "confidence_level": 0.91,
+      "guideline_reference": "Autonomous Vehicle LiDAR Point Cloud Annotation Guidelines - AI Requirements",
+      "domain": "autonomous_vehicles"
+    },
+    {
+      "id": "AV-LIDAR-001-AI-003",
+      "category": "AI Agent Requirements",
+      "subcategory": "Intelligent Automation",
+      "description": "EDGE CASES & EXCEPTIONS\n                - Occluded objects (>50% hidden): flag for expert review\n                - Weather conditions: rain, fog, snow affecting point density\n                - Sensor failures: missing data regions, noise artifacts\n                - Unusual scenarios: construction zones, emergency vehicles\n                \n                5.",
+      "importance_score": 0.93,
+      "complexity_score": 1.0120000000000002,
+      "implementation_effort": "Very High",
+      "business_impact": "Very High - Core capability",
+      "ai_agent_requirement": "Specialized domain agent required",
+      "confidence_level": 0.91,
+      "guideline_reference": "Autonomous Vehicle LiDAR Point Cloud Annotation Guidelines - AI Requirements",
+      "domain": "autonomous_vehicles"
+    },
+    {
+      "id": "AV-LIDAR-001-COMP-004",
+      "category": "Compliance & Constraints",
+      "subcategory": "Regulatory Requirements",
+      "description": "High-complexity domain requiring specialized compliance measures and expert oversight for autonomous_vehicles",
+      "importance_score": 0.97,
+      "complexity_score": 0.92,
+      "implementation_effort": "Very High",
+      "business_impact": "Critical - Regulatory compliance",
+      "ai_agent_requirement": "Compliance Monitoring Agent required",
+      "confidence_level": 0.94,
+      "guideline_reference": "Autonomous Vehicle LiDAR Point Cloud Annotation Guidelines - Compliance Requirements",
+      "domain": "autonomous_vehicles"
+    },
+    {
+      "id": "ROBOT-QC-001-QR-001",
+      "category": "Quality Requirements",
+      "subcategory": "Performance Standards",
+      "description": "QUALITY REQUIREMENTS\n                - Defect detection accuracy: 99.",
+      "importance_score": 0.95,
+      "complexity_score": 0.87,
+      "implementation_effort": "Medium",
+      "business_impact": "High - Direct quality impact",
+      "ai_agent_requirement": "Quality Assessment Agent needed",
+      "confidence_level": 0.92,
+      "guideline_reference": "Robotics Manufacturing Quality Control Vision Guidelines - Section Quality",
+      "domain": "robotics_manufacturing"
+    },
+    {
+      "id": "ROBOT-QC-001-QR-002",
+      "category": "Quality Requirements",
+      "subcategory": "Performance Standards",
+      "description": "5% (precision and recall)\n                - False positive rate: <0.",
+      "importance_score": 0.95,
+      "complexity_score": 0.87,
+      "implementation_effort": "Medium",
+      "business_impact": "High - Direct quality impact",
+      "ai_agent_requirement": "Quality Assessment Agent needed",
+      "confidence_level": 0.92,
+      "guideline_reference": "Robotics Manufacturing Quality Control Vision Guidelines - Section Quality",
+      "domain": "robotics_manufacturing"
+    },
+    {
+      "id": "ROBOT-QC-001-QR-003",
+      "category": "Quality Requirements",
+      "subcategory": "Performance Standards",
+      "description": "1% (minimize production disruption)\n                - Processing time: <500ms per component inspection\n                - Component measurement precision: ±0.",
+      "importance_score": 0.95,
+      "complexity_score": 0.87,
+      "implementation_effort": "Medium",
+      "business_impact": "High - Direct quality impact",
+      "ai_agent_requirement": "Quality Assessment Agent needed",
+      "confidence_level": 0.92,
+      "guideline_reference": "Robotics Manufacturing Quality Control Vision Guidelines - Section Quality",
+      "domain": "robotics_manufacturing"
+    },
+    {
+      "id": "ROBOT-QC-001-AI-004",
+      "category": "AI Agent Requirements",
+      "subcategory": "Intelligent Automation",
+      "description": "Automated Quality Control Vision System for Manufacturing Robotics\n                \n                1.",
+      "importance_score": 0.93,
+      "complexity_score": 0.9570000000000001,
+      "implementation_effort": "Very High",
+      "business_impact": "Very High - Core capability",
+      "ai_agent_requirement": "Specialized domain agent required",
+      "confidence_level": 0.91,
+      "guideline_reference": "Robotics Manufacturing Quality Control Vision Guidelines - AI Requirements",
+      "domain": "robotics_manufacturing"
+    },
+    {
+      "id": "ROBOT-QC-001-AI-005",
+      "category": "AI Agent Requirements",
+      "subcategory": "Intelligent Automation",
+      "description": "WORKFLOW STEPS\n                - Component positioning and lighting setup (automated, 2 seconds)\n                - Multi-angle image capture (6 cameras, 1 second total)\n                - Automated defect detection using trained models (200ms)\n                - Dimensional measurement and comparison to specifications (100ms)\n                - Human inspector review for flagged items (30-60 seconds when triggered)\n                - Accept/reject decision and robotic sorting (3 seconds)\n                \n                3.",
+      "importance_score": 0.93,
+      "complexity_score": 0.9570000000000001,
+      "implementation_effort": "Very High",
+      "business_impact": "Very High - Core capability",
+      "ai_agent_requirement": "Specialized domain agent required",
+      "confidence_level": 0.91,
+      "guideline_reference": "Robotics Manufacturing Quality Control Vision Guidelines - AI Requirements",
+      "domain": "robotics_manufacturing"
+    },
+    {
+      "id": "VOICE-NLU-001-QR-001",
+      "category": "Quality Requirements",
+      "subcategory": "Performance Standards",
+      "description": "QUALITY REQUIREMENTS\n                - Intent classification accuracy: 95% for English, 92% for Spanish/French, 88% for others\n                - Entity extraction precision: 93% for names, dates, locations\n                - Response latency: <300ms for intent classification\n                - Cross-language consistency: same intent should trigger same actions\n                \n                2.",
+      "importance_score": 0.95,
+      "complexity_score": 0.89,
+      "implementation_effort": "Medium",
+      "business_impact": "High - Direct quality impact",
+      "ai_agent_requirement": "Quality Assessment Agent needed",
+      "confidence_level": 0.92,
+      "guideline_reference": "Multi-Language Voice Assistant Intent Recognition Guidelines - Section Quality",
+      "domain": "voice_assistants"
+    },
+    {
+      "id": "VOICE-NLU-001-AI-002",
+      "category": "AI Agent Requirements",
+      "subcategory": "Intelligent Automation",
+      "description": "INTENT CLASSIFICATION\n                - Device control: lights, temperature, music, tv, security\n                - Information requests: weather, time, news, traffic, restaurants\n                - Communication: calls, messages, reminders, calendar\n                - Entertainment: music, podcasts, games, stories\n                - Shopping: product search, orders, cart management\n                \n                4.",
+      "importance_score": 0.93,
+      "complexity_score": 0.9790000000000001,
+      "implementation_effort": "Very High",
+      "business_impact": "Very High - Core capability",
+      "ai_agent_requirement": "Specialized domain agent required",
+      "confidence_level": 0.91,
+      "guideline_reference": "Multi-Language Voice Assistant Intent Recognition Guidelines - AI Requirements",
+      "domain": "voice_assistants"
+    },
+    {
+      "id": "RETAIL-CV-001-QR-001",
+      "category": "Quality Requirements",
+      "subcategory": "Performance Standards",
+      "description": "QUALITY REQUIREMENTS\n                - Product recognition accuracy: 97% for packaged goods, 94% for fresh produce\n                - Inventory counting precision: ±2 items for counts <50, ±5% for larger counts\n                - Out-of-stock detection: 99% accuracy (critical for revenue impact)\n                - Price tag verification: 98% accuracy for price matching\n                \n                2.",
+      "importance_score": 0.95,
+      "complexity_score": 0.85,
+      "implementation_effort": "Medium",
+      "business_impact": "High - Direct quality impact",
+      "ai_agent_requirement": "Quality Assessment Agent needed",
+      "confidence_level": 0.92,
+      "guideline_reference": "Smart Retail Shelf Monitoring Computer Vision Guidelines - Section Quality",
+      "domain": "computer_vision_retail"
+    },
+    {
+      "id": "RETAIL-CV-001-QR-002",
+      "category": "Quality Requirements",
+      "subcategory": "Performance Standards",
+      "description": "BUSINESS IMPACT METRICS\n                - Reduced out-of-stock incidents: target 40% reduction\n                - Labor savings on manual inventory checks: 60% reduction\n                - Price accuracy improvement: 99.",
+      "importance_score": 0.95,
+      "complexity_score": 0.85,
+      "implementation_effort": "Medium",
+      "business_impact": "High - Direct quality impact",
+      "ai_agent_requirement": "Quality Assessment Agent needed",
+      "confidence_level": 0.92,
+      "guideline_reference": "Smart Retail Shelf Monitoring Computer Vision Guidelines - Section Quality",
+      "domain": "computer_vision_retail"
+    },
+    {
+      "id": "RETAIL-CV-001-WF-003",
+      "category": "Workflow Steps",
+      "subcategory": "Process Automation",
+      "description": "Real-time image analysis every 30 seconds during business hours",
+      "importance_score": 0.88,
+      "complexity_score": 0.765,
+      "implementation_effort": "High",
+      "business_impact": "High - Process efficiency",
+      "ai_agent_requirement": "Workflow Orchestration Agent needed",
+      "confidence_level": 0.89,
+      "guideline_reference": "Smart Retail Shelf Monitoring Computer Vision Guidelines - Workflow Section",
+      "domain": "computer_vision_retail"
+    },
+    {
+      "id": "RETAIL-CV-001-AI-004",
+      "category": "AI Agent Requirements",
+      "subcategory": "Intelligent Automation",
+      "description": "Computer Vision System for Automated Retail Shelf Monitoring\n                \n                1.",
+      "importance_score": 0.93,
+      "complexity_score": 0.935,
+      "implementation_effort": "Very High",
+      "business_impact": "Very High - Core capability",
+      "ai_agent_requirement": "Specialized domain agent required",
+      "confidence_level": 0.91,
+      "guideline_reference": "Smart Retail Shelf Monitoring Computer Vision Guidelines - AI Requirements",
+      "domain": "computer_vision_retail"
+    },
+    {
+      "id": "RETAIL-CV-001-AI-005",
+      "category": "AI Agent Requirements",
+      "subcategory": "Intelligent Automation",
+      "description": "WORKFLOW STEPS\n                - Continuous shelf monitoring via ceiling-mounted cameras\n                - Real-time image analysis every 30 seconds during business hours\n                - Product detection and inventory level estimation (2-3 seconds per shelf)\n                - Price tag OCR and verification against database (1 second per tag)\n                - Planogram compliance checking (layout matching, 5 seconds per shelf)\n                - Alert generation for restocking needs (immediate for critical items)\n                \n                3.",
+      "importance_score": 0.93,
+      "complexity_score": 0.935,
+      "implementation_effort": "Very High",
+      "business_impact": "Very High - Core capability",
+      "ai_agent_requirement": "Specialized domain agent required",
+      "confidence_level": 0.91,
+      "guideline_reference": "Smart Retail Shelf Monitoring Computer Vision Guidelines - AI Requirements",
+      "domain": "computer_vision_retail"
+    },
+    {
+      "id": "GAME-AI-001-QR-001",
+      "category": "Quality Requirements",
+      "subcategory": "Performance Standards",
+      "description": "QUALITY REQUIREMENTS\n                - Player segment classification accuracy: 90% for behavioral categories\n                - Churn prediction precision: 85% with 72-hour advance warning\n                - Engagement scoring reliability: 92% correlation with retention\n                - Real-time analysis latency: <100ms for in-game recommendations\n                \n                2.",
+      "importance_score": 0.95,
+      "complexity_score": 0.81,
+      "implementation_effort": "Medium",
+      "business_impact": "High - Direct quality impact",
+      "ai_agent_requirement": "Quality Assessment Agent needed",
+      "confidence_level": 0.92,
+      "guideline_reference": "Gaming AI Player Behavior Analysis Guidelines - Section Quality",
+      "domain": "gaming_ai"
+    },
+    {
+      "id": "GAME-AI-001-QR-002",
+      "category": "Quality Requirements",
+      "subcategory": "Performance Standards",
+      "description": "GAME OPTIMIZATION METRICS\n                - Daily/monthly active users (DAU/MAU) prediction accuracy\n                - Session length optimization (target 25-35 minute sessions)\n                - In-app purchase conversion rate improvement (2-3x baseline)\n                - Player lifetime value (LTV) prediction within ±15% accuracy\n                \n                5.",
+      "importance_score": 0.95,
+      "complexity_score": 0.81,
+      "implementation_effort": "Medium",
+      "business_impact": "High - Direct quality impact",
+      "ai_agent_requirement": "Quality Assessment Agent needed",
+      "confidence_level": 0.92,
+      "guideline_reference": "Gaming AI Player Behavior Analysis Guidelines - Section Quality",
+      "domain": "gaming_ai"
+    },
+    {
+      "id": "GAME-AI-001-AI-003",
+      "category": "AI Agent Requirements",
+      "subcategory": "Intelligent Automation",
+      "description": "AI-Driven Player Behavior Analysis for Game Optimization\n                \n                1.",
+      "importance_score": 0.93,
+      "complexity_score": 0.8910000000000001,
+      "implementation_effort": "Very High",
+      "business_impact": "Very High - Core capability",
+      "ai_agent_requirement": "Specialized domain agent required",
+      "confidence_level": 0.91,
+      "guideline_reference": "Gaming AI Player Behavior Analysis Guidelines - AI Requirements",
+      "domain": "gaming_ai"
+    },
+    {
+      "id": "GAME-AI-001-AI-004",
+      "category": "AI Agent Requirements",
+      "subcategory": "Intelligent Automation",
+      "description": "WORKFLOW STEPS\n                - Real-time event data collection (player actions, 10-50 events per minute)\n                - Behavioral pattern recognition and feature extraction (every 5 minutes)\n                - Player segmentation using clustering algorithms (hourly updates)\n                - Engagement prediction and risk assessment (every 15 minutes)\n                - Personalized content recommendation generation (real-time)\n                - A/B testing for optimization strategies (daily cohort analysis)\n                \n                3.",
+      "importance_score": 0.93,
+      "complexity_score": 0.8910000000000001,
+      "implementation_effort": "Very High",
+      "business_impact": "Very High - Core capability",
+      "ai_agent_requirement": "Specialized domain agent required",
+      "confidence_level": 0.91,
+      "guideline_reference": "Gaming AI Player Behavior Analysis Guidelines - AI Requirements",
+      "domain": "gaming_ai"
+    },
+    {
+      "id": "SCI-DATA-001-QR-001",
+      "category": "Quality Requirements",
+      "subcategory": "Performance Standards",
+      "description": "QUALITY REQUIREMENTS\n                - Statistical significance detection: p-value calculations with 99% accuracy\n                - Data integrity validation: 100% detection of missing/corrupted data\n                - Reproducibility verification: protocol compliance scoring >95%\n                - Peer review preparation: automated quality metrics for 20+ criteria\n                \n                2.",
+      "importance_score": 0.95,
+      "complexity_score": 0.93,
+      "implementation_effort": "Medium",
+      "business_impact": "High - Direct quality impact",
+      "ai_agent_requirement": "Quality Assessment Agent needed",
+      "confidence_level": 0.92,
+      "guideline_reference": "Scientific Research Experimental Data Validation Guidelines - Section Quality",
+      "domain": "scientific_research"
+    },
+    {
+      "id": "SCI-DATA-001-QR-002",
+      "category": "Quality Requirements",
+      "subcategory": "Performance Standards",
+      "description": "DATA VALIDATION TAXONOMY\n                - Measurement accuracy: calibration verification, sensor drift detection\n                - Statistical validity: sample size adequacy, distribution assumptions\n                - Experimental controls: proper control groups, variable isolation\n                - Protocol compliance: methodology adherence, documentation completeness\n                \n                4.",
+      "importance_score": 0.95,
+      "complexity_score": 0.93,
+      "implementation_effort": "Medium",
+      "business_impact": "High - Direct quality impact",
+      "ai_agent_requirement": "Quality Assessment Agent needed",
+      "confidence_level": 0.92,
+      "guideline_reference": "Scientific Research Experimental Data Validation Guidelines - Section Quality",
+      "domain": "scientific_research"
+    },
+    {
+      "id": "SCI-DATA-001-AI-003",
+      "category": "AI Agent Requirements",
+      "subcategory": "Intelligent Automation",
+      "description": "Automated Data Validation for Scientific Research Experiments\n                \n                1.",
+      "importance_score": 0.93,
+      "complexity_score": 1.0230000000000001,
+      "implementation_effort": "Very High",
+      "business_impact": "Very High - Core capability",
+      "ai_agent_requirement": "Specialized domain agent required",
+      "confidence_level": 0.91,
+      "guideline_reference": "Scientific Research Experimental Data Validation Guidelines - AI Requirements",
+      "domain": "scientific_research"
+    },
+    {
+      "id": "SCI-DATA-001-AI-004",
+      "category": "AI Agent Requirements",
+      "subcategory": "Intelligent Automation",
+      "description": "QUALITY REQUIREMENTS\n                - Statistical significance detection: p-value calculations with 99% accuracy\n                - Data integrity validation: 100% detection of missing/corrupted data\n                - Reproducibility verification: protocol compliance scoring >95%\n                - Peer review preparation: automated quality metrics for 20+ criteria\n                \n                2.",
+      "importance_score": 0.93,
+      "complexity_score": 1.0230000000000001,
+      "implementation_effort": "Very High",
+      "business_impact": "Very High - Core capability",
+      "ai_agent_requirement": "Specialized domain agent required",
+      "confidence_level": 0.91,
+      "guideline_reference": "Scientific Research Experimental Data Validation Guidelines - AI Requirements",
+      "domain": "scientific_research"
+    },
+    {
+      "id": "SCI-DATA-001-COMP-005",
+      "category": "Compliance & Constraints",
+      "subcategory": "Regulatory Requirements",
+      "description": "High-complexity domain requiring specialized compliance measures and expert oversight for scientific_research",
+      "importance_score": 0.97,
+      "complexity_score": 0.93,
+      "implementation_effort": "Very High",
+      "business_impact": "Critical - Regulatory compliance",
+      "ai_agent_requirement": "Compliance Monitoring Agent required",
+      "confidence_level": 0.94,
+      "guideline_reference": "Scientific Research Experimental Data Validation Guidelines - Compliance Requirements",
+      "domain": "scientific_research"
+    },
+    {
+      "id": "SOCIAL-MOD-001-QR-001",
+      "category": "Quality Requirements",
+      "subcategory": "Performance Standards",
+      "description": "QUALITY REQUIREMENTS\n                - Harmful content detection: 96% precision, 94% recall\n                - False positive rate: <2% to avoid over-censorship\n                - Processing latency: <500ms for text, <2s for images/video\n                - Cultural sensitivity: 90% accuracy across diverse communities\n                \n                2.",
+      "importance_score": 0.95,
+      "complexity_score": 0.88,
+      "implementation_effort": "Medium",
+      "business_impact": "High - Direct quality impact",
+      "ai_agent_requirement": "Quality Assessment Agent needed",
+      "confidence_level": 0.92,
+      "guideline_reference": "AI-Powered Social Media Content Moderation Guidelines - Section Quality",
+      "domain": "social_media_moderation"
+    },
+    {
+      "id": "SOCIAL-MOD-001-AI-002",
+      "category": "AI Agent Requirements",
+      "subcategory": "Intelligent Automation",
+      "description": "Large-Scale AI Content Moderation for Social Media Platforms\n                \n                1.",
+      "importance_score": 0.93,
+      "complexity_score": 0.9680000000000001,
+      "implementation_effort": "Very High",
+      "business_impact": "Very High - Core capability",
+      "ai_agent_requirement": "Specialized domain agent required",
+      "confidence_level": 0.91,
+      "guideline_reference": "AI-Powered Social Media Content Moderation Guidelines - AI Requirements",
+      "domain": "social_media_moderation"
+    },
+    {
+      "id": "SOCIAL-MOD-001-AI-003",
+      "category": "AI Agent Requirements",
+      "subcategory": "Intelligent Automation",
+      "description": "WORKFLOW STEPS\n                - Real-time content ingestion (millions of posts per hour)\n                - Automated content analysis using ML models (200-500ms per item)\n                - Risk scoring and priority queue assignment (50ms)\n                - Human moderator review for high-risk content (2-5 minutes per item)\n                - Appeal process handling and resolution (10-30 minutes per case)\n                - Policy update integration and model retraining (daily/weekly cycles)\n                \n                3.",
+      "importance_score": 0.93,
+      "complexity_score": 0.9680000000000001,
+      "implementation_effort": "Very High",
+      "business_impact": "Very High - Core capability",
+      "ai_agent_requirement": "Specialized domain agent required",
+      "confidence_level": 0.91,
+      "guideline_reference": "AI-Powered Social Media Content Moderation Guidelines - AI Requirements",
+      "domain": "social_media_moderation"
+    },
+    {
+      "id": "ENV-MON-001-QR-001",
+      "category": "Quality Requirements",
+      "subcategory": "Performance Standards",
+      "description": "QUALITY REQUIREMENTS\n                - Sensor calibration accuracy: ±2% for temperature, ±5% for chemical sensors\n                - Data completeness: >98% uptime across sensor network\n                - Anomaly detection precision: 92% for environmental events\n                - Predictive model accuracy: 85% for 24-hour forecasts, 70% for weekly\n                \n                2.",
+      "importance_score": 0.95,
+      "complexity_score": 0.86,
+      "implementation_effort": "Medium",
+      "business_impact": "High - Direct quality impact",
+      "ai_agent_requirement": "Quality Assessment Agent needed",
+      "confidence_level": 0.92,
+      "guideline_reference": "Environmental Sensor Network Data Analysis Guidelines - Section Quality",
+      "domain": "environmental_monitoring"
+    },
+    {
+      "id": "ENV-MON-001-AI-002",
+      "category": "AI Agent Requirements",
+      "subcategory": "Intelligent Automation",
+      "description": "AI-Driven Environmental Monitoring Through Distributed Sensor Networks\n                \n                1.",
+      "importance_score": 0.93,
+      "complexity_score": 0.9460000000000001,
+      "implementation_effort": "Very High",
+      "business_impact": "Very High - Core capability",
+      "ai_agent_requirement": "Specialized domain agent required",
+      "confidence_level": 0.91,
+      "guideline_reference": "Environmental Sensor Network Data Analysis Guidelines - AI Requirements",
+      "domain": "environmental_monitoring"
+    },
+    {
+      "id": "ENV-MON-001-AI-003",
+      "category": "AI Agent Requirements",
+      "subcategory": "Intelligent Automation",
+      "description": "WORKFLOW STEPS\n                - Continuous sensor data collection (every 5-15 minutes per sensor)\n                - Real-time data validation and quality control (30 seconds per batch)\n                - Environmental event detection and classification (1-2 minutes)\n                - Predictive modeling for pollution/weather forecasting (hourly updates)\n                - Alert generation for threshold violations (immediate, <60 seconds)\n                - Regulatory reporting and compliance documentation (daily/monthly)\n                \n                3.",
+      "importance_score": 0.93,
+      "complexity_score": 0.9460000000000001,
+      "implementation_effort": "Very High",
+      "business_impact": "Very High - Core capability",
+      "ai_agent_requirement": "Specialized domain agent required",
+      "confidence_level": 0.91,
+      "guideline_reference": "Environmental Sensor Network Data Analysis Guidelines - AI Requirements",
+      "domain": "environmental_monitoring"
+    },
+    {
+      "id": "CONST-SAFE-001-QR-001",
+      "category": "Quality Requirements",
+      "subcategory": "Performance Standards",
+      "description": "QUALITY REQUIREMENTS\n                - PPE compliance detection: 98% accuracy for hard hats, safety vests, harnesses\n                - Hazard identification precision: 95% for fall risks, 92% for struck-by hazards\n                - Real-time alert delivery: <10 seconds from detection to notification\n                - False alarm rate: <5% to maintain worker trust and compliance\n                \n                2.",
+      "importance_score": 0.95,
+      "complexity_score": 0.84,
+      "implementation_effort": "Medium",
+      "business_impact": "High - Direct quality impact",
+      "ai_agent_requirement": "Quality Assessment Agent needed",
+      "confidence_level": 0.92,
+      "guideline_reference": "Construction Site AI Safety Hazard Detection Guidelines - Section Quality",
+      "domain": "construction_safety"
+    },
+    {
+      "id": "CONST-SAFE-001-WF-002",
+      "category": "Workflow Steps",
+      "subcategory": "Process Automation",
+      "description": "Real-time alert delivery: <10 seconds from detection to notification",
+      "importance_score": 0.88,
+      "complexity_score": 0.756,
+      "implementation_effort": "High",
+      "business_impact": "High - Process efficiency",
+      "ai_agent_requirement": "Workflow Orchestration Agent needed",
+      "confidence_level": 0.89,
+      "guideline_reference": "Construction Site AI Safety Hazard Detection Guidelines - Workflow Section",
+      "domain": "construction_safety"
+    },
+    {
+      "id": "CONST-SAFE-001-AI-003",
+      "category": "AI Agent Requirements",
+      "subcategory": "Intelligent Automation",
+      "description": "AI-Powered Construction Site Safety Hazard Detection System\n                \n                1.",
+      "importance_score": 0.93,
+      "complexity_score": 0.924,
+      "implementation_effort": "Very High",
+      "business_impact": "Very High - Core capability",
+      "ai_agent_requirement": "Specialized domain agent required",
+      "confidence_level": 0.91,
+      "guideline_reference": "Construction Site AI Safety Hazard Detection Guidelines - AI Requirements",
+      "domain": "construction_safety"
+    },
+    {
+      "id": "CONST-SAFE-001-AI-004",
+      "category": "AI Agent Requirements",
+      "subcategory": "Intelligent Automation",
+      "description": "QUALITY REQUIREMENTS\n                - PPE compliance detection: 98% accuracy for hard hats, safety vests, harnesses\n                - Hazard identification precision: 95% for fall risks, 92% for struck-by hazards\n                - Real-time alert delivery: <10 seconds from detection to notification\n                - False alarm rate: <5% to maintain worker trust and compliance\n                \n                2.",
+      "importance_score": 0.93,
+      "complexity_score": 0.924,
+      "implementation_effort": "Very High",
+      "business_impact": "Very High - Core capability",
+      "ai_agent_requirement": "Specialized domain agent required",
+      "confidence_level": 0.91,
+      "guideline_reference": "Construction Site AI Safety Hazard Detection Guidelines - AI Requirements",
+      "domain": "construction_safety"
+    },
+    {
+      "id": "ENERGY-OPT-001-QR-001",
+      "category": "Quality Requirements",
+      "subcategory": "Performance Standards",
+      "description": "QUALITY REQUIREMENTS\n                - Demand forecasting accuracy: 95% for hourly predictions, 87% for daily\n                - Load balancing optimization: 98% uptime, <2% transmission loss\n                - Renewable integration efficiency: 92% utilization of available capacity\n                - Grid stability maintenance: frequency regulation within ±0.",
+      "importance_score": 0.95,
+      "complexity_score": 0.91,
+      "implementation_effort": "Medium",
+      "business_impact": "High - Direct quality impact",
+      "ai_agent_requirement": "Quality Assessment Agent needed",
+      "confidence_level": 0.92,
+      "guideline_reference": "Smart Grid Energy Optimization AI Guidelines - Section Quality",
+      "domain": "energy_optimization"
+    },
+    {
+      "id": "ENERGY-OPT-001-AI-002",
+      "category": "AI Agent Requirements",
+      "subcategory": "Intelligent Automation",
+      "description": "AI-Driven Smart Grid Energy Optimization and Demand Forecasting\n                \n                1.",
+      "importance_score": 0.93,
+      "complexity_score": 1.0010000000000001,
+      "implementation_effort": "Very High",
+      "business_impact": "Very High - Core capability",
+      "ai_agent_requirement": "Specialized domain agent required",
+      "confidence_level": 0.91,
+      "guideline_reference": "Smart Grid Energy Optimization AI Guidelines - AI Requirements",
+      "domain": "energy_optimization"
+    },
+    {
+      "id": "ENERGY-OPT-001-AI-003",
+      "category": "AI Agent Requirements",
+      "subcategory": "Intelligent Automation",
+      "description": "QUALITY REQUIREMENTS\n                - Demand forecasting accuracy: 95% for hourly predictions, 87% for daily\n                - Load balancing optimization: 98% uptime, <2% transmission loss\n                - Renewable integration efficiency: 92% utilization of available capacity\n                - Grid stability maintenance: frequency regulation within ±0.",
+      "importance_score": 0.93,
+      "complexity_score": 1.0010000000000001,
+      "implementation_effort": "Very High",
+      "business_impact": "Very High - Core capability",
+      "ai_agent_requirement": "Specialized domain agent required",
+      "confidence_level": 0.91,
+      "guideline_reference": "Smart Grid Energy Optimization AI Guidelines - AI Requirements",
+      "domain": "energy_optimization"
+    },
+    {
+      "id": "ENERGY-OPT-001-COMP-004",
+      "category": "Compliance & Constraints",
+      "subcategory": "Regulatory Requirements",
+      "description": "High-complexity domain requiring specialized compliance measures and expert oversight for energy_optimization",
+      "importance_score": 0.97,
+      "complexity_score": 0.91,
+      "implementation_effort": "Very High",
+      "business_impact": "Critical - Regulatory compliance",
+      "ai_agent_requirement": "Compliance Monitoring Agent required",
+      "confidence_level": 0.94,
+      "guideline_reference": "Smart Grid Energy Optimization AI Guidelines - Compliance Requirements",
+      "domain": "energy_optimization"
+    },
+    {
+      "id": "AGR-CROP-001-QR-001",
+      "category": "Quality Requirements",
+      "subcategory": "Performance Standards",
+      "description": "QUALITY REQUIREMENTS\n                - Disease detection accuracy: 94% for common crop diseases\n                - Pest identification precision: 91% with species-level classification\n                - Yield prediction accuracy: 88% within ±10% of actual harvest\n                - Treatment recommendation success: 85% effectiveness rate\n                \n                2.",
+      "importance_score": 0.95,
+      "complexity_score": 0.83,
+      "implementation_effort": "Medium",
+      "business_impact": "High - Direct quality impact",
+      "ai_agent_requirement": "Quality Assessment Agent needed",
+      "confidence_level": 0.92,
+      "guideline_reference": "Precision Agriculture Crop Health AI Guidelines - Section Quality",
+      "domain": "precision_agriculture"
+    },
+    {
+      "id": "AGR-CROP-001-AI-002",
+      "category": "AI Agent Requirements",
+      "subcategory": "Intelligent Automation",
+      "description": "AI-Powered Crop Health Monitoring and Yield Prediction System\n                \n                1.",
+      "importance_score": 0.93,
+      "complexity_score": 0.913,
+      "implementation_effort": "Very High",
+      "business_impact": "Very High - Core capability",
+      "ai_agent_requirement": "Specialized domain agent required",
+      "confidence_level": 0.91,
+      "guideline_reference": "Precision Agriculture Crop Health AI Guidelines - AI Requirements",
+      "domain": "precision_agriculture"
+    },
+    {
+      "id": "HEALTH-IMG-001-QR-001",
+      "category": "Quality Requirements",
+      "subcategory": "Performance Standards",
+      "description": "QUALITY REQUIREMENTS\n                - Diagnostic accuracy: 96% sensitivity, 94% specificity for target conditions\n                - Radiologist agreement: 92% concordance with expert interpretations\n                - Processing time: <5 minutes for standard scans, <15 minutes for complex cases\n                - FDA compliance: all models validated according to medical device standards\n                \n                2.",
+      "importance_score": 0.95,
+      "complexity_score": 0.95,
+      "implementation_effort": "Medium",
+      "business_impact": "High - Direct quality impact",
+      "ai_agent_requirement": "Quality Assessment Agent needed",
+      "confidence_level": 0.92,
+      "guideline_reference": "Medical AI Diagnostic Imaging Guidelines - Section Quality",
+      "domain": "healthcare_imaging"
+    },
+    {
+      "id": "HEALTH-IMG-001-WF-002",
+      "category": "Workflow Steps",
+      "subcategory": "Process Automation",
+      "description": "Processing time: <5 minutes for standard scans, <15 minutes for complex cases",
+      "importance_score": 0.88,
+      "complexity_score": 0.855,
+      "implementation_effort": "High",
+      "business_impact": "High - Process efficiency",
+      "ai_agent_requirement": "Workflow Orchestration Agent needed",
+      "confidence_level": 0.89,
+      "guideline_reference": "Medical AI Diagnostic Imaging Guidelines - Workflow Section",
+      "domain": "healthcare_imaging"
+    },
+    {
+      "id": "HEALTH-IMG-001-AI-003",
+      "category": "AI Agent Requirements",
+      "subcategory": "Intelligent Automation",
+      "description": "AI-Assisted Medical Diagnostic Imaging Analysis System\n                \n                1.",
+      "importance_score": 0.93,
+      "complexity_score": 1.045,
+      "implementation_effort": "Very High",
+      "business_impact": "Very High - Core capability",
+      "ai_agent_requirement": "Specialized domain agent required",
+      "confidence_level": 0.91,
+      "guideline_reference": "Medical AI Diagnostic Imaging Guidelines - AI Requirements",
+      "domain": "healthcare_imaging"
+    },
+    {
+      "id": "HEALTH-IMG-001-COMP-004",
+      "category": "Compliance & Constraints",
+      "subcategory": "Regulatory Requirements",
+      "description": "High-complexity domain requiring specialized compliance measures and expert oversight for healthcare_imaging",
+      "importance_score": 0.97,
+      "complexity_score": 0.95,
+      "implementation_effort": "Very High",
+      "business_impact": "Critical - Regulatory compliance",
+      "ai_agent_requirement": "Compliance Monitoring Agent required",
+      "confidence_level": 0.94,
+      "guideline_reference": "Medical AI Diagnostic Imaging Guidelines - Compliance Requirements",
+      "domain": "healthcare_imaging"
+    },
+    {
+      "id": "FIN-TRADE-001-QR-001",
+      "category": "Quality Requirements",
+      "subcategory": "Performance Standards",
+      "description": "9% uptime, <1ms latency for trade execution, and 95% accuracy in risk prediction models.",
+      "importance_score": 0.95,
+      "complexity_score": 0.92,
+      "implementation_effort": "Medium",
+      "business_impact": "High - Direct quality impact",
+      "ai_agent_requirement": "Quality Assessment Agent needed",
+      "confidence_level": 0.92,
+      "guideline_reference": "Algorithmic Trading Risk Management AI Guidelines - Section Quality",
+      "domain": "financial_trading"
+    },
+    {
+      "id": "FIN-TRADE-001-AI-002",
+      "category": "AI Agent Requirements",
+      "subcategory": "Intelligent Automation",
+      "description": "High-frequency trading risk management with real-time market analysis and automated position adjustments.",
+      "importance_score": 0.93,
+      "complexity_score": 1.0120000000000002,
+      "implementation_effort": "Very High",
+      "business_impact": "Very High - Core capability",
+      "ai_agent_requirement": "Specialized domain agent required",
+      "confidence_level": 0.91,
+      "guideline_reference": "Algorithmic Trading Risk Management AI Guidelines - AI Requirements",
+      "domain": "financial_trading"
+    },
+    {
+      "id": "FIN-TRADE-001-COMP-003",
+      "category": "Compliance & Constraints",
+      "subcategory": "Regulatory Requirements",
+      "description": "High-complexity domain requiring specialized compliance measures and expert oversight for financial_trading",
+      "importance_score": 0.97,
+      "complexity_score": 0.92,
+      "implementation_effort": "Very High",
+      "business_impact": "Critical - Regulatory compliance",
+      "ai_agent_requirement": "Compliance Monitoring Agent required",
+      "confidence_level": 0.94,
+      "guideline_reference": "Algorithmic Trading Risk Management AI Guidelines - Compliance Requirements",
+      "domain": "financial_trading"
+    },
+    {
+      "id": "CYBER-THREAT-001-AI-001",
+      "category": "AI Agent Requirements",
+      "subcategory": "Intelligent Automation",
+      "description": "Real-time network threat detection and automated incident response.",
+      "importance_score": 0.93,
+      "complexity_score": 1.034,
+      "implementation_effort": "Very High",
+      "business_impact": "Very High - Core capability",
+      "ai_agent_requirement": "Specialized domain agent required",
+      "confidence_level": 0.91,
+      "guideline_reference": "Cybersecurity Threat Detection AI Guidelines - AI Requirements",
+      "domain": "cybersecurity"
+    },
+    {
+      "id": "CYBER-THREAT-001-COMP-002",
+      "category": "Compliance & Constraints",
+      "subcategory": "Regulatory Requirements",
+      "description": "High-complexity domain requiring specialized compliance measures and expert oversight for cybersecurity",
+      "importance_score": 0.97,
+      "complexity_score": 0.94,
+      "implementation_effort": "Very High",
+      "business_impact": "Critical - Regulatory compliance",
+      "ai_agent_requirement": "Compliance Monitoring Agent required",
+      "confidence_level": 0.94,
+      "guideline_reference": "Cybersecurity Threat Detection AI Guidelines - Compliance Requirements",
+      "domain": "cybersecurity"
+    },
+    {
+      "id": "LEGAL-DOC-001-QR-001",
+      "category": "Quality Requirements",
+      "subcategory": "Performance Standards",
+      "description": "Quality requirements include 94% accuracy in clause identification, 91% precision in risk assessment, and compliance with legal confidentiality requirements.",
+      "importance_score": 0.95,
+      "complexity_score": 0.87,
+      "implementation_effort": "Medium",
+      "business_impact": "High - Direct quality impact",
+      "ai_agent_requirement": "Quality Assessment Agent needed",
+      "confidence_level": 0.92,
+      "guideline_reference": "Legal Document Analysis AI Guidelines - Section Quality",
+      "domain": "legal_technology"
+    },
+    {
+      "id": "LEGAL-DOC-001-AI-002",
+      "category": "AI Agent Requirements",
+      "subcategory": "Intelligent Automation",
+      "description": "Automated contract analysis and legal document processing.",
+      "importance_score": 0.93,
+      "complexity_score": 0.9570000000000001,
+      "implementation_effort": "Very High",
+      "business_impact": "Very High - Core capability",
+      "ai_agent_requirement": "Specialized domain agent required",
+      "confidence_level": 0.91,
+      "guideline_reference": "Legal Document Analysis AI Guidelines - AI Requirements",
+      "domain": "legal_technology"
+    },
+    {
+      "id": "SPORTS-PERF-001-QR-001",
+      "category": "Quality Requirements",
+      "subcategory": "Performance Standards",
+      "description": "Quality requirements include 93% accuracy in technique analysis, real-time feedback delivery within 3 seconds, and injury prevention modeling with 85% predictive accuracy.",
+      "importance_score": 0.95,
+      "complexity_score": 0.78,
+      "implementation_effort": "Medium",
+      "business_impact": "High - Direct quality impact",
+      "ai_agent_requirement": "Quality Assessment Agent needed",
+      "confidence_level": 0.92,
+      "guideline_reference": "Sports Performance Analytics AI Guidelines - Section Quality",
+      "domain": "sports_analytics"
+    },
+    {
+      "id": "TRANS-OPT-001-QR-001",
+      "category": "Quality Requirements",
+      "subcategory": "Performance Standards",
+      "description": "Quality requirements include 15% reduction in fuel costs, 95% on-time delivery prediction accuracy, and real-time rerouting capabilities.",
+      "importance_score": 0.95,
+      "complexity_score": 0.85,
+      "implementation_effort": "Medium",
+      "business_impact": "High - Direct quality impact",
+      "ai_agent_requirement": "Quality Assessment Agent needed",
+      "confidence_level": 0.92,
+      "guideline_reference": "Transportation Logistics Optimization AI Guidelines - Section Quality",
+      "domain": "logistics_optimization"
+    },
+    {
+      "id": "TRANS-OPT-001-AI-002",
+      "category": "AI Agent Requirements",
+      "subcategory": "Intelligent Automation",
+      "description": "Route optimization and supply chain management through predictive analytics.",
+      "importance_score": 0.93,
+      "complexity_score": 0.935,
+      "implementation_effort": "Very High",
+      "business_impact": "Very High - Core capability",
+      "ai_agent_requirement": "Specialized domain agent required",
+      "confidence_level": 0.91,
+      "guideline_reference": "Transportation Logistics Optimization AI Guidelines - AI Requirements",
+      "domain": "logistics_optimization"
+    },
+    {
+      "id": "FOOD-SAFETY-001-QR-001",
+      "category": "Quality Requirements",
+      "subcategory": "Performance Standards",
+      "description": "Quality requirements include 99% pathogen detection accuracy, 97% freshness assessment precision, and compliance with FDA food safety regulations.",
+      "importance_score": 0.95,
+      "complexity_score": 0.82,
+      "implementation_effort": "Medium",
+      "business_impact": "High - Direct quality impact",
+      "ai_agent_requirement": "Quality Assessment Agent needed",
+      "confidence_level": 0.92,
+      "guideline_reference": "Food Safety Quality Assurance AI Guidelines - Section Quality",
+      "domain": "food_safety"
+    },
+    {
+      "id": "FOOD-SAFETY-001-AI-002",
+      "category": "AI Agent Requirements",
+      "subcategory": "Intelligent Automation",
+      "description": "Automated food quality inspection and contamination detection.",
+      "importance_score": 0.93,
+      "complexity_score": 0.902,
+      "implementation_effort": "Very High",
+      "business_impact": "Very High - Core capability",
+      "ai_agent_requirement": "Specialized domain agent required",
+      "confidence_level": 0.91,
+      "guideline_reference": "Food Safety Quality Assurance AI Guidelines - AI Requirements",
+      "domain": "food_safety"
+    },
+    {
+      "id": "SPACE-SAT-001-QR-001",
+      "category": "Quality Requirements",
+      "subcategory": "Performance Standards",
+      "description": "Quality requirements include 96% accuracy in object classification, real-time processing of terabyte-scale datasets, and integration with mission control systems.",
+      "importance_score": 0.95,
+      "complexity_score": 0.89,
+      "implementation_effort": "Medium",
+      "business_impact": "High - Direct quality impact",
+      "ai_agent_requirement": "Quality Assessment Agent needed",
+      "confidence_level": 0.92,
+      "guideline_reference": "Satellite Data Analysis AI Guidelines - Section Quality",
+      "domain": "space_technology"
+    },
+    {
+      "id": "SPACE-SAT-001-AI-002",
+      "category": "AI Agent Requirements",
+      "subcategory": "Intelligent Automation",
+      "description": "Automated satellite imagery analysis for earth observation and space debris tracking.",
+      "importance_score": 0.93,
+      "complexity_score": 0.9790000000000001,
+      "implementation_effort": "Very High",
+      "business_impact": "Very High - Core capability",
+      "ai_agent_requirement": "Specialized domain agent required",
+      "confidence_level": 0.91,
+      "guideline_reference": "Satellite Data Analysis AI Guidelines - AI Requirements",
+      "domain": "space_technology"
+    }
+  ],
+  "domain_analysis": {
+    "autonomous_vehicles": {
+      "element_count": 4,
+      "avg_importance": 0.9450000000000001,
+      "avg_complexity": 0.92,
+      "primary_categories": [
+        "Compliance & Constraints",
+        "AI Agent Requirements",
+        "Quality Requirements"
+      ],
+      "ai_agent_needs": 2
+    },
+    "robotics_manufacturing": {
+      "element_count": 5,
+      "avg_importance": 0.942,
+      "avg_complexity": 0.87,
+      "primary_categories": [
+        "AI Agent Requirements",
+        "Quality Requirements"
+      ],
+      "ai_agent_needs": 3
+    },
+    "voice_assistants": {
+      "element_count": 2,
+      "avg_importance": 0.94,
+      "avg_complexity": 0.89,
+      "primary_categories": [
+        "AI Agent Requirements",
+        "Quality Requirements"
+      ],
+      "ai_agent_needs": 1
+    },
+    "computer_vision_retail": {
+      "element_count": 5,
+      "avg_importance": 0.9279999999999999,
+      "avg_complexity": 0.85,
+      "primary_categories": [
+        "AI Agent Requirements",
+        "Workflow Steps",
+        "Quality Requirements"
+      ],
+      "ai_agent_needs": 3
+    },
+    "gaming_ai": {
+      "element_count": 4,
+      "avg_importance": 0.94,
+      "avg_complexity": 0.81,
+      "primary_categories": [
+        "AI Agent Requirements",
+        "Quality Requirements"
+      ],
+      "ai_agent_needs": 2
+    },
+    "scientific_research": {
+      "element_count": 5,
+      "avg_importance": 0.9460000000000001,
+      "avg_complexity": 0.93,
+      "primary_categories": [
+        "Compliance & Constraints",
+        "AI Agent Requirements",
+        "Quality Requirements"
+      ],
+      "ai_agent_needs": 3
+    },
+    "social_media_moderation": {
+      "element_count": 3,
+      "avg_importance": 0.9366666666666666,
+      "avg_complexity": 0.88,
+      "primary_categories": [
+        "AI Agent Requirements",
+        "Quality Requirements"
+      ],
+      "ai_agent_needs": 1
+    },
+    "environmental_monitoring": {
+      "element_count": 3,
+      "avg_importance": 0.9366666666666666,
+      "avg_complexity": 0.86,
+      "primary_categories": [
+        "AI Agent Requirements",
+        "Quality Requirements"
+      ],
+      "ai_agent_needs": 1
+    },
+    "construction_safety": {
+      "element_count": 4,
+      "avg_importance": 0.9225,
+      "avg_complexity": 0.84,
+      "primary_categories": [
+        "AI Agent Requirements",
+        "Workflow Steps",
+        "Quality Requirements"
+      ],
+      "ai_agent_needs": 2
+    },
+    "energy_optimization": {
+      "element_count": 4,
+      "avg_importance": 0.9450000000000001,
+      "avg_complexity": 0.91,
+      "primary_categories": [
+        "Compliance & Constraints",
+        "AI Agent Requirements",
+        "Quality Requirements"
+      ],
+      "ai_agent_needs": 2
+    },
+    "precision_agriculture": {
+      "element_count": 2,
+      "avg_importance": 0.94,
+      "avg_complexity": 0.83,
+      "primary_categories": [
+        "AI Agent Requirements",
+        "Quality Requirements"
+      ],
+      "ai_agent_needs": 1
+    },
+    "healthcare_imaging": {
+      "element_count": 4,
+      "avg_importance": 0.9325,
+      "avg_complexity": 0.95,
+      "primary_categories": [
+        "Compliance & Constraints",
+        "AI Agent Requirements",
+        "Workflow Steps",
+        "Quality Requirements"
+      ],
+      "ai_agent_needs": 3
+    },
+    "financial_trading": {
+      "element_count": 3,
+      "avg_importance": 0.9500000000000001,
+      "avg_complexity": 0.92,
+      "primary_categories": [
+        "Compliance & Constraints",
+        "AI Agent Requirements",
+        "Quality Requirements"
+      ],
+      "ai_agent_needs": 2
+    },
+    "educational_technology": {
+      "element_count": 0,
+      "avg_importance": 0,
+      "avg_complexity": 0.79,
+      "primary_categories": [],
+      "ai_agent_needs": 0
+    },
+    "cybersecurity": {
+      "element_count": 2,
+      "avg_importance": 0.95,
+      "avg_complexity": 0.94,
+      "primary_categories": [
+        "Compliance & Constraints",
+        "AI Agent Requirements"
+      ],
+      "ai_agent_needs": 1
+    },
+    "legal_technology": {
+      "element_count": 2,
+      "avg_importance": 0.94,
+      "avg_complexity": 0.87,
+      "primary_categories": [
+        "AI Agent Requirements",
+        "Quality Requirements"
+      ],
+      "ai_agent_needs": 1
+    },
+    "sports_analytics": {
+      "element_count": 1,
+      "avg_importance": 0.95,
+      "avg_complexity": 0.78,
+      "primary_categories": [
+        "Quality Requirements"
+      ],
+      "ai_agent_needs": 1
+    },
+    "logistics_optimization": {
+      "element_count": 2,
+      "avg_importance": 0.94,
+      "avg_complexity": 0.85,
+      "primary_categories": [
+        "AI Agent Requirements",
+        "Quality Requirements"
+      ],
+      "ai_agent_needs": 1
+    },
+    "food_safety": {
+      "element_count": 2,
+      "avg_importance": 0.94,
+      "avg_complexity": 0.82,
+      "primary_categories": [
+        "AI Agent Requirements",
+        "Quality Requirements"
+      ],
+      "ai_agent_needs": 1
+    },
+    "space_technology": {
+      "element_count": 2,
+      "avg_importance": 0.94,
+      "avg_complexity": 0.89,
+      "primary_categories": [
+        "AI Agent Requirements",
+        "Quality Requirements"
+      ],
+      "ai_agent_needs": 1
+    }
+  },
+  "pattern_insights": {
+    "total_elements": 59,
+    "category_distribution": {
+      "Quality Requirements": 23,
+      "AI Agent Requirements": 27,
+      "Compliance & Constraints": 6,
+      "Workflow Steps": 3
+    },
+    "avg_importance_score": 0.9393220338983052,
+    "avg_complexity_score": 0.9155254237288136,
+    "high_importance_elements": 56,
+    "ai_agent_requirements": 32
+  },
+  "ai_agent_requirements": {
+    "Specialized domain agent required": [
+      {
+        "domain": "autonomous_vehicles",
+        "description": "CLASSIFICATION TAXONOMY\n                - Vehicle types: car, truck, bus, motorcycle, bicycle\n      ...",
+        "importance": 0.93,
+        "complexity": 1.0120000000000002
+      },
+      {
+        "domain": "autonomous_vehicles",
+        "description": "EDGE CASES & EXCEPTIONS\n                - Occluded objects (>50% hidden): flag for expert review\n   ...",
+        "importance": 0.93,
+        "complexity": 1.0120000000000002
+      },
+      {
+        "domain": "robotics_manufacturing",
+        "description": "Automated Quality Control Vision System for Manufacturing Robotics\n                \n                ...",
+        "importance": 0.93,
+        "complexity": 0.9570000000000001
+      },
+      {
+        "domain": "robotics_manufacturing",
+        "description": "WORKFLOW STEPS\n                - Component positioning and lighting setup (automated, 2 seconds)\n   ...",
+        "importance": 0.93,
+        "complexity": 0.9570000000000001
+      },
+      {
+        "domain": "voice_assistants",
+        "description": "INTENT CLASSIFICATION\n                - Device control: lights, temperature, music, tv, security\n   ...",
+        "importance": 0.93,
+        "complexity": 0.9790000000000001
+      },
+      {
+        "domain": "computer_vision_retail",
+        "description": "Computer Vision System for Automated Retail Shelf Monitoring\n                \n                1....",
+        "importance": 0.93,
+        "complexity": 0.935
+      },
+      {
+        "domain": "computer_vision_retail",
+        "description": "WORKFLOW STEPS\n                - Continuous shelf monitoring via ceiling-mounted cameras\n           ...",
+        "importance": 0.93,
+        "complexity": 0.935
+      },
+      {
+        "domain": "gaming_ai",
+        "description": "AI-Driven Player Behavior Analysis for Game Optimization\n                \n                1....",
+        "importance": 0.93,
+        "complexity": 0.8910000000000001
+      },
+      {
+        "domain": "gaming_ai",
+        "description": "WORKFLOW STEPS\n                - Real-time event data collection (player actions, 10-50 events per m...",
+        "importance": 0.93,
+        "complexity": 0.8910000000000001
+      },
+      {
+        "domain": "scientific_research",
+        "description": "Automated Data Validation for Scientific Research Experiments\n                \n                1....",
+        "importance": 0.93,
+        "complexity": 1.0230000000000001
+      },
+      {
+        "domain": "scientific_research",
+        "description": "QUALITY REQUIREMENTS\n                - Statistical significance detection: p-value calculations with...",
+        "importance": 0.93,
+        "complexity": 1.0230000000000001
+      },
+      {
+        "domain": "social_media_moderation",
+        "description": "Large-Scale AI Content Moderation for Social Media Platforms\n                \n                1....",
+        "importance": 0.93,
+        "complexity": 0.9680000000000001
+      },
+      {
+        "domain": "social_media_moderation",
+        "description": "WORKFLOW STEPS\n                - Real-time content ingestion (millions of posts per hour)\n          ...",
+        "importance": 0.93,
+        "complexity": 0.9680000000000001
+      },
+      {
+        "domain": "environmental_monitoring",
+        "description": "AI-Driven Environmental Monitoring Through Distributed Sensor Networks\n                \n            ...",
+        "importance": 0.93,
+        "complexity": 0.9460000000000001
+      },
+      {
+        "domain": "environmental_monitoring",
+        "description": "WORKFLOW STEPS\n                - Continuous sensor data collection (every 5-15 minutes per sensor)\n ...",
+        "importance": 0.93,
+        "complexity": 0.9460000000000001
+      },
+      {
+        "domain": "construction_safety",
+        "description": "AI-Powered Construction Site Safety Hazard Detection System\n                \n                1....",
+        "importance": 0.93,
+        "complexity": 0.924
+      },
+      {
+        "domain": "construction_safety",
+        "description": "QUALITY REQUIREMENTS\n                - PPE compliance detection: 98% accuracy for hard hats, safety ...",
+        "importance": 0.93,
+        "complexity": 0.924
+      },
+      {
+        "domain": "energy_optimization",
+        "description": "AI-Driven Smart Grid Energy Optimization and Demand Forecasting\n                \n                1....",
+        "importance": 0.93,
+        "complexity": 1.0010000000000001
+      },
+      {
+        "domain": "energy_optimization",
+        "description": "QUALITY REQUIREMENTS\n                - Demand forecasting accuracy: 95% for hourly predictions, 87% ...",
+        "importance": 0.93,
+        "complexity": 1.0010000000000001
+      },
+      {
+        "domain": "precision_agriculture",
+        "description": "AI-Powered Crop Health Monitoring and Yield Prediction System\n                \n                1....",
+        "importance": 0.93,
+        "complexity": 0.913
+      },
+      {
+        "domain": "healthcare_imaging",
+        "description": "AI-Assisted Medical Diagnostic Imaging Analysis System\n                \n                1....",
+        "importance": 0.93,
+        "complexity": 1.045
+      },
+      {
+        "domain": "financial_trading",
+        "description": "High-frequency trading risk management with real-time market analysis and automated position adjustm...",
+        "importance": 0.93,
+        "complexity": 1.0120000000000002
+      },
+      {
+        "domain": "cybersecurity",
+        "description": "Real-time network threat detection and automated incident response....",
+        "importance": 0.93,
+        "complexity": 1.034
+      },
+      {
+        "domain": "legal_technology",
+        "description": "Automated contract analysis and legal document processing....",
+        "importance": 0.93,
+        "complexity": 0.9570000000000001
+      },
+      {
+        "domain": "logistics_optimization",
+        "description": "Route optimization and supply chain management through predictive analytics....",
+        "importance": 0.93,
+        "complexity": 0.935
+      },
+      {
+        "domain": "food_safety",
+        "description": "Automated food quality inspection and contamination detection....",
+        "importance": 0.93,
+        "complexity": 0.902
+      },
+      {
+        "domain": "space_technology",
+        "description": "Automated satellite imagery analysis for earth observation and space debris tracking....",
+        "importance": 0.93,
+        "complexity": 0.9790000000000001
+      }
+    ]
+  },
+  "business_impact_analysis": {
+    "impact_distribution": {
+      "High": 26,
+      "Very High": 27,
+      "Critical": 6
+    },
+    "high_impact_domains": {
+      "autonomous_vehicles": 4,
+      "robotics_manufacturing": 5,
+      "voice_assistants": 2,
+      "computer_vision_retail": 4,
+      "gaming_ai": 4,
+      "scientific_research": 5,
+      "social_media_moderation": 3,
+      "environmental_monitoring": 3,
+      "construction_safety": 3,
+      "energy_optimization": 4,
+      "precision_agriculture": 2,
+      "healthcare_imaging": 3,
+      "financial_trading": 3,
+      "cybersecurity": 2,
+      "legal_technology": 2,
+      "sports_analytics": 1,
+      "logistics_optimization": 2,
+      "food_safety": 2,
+      "space_technology": 2
+    },
+    "avg_business_impact_score": 1.0
+  }
+}

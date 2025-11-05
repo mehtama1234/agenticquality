@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Test React App</title>
+</head>
+<body>
+    <div id="root"></div>
+    <script type="module">
+        console.log('Script loading...');
+        
+        // Check if root element exists
+        const root = document.getElementById('root');
+        if (root) {
+            console.log('Root element found');
+            root.innerHTML = '<h1>If you see this, HTML is working but React is not</h1>';
+        } else {
+            console.log('Root element NOT found');
+        }
+        
+        // Try to import React
+        import('http://localhost:5173/src/main.tsx')
+            .then(() => console.log('Main module loaded'))
+            .catch(err => {
+                console.error('Error loading main:', err);
+                document.getElementById('root').innerHTML = '<h1>Error: ' + err.message + '</h1>';
+            });
+    </script>
+</body>
+</html>

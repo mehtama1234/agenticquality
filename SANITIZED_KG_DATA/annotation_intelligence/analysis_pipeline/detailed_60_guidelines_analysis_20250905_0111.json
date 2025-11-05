@@ -1,0 +1,53 @@
+{
+  "pipeline_info": {
+    "version": "3.0_KG_Enhanced",
+    "timestamp": "20250905_0111",
+    "features": [
+      "21_categories",
+      "quality_classification",
+      "kg_entities",
+      "ai_agents"
+    ]
+  },
+  "summary": {
+    "guidelines_processed": 60,
+    "total_extractions": 2562,
+    "quality_requirements": 408,
+    "kg_entities": {
+      "guideline": 132,
+      "workflow": 462,
+      "requirement": 1434,
+      "pattern": 34,
+      "work_item": 127,
+      "cost_constraint": 62,
+      "decision": 41,
+      "metric": 109,
+      "quality_specification": 167,
+      "training": 64,
+      "edge_case": 30,
+      "tool": 236,
+      "sla": 38,
+      "human_team": 38
+    },
+    "ai_agents": 8
+  },
+  "ai_agents_list": [
+    "Quality Assessment Agent",
+    "OCR Agent",
+    "Routing Agent",
+    "Computer Vision Agent",
+    "Classification Agent",
+    "NLP Agent",
+    "Safety Agent",
+    "Translation Agent"
+  ],
+  "quality_type_distribution": {
+    "consistency": 31,
+    "accuracy": 237,
+    "security": 22,
+    "completeness": 67,
+    "compliance": 39,
+    "performance": 10,
+    "reliability": 2
+  }
+}

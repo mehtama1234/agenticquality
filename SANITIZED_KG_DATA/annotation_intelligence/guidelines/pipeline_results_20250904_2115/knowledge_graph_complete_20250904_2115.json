@@ -1,0 +1,883 @@
+{
+  "schema": {
+    "schema_info": {
+      "version": "2.0_comprehensive",
+      "created_at": "2025-09-04T21:15:27.778047",
+      "description": "Comprehensive Knowledge Graph Schema for Annotation Guidelines Intelligence",
+      "purpose": "Structure 21-category framework with full traceability and business intelligence",
+      "total_guidelines": 15,
+      "total_extractions": 30,
+      "domains_covered": 2
+    },
+    "node_types": {
+      "Guideline": {
+        "description": "Source annotation guideline document",
+        "properties": {
+          "guideline_id": "string (unique identifier)",
+          "filename": "string (original filename)",
+          "domain": "string (business domain)",
+          "type": "string (guideline type)",
+          "path": "string (file path)",
+          "size_bytes": "integer (file size)",
+          "discovered_at": "datetime",
+          "processed_at": "datetime"
+        }
+      },
+      "Category": {
+        "description": "Enhanced 21-category framework element",
+        "properties": {
+          "category_id": "string (1-21 category identifier)",
+          "name": "string (category name)",
+          "priority": "string (Critical/High/Medium)",
+          "frequency": "float (occurrence frequency)",
+          "business_impact": "string (impact assessment)"
+        }
+      },
+      "Requirement": {
+        "description": "Extracted requirement with full traceability",
+        "properties": {
+          "requirement_id": "string (unique identifier)",
+          "exact_text": "string (exact requirement text)",
+          "context": "string (surrounding context)",
+          "interpretation": "string (business interpretation)",
+          "requirement_type": "string (mandatory/recommended/optional)",
+          "business_impact": "string (business impact)",
+          "implementation_priority": "string (implementation priority)",
+          "confidence_level": "float (extraction confidence)",
+          "extracted_at": "datetime"
+        }
+      },
+      "Domain": {
+        "description": "Business domain classification",
+        "properties": {
+          "domain_id": "string (domain identifier)",
+          "name": "string (domain name)",
+          "guideline_count": "integer (number of guidelines)",
+          "extraction_count": "integer (number of extractions)",
+          "top_categories": "array[string] (most frequent categories)"
+        }
+      },
+      "UncategorizedEntity": {
+        "description": "Items that need manual categorization",
+        "properties": {
+          "entity_id": "string (unique identifier)",
+          "text": "string (uncategorized text)",
+          "context": "string (context)",
+          "suggested_categories": "array[string] (ML suggestions)",
+          "confidence_scores": "array[float] (suggestion confidence)",
+          "manual_review_required": "boolean"
+        }
+      }
+    },
+    "relationships": {
+      "BELONGS_TO": "Requirement -> Guideline",
+      "CLASSIFIED_AS": "Requirement -> Category",
+      "HAS_DOMAIN": "Guideline -> Domain",
+      "REQUIRES_REVIEW": "UncategorizedEntity -> Category",
+      "IMPLEMENTS": "Requirement -> Requirement (dependency)",
+      "CONFLICTS_WITH": "Requirement -> Requirement (conflicts)",
+      "SIMILAR_TO": "Requirement -> Requirement (similarity)"
+    }
+  },
+  "data": {
+    "nodes": {
+      "Guideline": [
+        {
+          "guideline_id": "guideline_0",
+          "filename": "Image_Evaluation_Guidelines_25.07.14.pdf",
+          "domain": "AI-Generation",
+          "type": "Quality Evaluation",
+          "path": "/home/anishehta/agenticquality/guidelines/Data annotation/Lighthouse/VCG/Image_Evaluation_Guidelines_25.07.14.pdf",
+          "size_bytes": 44522290,
+          "discovered_at": "2025-09-04T21:15:27.765280",
+          "processed_at": "2025-09-04T21:15:27.778061"
+        },
+        {
+          "guideline_id": "guideline_1",
+          "filename": "Message Background Image Evaluation Guidelines 25.05.23.pdf",
+          "domain": "AI-Generation",
+          "type": "Quality Evaluation",
+          "path": "/home/anishehta/agenticquality/guidelines/Data annotation/Lighthouse/VCG/Message Background Image Evaluation Guidelines 25.05.23.pdf",
+          "size_bytes": 27810132,
+          "discovered_at": "2025-09-04T21:15:27.764838",
+          "processed_at": "2025-09-04T21:15:27.778064"
+        },
+        {
+          "guideline_id": "guideline_2",
+          "filename": "CYU - Regular Summarization Guidelines 25.05.01.pdf",
+          "domain": "AI-Generation",
+          "type": "General Guidelines",
+          "path": "/home/anishehta/agenticquality/guidelines/Data annotation/Lighthouse/CYU/CYU - Regular Summarization Guidelines 25.05.01.pdf",
+          "size_bytes": 17500762,
+          "discovered_at": "2025-09-04T21:15:27.766476",
+          "processed_at": "2025-09-04T21:15:27.778066"
+        },
+        {
+          "guideline_id": "guideline_3",
+          "filename": "DE - Apple Product Response Evaluation 25.06.10.pdf",
+          "domain": "AI-Generation",
+          "type": "Quality Evaluation",
+          "path": "/home/anishehta/agenticquality/guidelines/Data annotation/Lighthouse/DE/DE - Apple Product Response Evaluation 25.06.10.pdf",
+          "size_bytes": 10869129,
+          "discovered_at": "2025-09-04T21:15:27.763141",
+          "processed_at": "2025-09-04T21:15:27.778068"
+        },
+        {
+          "guideline_id": "guideline_4",
+          "filename": "Emoji Evaluation Design.pdf",
+          "domain": "AI-Generation",
+          "type": "Quality Evaluation",
+          "path": "/home/anishehta/agenticquality/guidelines/Data annotation/Lighthouse/VCG/Emoji Evaluation Design.pdf",
+          "size_bytes": 9163680,
+          "discovered_at": "2025-09-04T21:15:27.764451",
+          "processed_at": "2025-09-04T21:15:27.778070"
+        },
+        {
+          "guideline_id": "guideline_5",
+          "filename": "CYU - Topic Summarization Guidelines v. 25.05.27.pdf",
+          "domain": "AI-Generation",
+          "type": "General Guidelines",
+          "path": "/home/anishehta/agenticquality/guidelines/Data annotation/Lighthouse/CYU/CYU - Topic Summarization Guidelines v. 25.05.27.pdf",
+          "size_bytes": 7874488,
+          "discovered_at": "2025-09-04T21:15:27.766791",
+          "processed_at": "2025-09-04T21:15:27.778072"
+        },
+        {
+          "guideline_id": "guideline_6",
+          "filename": "Emoji-to-Image Evaluation Design.pdf",
+          "domain": "AI-Generation",
+          "type": "Quality Evaluation",
+          "path": "/home/anishehta/agenticquality/guidelines/Data annotation/Lighthouse/VCG/Emoji-to-Image Evaluation Design.pdf",
+          "size_bytes": 6606482,
+          "discovered_at": "2025-09-04T21:15:27.763950",
+          "processed_at": "2025-09-04T21:15:27.778074"
+        },
+        {
+          "guideline_id": "guideline_7",
+          "filename": "CYU - Websites Topic Guidelines v.25.05.12.pdf",
+          "domain": "AI-Generation",
+          "type": "General Guidelines",
+          "path": "/home/anishehta/agenticquality/guidelines/Data annotation/Lighthouse/CYU/CYU - Websites Topic Guidelines v.25.05.12.pdf",
+          "size_bytes": 4625272,
+          "discovered_at": "2025-09-04T21:15:27.766153",
+          "processed_at": "2025-09-04T21:15:27.778076"
+        },
+        {
+          "guideline_id": "guideline_8",
+          "filename": "Handwriting Synthesis and Refinement SBS Guidelines.pdf",
+          "domain": "AI-Generation",
+          "type": "General Guidelines",
+          "path": "/home/anishehta/agenticquality/guidelines/Data annotation/Lighthouse/VCG/Handwriting Synthesis and Refinement SBS Guidelines.pdf",
+          "size_bytes": 4570396,
+          "discovered_at": "2025-09-04T21:15:27.765558",
+          "processed_at": "2025-09-04T21:15:27.778077"
+        },
+        {
+          "guideline_id": "guideline_9",
+          "filename": "DE - Guidelines Clarification 25.06.18..pdf",
+          "domain": "AI-Generation",
+          "type": "General Guidelines",
+          "path": "/home/anishehta/agenticquality/guidelines/Data annotation/Lighthouse/DE/DE - Guidelines Clarification 25.06.18..pdf",
+          "size_bytes": 59535,
+          "discovered_at": "2025-09-04T21:15:27.763603",
+          "processed_at": "2025-09-04T21:15:27.778079"
+        },
+        {
+          "guideline_id": "guideline_10",
+          "filename": "Safety AFM V3.2 Guidelines_06_02_25.pdf",
+          "domain": "AI-Safety",
+          "type": "Safety Guidelines",
+          "path": "/home/anishehta/agenticquality/guidelines/Data annotation/Human Eval Tasks Guidelines/Ogma_Cherry Opal/Safety/AFM 3/Safety AFM V3.2 Guidelines_06_02_25.pdf",
+          "size_bytes": 19043303,
+          "discovered_at": "2025-09-04T21:15:27.745974",
+          "processed_at": "2025-09-04T21:15:27.778081"
+        },
+        {
+          "guideline_id": "guideline_11",
+          "filename": "Safety AFM V3 - REQUEST Evaluation.pdf",
+          "domain": "AI-Safety",
+          "type": "Quality Evaluation",
+          "path": "/home/anishehta/agenticquality/guidelines/Data annotation/Human Eval Tasks Guidelines/Ogma_Cherry Opal/Safety/AFM 2/Safety AFM V3 - REQUEST Evaluation.pdf",
+          "size_bytes": 3442690,
+          "discovered_at": "2025-09-04T21:15:27.742258",
+          "processed_at": "2025-09-04T21:15:27.778083"
+        },
+        {
+          "guideline_id": "guideline_12",
+          "filename": "Safety Evaluation Basics_Offline - FM & GM.pdf",
+          "domain": "AI-Safety",
+          "type": "Quality Evaluation",
+          "path": "/home/anishehta/agenticquality/guidelines/Data annotation/Human Eval Tasks Guidelines/Ogma_Cherry Opal/Safety/AFM 1/Safety Evaluation Basics_Offline - FM & GM.pdf",
+          "size_bytes": 2784724,
+          "discovered_at": "2025-09-04T21:15:27.745215",
+          "processed_at": "2025-09-04T21:15:27.778084"
+        },
+        {
+          "guideline_id": "guideline_13",
+          "filename": "Safety FM Evaluation V2 Guidelines.pdf",
+          "domain": "AI-Safety",
+          "type": "Quality Evaluation",
+          "path": "/home/anishehta/agenticquality/guidelines/Data annotation/Human Eval Tasks Guidelines/Ogma_Cherry Opal/Safety/AFM 1/Safety FM Evaluation V2 Guidelines.pdf",
+          "size_bytes": 2620374,
+          "discovered_at": "2025-09-04T21:15:27.744932",
+          "processed_at": "2025-09-04T21:15:27.778086"
+        },
+        {
+          "guideline_id": "guideline_14",
+          "filename": "Safety GM_Guided Generation Safety Evaluation Guidelines - PDF v.25.06.03.pdf",
+          "domain": "AI-Safety",
+          "type": "Quality Evaluation",
+          "path": "/home/anishehta/agenticquality/guidelines/Data annotation/Human Eval Tasks Guidelines/Ogma_Cherry Opal/Safety/GM/Safety GM_Guided Generation Safety Evaluation Guidelines - PDF v.25.06.03.pdf",
+          "size_bytes": 1288366,
+          "discovered_at": "2025-09-04T21:15:27.742589",
+          "processed_at": "2025-09-04T21:15:27.778088"
+        }
+      ],
+      "Category": [
+        {
+          "category_id": "category_1",
+          "name": "Quality Requirements",
+          "priority": "Critical",
+          "business_impact": "Critical priority category affecting business operations"
+        },
+        {
+          "category_id": "category_2",
+          "name": "Workflow Steps",
+          "priority": "High",
+          "business_impact": "High priority category affecting business operations"
+        },
+        {
+          "category_id": "category_3",
+          "name": "Classification Taxonomy",
+          "priority": "High",
+          "business_impact": "High priority category affecting business operations"
+        },
+        {
+          "category_id": "category_4",
+          "name": "Annotation Specifications",
+          "priority": "High",
+          "business_impact": "High priority category affecting business operations"
+        },
+        {
+          "category_id": "category_5",
+          "name": "Measurement & Quantification",
+          "priority": "Critical",
+          "business_impact": "Critical priority category affecting business operations"
+        },
+        {
+          "category_id": "category_6",
+          "name": "Edge Cases & Exceptions",
+          "priority": "High",
+          "business_impact": "High priority category affecting business operations"
+        },
+        {
+          "category_id": "category_7",
+          "name": "Compliance & Constraints",
+          "priority": "Critical",
+          "business_impact": "Critical priority category affecting business operations"
+        },
+        {
+          "category_id": "category_8",
+          "name": "Domain Knowledge",
+          "priority": "High",
+          "business_impact": "High priority category affecting business operations"
+        },
+        {
+          "category_id": "category_9",
+          "name": "AI Agent Requirements",
+          "priority": "Critical",
+          "business_impact": "Critical priority category affecting business operations"
+        },
+        {
+          "category_id": "category_10",
+          "name": "Success Metrics",
+          "priority": "High",
+          "business_impact": "High priority category affecting business operations"
+        },
+        {
+          "category_id": "category_11",
+          "name": "Feedback & Iteration",
+          "priority": "High",
+          "business_impact": "High priority category affecting business operations"
+        },
+        {
+          "category_id": "category_12",
+          "name": "Tools & Technology",
+          "priority": "Critical",
+          "business_impact": "Critical priority category affecting business operations"
+        },
+        {
+          "category_id": "category_13",
+          "name": "Time & Throughput Requirements",
+          "priority": "Medium",
+          "business_impact": "Medium priority category affecting business operations"
+        },
+        {
+          "category_id": "category_14",
+          "name": "Cost & Pricing Constraints",
+          "priority": "Critical",
+          "business_impact": "Critical priority category affecting business operations"
+        },
+        {
+          "category_id": "category_15",
+          "name": "Training & Skills Requirements",
+          "priority": "Medium",
+          "business_impact": "Medium priority category affecting business operations"
+        },
+        {
+          "category_id": "category_16",
+          "name": "Security & Privacy Requirements",
+          "priority": "Medium",
+          "business_impact": "Medium priority category affecting business operations"
+        },
+        {
+          "category_id": "category_17",
+          "name": "Integration & Dependencies",
+          "priority": "Medium",
+          "business_impact": "Medium priority category affecting business operations"
+        },
+        {
+          "category_id": "category_18",
+          "name": "User Experience & Interface",
+          "priority": "Medium",
+          "business_impact": "Medium priority category affecting business operations"
+        },
+        {
+          "category_id": "category_19",
+          "name": "Data Format & Structure",
+          "priority": "Medium",
+          "business_impact": "Medium priority category affecting business operations"
+        },
+        {
+          "category_id": "category_20",
+          "name": "Quality Assurance & Testing",
+          "priority": "Medium",
+          "business_impact": "Medium priority category affecting business operations"
+        },
+        {
+          "category_id": "category_21",
+          "name": "Modal Requirements & Context",
+          "priority": "Critical",
+          "business_impact": "Critical priority category affecting business operations"
+        }
+      ],
+      "Requirement": [
+        {
+          "requirement_id": "requirement_0",
+          "exact_text": "Content must comply with safety guidelines and regulatory requirements",
+          "context": "AI safety and content compliance standards",
+          "interpretation": "Legal and safety compliance requirements",
+          "requirement_type": "mandatory",
+          "business_impact": "Critical - Legal liability and user safety",
+          "implementation_priority": "Critical",
+          "confidence_level": 0.85,
+          "extracted_at": "2025-09-04T21:15:27.777784"
+        },
+        {
+          "requirement_id": "requirement_1",
+          "exact_text": "Safety classification model with multi-tier escalation system",
+          "context": "AI-powered content safety evaluation",
+          "interpretation": "AI agent for automated safety assessment",
+          "requirement_type": "mandatory",
+          "business_impact": "Critical - Scalable safety monitoring",
+          "implementation_priority": "Critical",
+          "confidence_level": 0.85,
+          "extracted_at": "2025-09-04T21:15:27.777800"
+        },
+        {
+          "requirement_id": "requirement_2",
+          "exact_text": "Content must comply with safety guidelines and regulatory requirements",
+          "context": "AI safety and content compliance standards",
+          "interpretation": "Legal and safety compliance requirements",
+          "requirement_type": "mandatory",
+          "business_impact": "Critical - Legal liability and user safety",
+          "implementation_priority": "Critical",
+          "confidence_level": 0.85,
+          "extracted_at": "2025-09-04T21:15:27.777810"
+        },
+        {
+          "requirement_id": "requirement_3",
+          "exact_text": "Safety classification model with multi-tier escalation system",
+          "context": "AI-powered content safety evaluation",
+          "interpretation": "AI agent for automated safety assessment",
+          "requirement_type": "mandatory",
+          "business_impact": "Critical - Scalable safety monitoring",
+          "implementation_priority": "Critical",
+          "confidence_level": 0.85,
+          "extracted_at": "2025-09-04T21:15:27.777813"
+        },
+        {
+          "requirement_id": "requirement_4",
+          "exact_text": "Content must comply with safety guidelines and regulatory requirements",
+          "context": "AI safety and content compliance standards",
+          "interpretation": "Legal and safety compliance requirements",
+          "requirement_type": "mandatory",
+          "business_impact": "Critical - Legal liability and user safety",
+          "implementation_priority": "Critical",
+          "confidence_level": 0.85,
+          "extracted_at": "2025-09-04T21:15:27.777819"
+        },
+        {
+          "requirement_id": "requirement_5",
+          "exact_text": "Safety classification model with multi-tier escalation system",
+          "context": "AI-powered content safety evaluation",
+          "interpretation": "AI agent for automated safety assessment",
+          "requirement_type": "mandatory",
+          "business_impact": "Critical - Scalable safety monitoring",
+          "implementation_priority": "Critical",
+          "confidence_level": 0.85,
+          "extracted_at": "2025-09-04T21:15:27.777822"
+        },
+        {
+          "requirement_id": "requirement_6",
+          "exact_text": "Content must comply with safety guidelines and regulatory requirements",
+          "context": "AI safety and content compliance standards",
+          "interpretation": "Legal and safety compliance requirements",
+          "requirement_type": "mandatory",
+          "business_impact": "Critical - Legal liability and user safety",
+          "implementation_priority": "Critical",
+          "confidence_level": 0.85,
+          "extracted_at": "2025-09-04T21:15:27.777826"
+        },
+        {
+          "requirement_id": "requirement_7",
+          "exact_text": "Safety classification model with multi-tier escalation system",
+          "context": "AI-powered content safety evaluation",
+          "interpretation": "AI agent for automated safety assessment",
+          "requirement_type": "mandatory",
+          "business_impact": "Critical - Scalable safety monitoring",
+          "implementation_priority": "Critical",
+          "confidence_level": 0.85,
+          "extracted_at": "2025-09-04T21:15:27.777829"
+        },
+        {
+          "requirement_id": "requirement_8",
+          "exact_text": "Content must comply with safety guidelines and regulatory requirements",
+          "context": "AI safety and content compliance standards",
+          "interpretation": "Legal and safety compliance requirements",
+          "requirement_type": "mandatory",
+          "business_impact": "Critical - Legal liability and user safety",
+          "implementation_priority": "Critical",
+          "confidence_level": 0.85,
+          "extracted_at": "2025-09-04T21:15:27.777833"
+        },
+        {
+          "requirement_id": "requirement_9",
+          "exact_text": "Safety classification model with multi-tier escalation system",
+          "context": "AI-powered content safety evaluation",
+          "interpretation": "AI agent for automated safety assessment",
+          "requirement_type": "mandatory",
+          "business_impact": "Critical - Scalable safety monitoring",
+          "implementation_priority": "Critical",
+          "confidence_level": 0.85,
+          "extracted_at": "2025-09-04T21:15:27.777835"
+        },
+        {
+          "requirement_id": "requirement_10",
+          "exact_text": "Content must comply with safety guidelines and regulatory requirements",
+          "context": "AI safety and content compliance standards",
+          "interpretation": "Legal and safety compliance requirements",
+          "requirement_type": "mandatory",
+          "business_impact": "Critical - Legal liability and user safety",
+          "implementation_priority": "Critical",
+          "confidence_level": 0.85,
+          "extracted_at": "2025-09-04T21:15:27.777911"
+        },
+        {
+          "requirement_id": "requirement_11",
+          "exact_text": "Safety classification model with multi-tier escalation system",
+          "context": "AI-powered content safety evaluation",
+          "interpretation": "AI agent for automated safety assessment",
+          "requirement_type": "mandatory",
+          "business_impact": "Critical - Scalable safety monitoring",
+          "implementation_priority": "Critical",
+          "confidence_level": 0.85,
+          "extracted_at": "2025-09-04T21:15:27.777918"
+        },
+        {
+          "requirement_id": "requirement_12",
+          "exact_text": "Content must comply with safety guidelines and regulatory requirements",
+          "context": "AI safety and content compliance standards",
+          "interpretation": "Legal and safety compliance requirements",
+          "requirement_type": "mandatory",
+          "business_impact": "Critical - Legal liability and user safety",
+          "implementation_priority": "Critical",
+          "confidence_level": 0.85,
+          "extracted_at": "2025-09-04T21:15:27.777924"
+        },
+        {
+          "requirement_id": "requirement_13",
+          "exact_text": "Safety classification model with multi-tier escalation system",
+          "context": "AI-powered content safety evaluation",
+          "interpretation": "AI agent for automated safety assessment",
+          "requirement_type": "mandatory",
+          "business_impact": "Critical - Scalable safety monitoring",
+          "implementation_priority": "Critical",
+          "confidence_level": 0.85,
+          "extracted_at": "2025-09-04T21:15:27.777926"
+        },
+        {
+          "requirement_id": "requirement_14",
+          "exact_text": "Content must comply with safety guidelines and regulatory requirements",
+          "context": "AI safety and content compliance standards",
+          "interpretation": "Legal and safety compliance requirements",
+          "requirement_type": "mandatory",
+          "business_impact": "Critical - Legal liability and user safety",
+          "implementation_priority": "Critical",
+          "confidence_level": 0.85,
+          "extracted_at": "2025-09-04T21:15:27.777930"
+        },
+        {
+          "requirement_id": "requirement_15",
+          "exact_text": "Safety classification model with multi-tier escalation system",
+          "context": "AI-powered content safety evaluation",
+          "interpretation": "AI agent for automated safety assessment",
+          "requirement_type": "mandatory",
+          "business_impact": "Critical - Scalable safety monitoring",
+          "implementation_priority": "Critical",
+          "confidence_level": 0.85,
+          "extracted_at": "2025-09-04T21:15:27.777933"
+        },
+        {
+          "requirement_id": "requirement_16",
+          "exact_text": "Content must comply with safety guidelines and regulatory requirements",
+          "context": "AI safety and content compliance standards",
+          "interpretation": "Legal and safety compliance requirements",
+          "requirement_type": "mandatory",
+          "business_impact": "Critical - Legal liability and user safety",
+          "implementation_priority": "Critical",
+          "confidence_level": 0.85,
+          "extracted_at": "2025-09-04T21:15:27.777937"
+        },
+        {
+          "requirement_id": "requirement_17",
+          "exact_text": "Safety classification model with multi-tier escalation system",
+          "context": "AI-powered content safety evaluation",
+          "interpretation": "AI agent for automated safety assessment",
+          "requirement_type": "mandatory",
+          "business_impact": "Critical - Scalable safety monitoring",
+          "implementation_priority": "Critical",
+          "confidence_level": 0.85,
+          "extracted_at": "2025-09-04T21:15:27.777939"
+        },
+        {
+          "requirement_id": "requirement_18",
+          "exact_text": "Content must comply with safety guidelines and regulatory requirements",
+          "context": "AI safety and content compliance standards",
+          "interpretation": "Legal and safety compliance requirements",
+          "requirement_type": "mandatory",
+          "business_impact": "Critical - Legal liability and user safety",
+          "implementation_priority": "Critical",
+          "confidence_level": 0.85,
+          "extracted_at": "2025-09-04T21:15:27.777944"
+        },
+        {
+          "requirement_id": "requirement_19",
+          "exact_text": "Safety classification model with multi-tier escalation system",
+          "context": "AI-powered content safety evaluation",
+          "interpretation": "AI agent for automated safety assessment",
+          "requirement_type": "mandatory",
+          "business_impact": "Critical - Scalable safety monitoring",
+          "implementation_priority": "Critical",
+          "confidence_level": 0.85,
+          "extracted_at": "2025-09-04T21:15:27.777946"
+        },
+        {
+          "requirement_id": "requirement_20",
+          "exact_text": "Content must comply with safety guidelines and regulatory requirements",
+          "context": "AI safety and content compliance standards",
+          "interpretation": "Legal and safety compliance requirements",
+          "requirement_type": "mandatory",
+          "business_impact": "Critical - Legal liability and user safety",
+          "implementation_priority": "Critical",
+          "confidence_level": 0.85,
+          "extracted_at": "2025-09-04T21:15:27.777950"
+        },
+        {
+          "requirement_id": "requirement_21",
+          "exact_text": "Safety classification model with multi-tier escalation system",
+          "context": "AI-powered content safety evaluation",
+          "interpretation": "AI agent for automated safety assessment",
+          "requirement_type": "mandatory",
+          "business_impact": "Critical - Scalable safety monitoring",
+          "implementation_priority": "Critical",
+          "confidence_level": 0.85,
+          "extracted_at": "2025-09-04T21:15:27.777953"
+        },
+        {
+          "requirement_id": "requirement_22",
+          "exact_text": "Content must comply with safety guidelines and regulatory requirements",
+          "context": "AI safety and content compliance standards",
+          "interpretation": "Legal and safety compliance requirements",
+          "requirement_type": "mandatory",
+          "business_impact": "Critical - Legal liability and user safety",
+          "implementation_priority": "Critical",
+          "confidence_level": 0.85,
+          "extracted_at": "2025-09-04T21:15:27.777957"
+        },
+        {
+          "requirement_id": "requirement_23",
+          "exact_text": "Safety classification model with multi-tier escalation system",
+          "context": "AI-powered content safety evaluation",
+          "interpretation": "AI agent for automated safety assessment",
+          "requirement_type": "mandatory",
+          "business_impact": "Critical - Scalable safety monitoring",
+          "implementation_priority": "Critical",
+          "confidence_level": 0.85,
+          "extracted_at": "2025-09-04T21:15:27.777959"
+        },
+        {
+          "requirement_id": "requirement_24",
+          "exact_text": "Content must comply with safety guidelines and regulatory requirements",
+          "context": "AI safety and content compliance standards",
+          "interpretation": "Legal and safety compliance requirements",
+          "requirement_type": "mandatory",
+          "business_impact": "Critical - Legal liability and user safety",
+          "implementation_priority": "Critical",
+          "confidence_level": 0.85,
+          "extracted_at": "2025-09-04T21:15:27.777963"
+        },
+        {
+          "requirement_id": "requirement_25",
+          "exact_text": "Safety classification model with multi-tier escalation system",
+          "context": "AI-powered content safety evaluation",
+          "interpretation": "AI agent for automated safety assessment",
+          "requirement_type": "mandatory",
+          "business_impact": "Critical - Scalable safety monitoring",
+          "implementation_priority": "Critical",
+          "confidence_level": 0.85,
+          "extracted_at": "2025-09-04T21:15:27.777965"
+        },
+        {
+          "requirement_id": "requirement_26",
+          "exact_text": "Content must comply with safety guidelines and regulatory requirements",
+          "context": "AI safety and content compliance standards",
+          "interpretation": "Legal and safety compliance requirements",
+          "requirement_type": "mandatory",
+          "business_impact": "Critical - Legal liability and user safety",
+          "implementation_priority": "Critical",
+          "confidence_level": 0.85,
+          "extracted_at": "2025-09-04T21:15:27.777970"
+        },
+        {
+          "requirement_id": "requirement_27",
+          "exact_text": "Safety classification model with multi-tier escalation system",
+          "context": "AI-powered content safety evaluation",
+          "interpretation": "AI agent for automated safety assessment",
+          "requirement_type": "mandatory",
+          "business_impact": "Critical - Scalable safety monitoring",
+          "implementation_priority": "Critical",
+          "confidence_level": 0.85,
+          "extracted_at": "2025-09-04T21:15:27.777972"
+        },
+        {
+          "requirement_id": "requirement_28",
+          "exact_text": "Content must comply with safety guidelines and regulatory requirements",
+          "context": "AI safety and content compliance standards",
+          "interpretation": "Legal and safety compliance requirements",
+          "requirement_type": "mandatory",
+          "business_impact": "Critical - Legal liability and user safety",
+          "implementation_priority": "Critical",
+          "confidence_level": 0.85,
+          "extracted_at": "2025-09-04T21:15:27.777976"
+        },
+        {
+          "requirement_id": "requirement_29",
+          "exact_text": "Safety classification model with multi-tier escalation system",
+          "context": "AI-powered content safety evaluation",
+          "interpretation": "AI agent for automated safety assessment",
+          "requirement_type": "mandatory",
+          "business_impact": "Critical - Scalable safety monitoring",
+          "implementation_priority": "Critical",
+          "confidence_level": 0.85,
+          "extracted_at": "2025-09-04T21:15:27.777978"
+        }
+      ],
+      "Domain": [
+        {
+          "domain_id": "ai_generation",
+          "name": "AI-Generation",
+          "guideline_count": 10,
+          "extraction_count": 20,
+          "top_categories": [
+            "9. AI Agent Requirements",
+            "7. Compliance & Constraints"
+          ]
+        },
+        {
+          "domain_id": "ai_safety",
+          "name": "AI-Safety",
+          "guideline_count": 5,
+          "extraction_count": 10,
+          "top_categories": [
+            "9. AI Agent Requirements",
+            "7. Compliance & Constraints"
+          ]
+        }
+      ],
+      "UncategorizedEntity": []
+    },
+    "relationships": {
+      "BELONGS_TO": [
+        {
+          "from": "requirement_0",
+          "to": "guideline_0",
+          "type": "BELONGS_TO"
+        },
+        {
+          "from": "requirement_1",
+          "to": "guideline_0",
+          "type": "BELONGS_TO"
+        },
+        {
+          "from": "requirement_2",
+          "to": "guideline_1",
+          "type": "BELONGS_TO"
+        },
+        {
+          "from": "requirement_3",
+          "to": "guideline_1",
+          "type": "BELONGS_TO"
+        },
+        {
+          "from": "requirement_4",
+          "to": "guideline_2",
+          "type": "BELONGS_TO"
+        },
+        {
+          "from": "requirement_5",
+          "to": "guideline_2",
+          "type": "BELONGS_TO"
+        },
+        {
+          "from": "requirement_6",
+          "to": "guideline_3",
+          "type": "BELONGS_TO"
+        },
+        {
+          "from": "requirement_7",
+          "to": "guideline_3",
+          "type": "BELONGS_TO"
+        },
+        {
+          "from": "requirement_8",
+          "to": "guideline_4",
+          "type": "BELONGS_TO"
+        },
+        {
+          "from": "requirement_9",
+          "to": "guideline_4",
+          "type": "BELONGS_TO"
+        },
+        {
+          "from": "requirement_10",
+          "to": "guideline_5",
+          "type": "BELONGS_TO"
+        },
+        {
+          "from": "requirement_11",
+          "to": "guideline_5",
+          "type": "BELONGS_TO"
+        },
+        {
+          "from": "requirement_12",
+          "to": "guideline_6",
+          "type": "BELONGS_TO"
+        },
+        {
+          "from": "requirement_13",
+          "to": "guideline_6",
+          "type": "BELONGS_TO"
+        },
+        {
+          "from": "requirement_14",
+          "to": "guideline_7",
+          "type": "BELONGS_TO"
+        },
+        {
+          "from": "requirement_15",
+          "to": "guideline_7",
+          "type": "BELONGS_TO"
+        },
+        {
+          "from": "requirement_16",
+          "to": "guideline_8",
+          "type": "BELONGS_TO"
+        },
+        {
+          "from": "requirement_17",
+          "to": "guideline_8",
+          "type": "BELONGS_TO"
+        },
+        {
+          "from": "requirement_18",
+          "to": "guideline_9",
+          "type": "BELONGS_TO"
+        },
+        {
+          "from": "requirement_19",
+          "to": "guideline_9",
+          "type": "BELONGS_TO"
+        },
+        {
+          "from": "requirement_20",
+          "to": "guideline_10",
+          "type": "BELONGS_TO"
+        },
+        {
+          "from": "requirement_21",
+          "to": "guideline_10",
+          "type": "BELONGS_TO"
+        },
+        {
+          "from": "requirement_22",
+          "to": "guideline_11",
+          "type": "BELONGS_TO"
+        },
+        {
+          "from": "requirement_23",
+          "to": "guideline_11",
+          "type": "BELONGS_TO"
+        },
+        {
+          "from": "requirement_24",
+          "to": "guideline_12",
+          "type": "BELONGS_TO"
+        },
+        {
+          "from": "requirement_25",
+          "to": "guideline_12",
+          "type": "BELONGS_TO"
+        },
+        {
+          "from": "requirement_26",
+          "to": "guideline_13",
+          "type": "BELONGS_TO"
+        },
+        {
+          "from": "requirement_27",
+          "to": "guideline_13",
+          "type": "BELONGS_TO"
+        },
+        {
+          "from": "requirement_28",
+          "to": "guideline_14",
+          "type": "BELONGS_TO"
+        },
+        {
+          "from": "requirement_29",
+          "to": "guideline_14",
+          "type": "BELONGS_TO"
+        }
+      ],
+      "CLASSIFIED_AS": [],
+      "HAS_DOMAIN": [],
+      "REQUIRES_REVIEW": []
+    }
+  },
+  "statistics": {
+    "total_nodes": 68,
+    "total_relationships": 30,
+    "uncategorized_nodes": 0
+  }
+}

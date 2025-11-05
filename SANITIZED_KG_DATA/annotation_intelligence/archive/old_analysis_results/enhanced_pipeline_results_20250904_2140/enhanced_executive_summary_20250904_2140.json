@@ -1,0 +1,44 @@
+{
+  "overview": {
+    "guidelines_analyzed": 15,
+    "requirements_extracted": 2367,
+    "domains_covered": 2,
+    "enhanced_analysis": true
+  },
+  "key_findings": {
+    "complexity_insights": {
+      "high_complexity_count": 0,
+      "most_common_factor": [
+        "compliance_critical",
+        2
+      ]
+    },
+    "quantitative_metrics": {
+      "avg_accuracy_target": 0.0,
+      "most_common_time_unit": [],
+      "total_metrics": 0
+    },
+    "interdependencies": {
+      "dependency_complexity": 0,
+      "enhancement_opportunities": 0
+    },
+    "priority_distribution": {
+      "High": 811,
+      "Critical": 1556
+    }
+  },
+  "business_impact": {
+    "time_reduction_percentage": 79.0,
+    "cost_reduction_percentage": 65.0,
+    "implementation_timeline_months": 12,
+    "complexity_adjusted": true,
+    "average_complexity_score": 1.0
+  },
+  "recommendations": [
+    "Prioritize 1556 Critical category requirements",
+    "Address 0 high-complexity requirements first",
+    "Implement quantitative metrics tracking for 0 identified metrics",
+    "Plan for 12-month implementation timeline",
+    "Consider phased rollout starting with lowest complexity requirements"
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "metadata": {
+    "id": "guideline-college_qa",
+    "source": "guideline",
+    "domain": "education",
+    "label": "College-Level Q&A Guidelines",
+    "description": "Educational content quality assurance guidelines",
+    "icon": "GraduationCap",
+    "primaryColor": "#8B5CF6",
+    "accentColor": "#F3F4F6",
+    "lastUpdated": "2025-09-28T14:59:38.390096",
+    "dataCompleteness": 100
+  },
+  "guidelines": {
+    "total": 1,
+    "processed": 1,
+    "items": [
+      {
+        "id": "college_qa",
+        "title": "College-Level Q&A Guidelines",
+        "domain": "education",
+        "pages": 0,
+        "dateProcessed": "2025-09-28T14:59:38.390113",
+        "extractionTime": 0
+      }
+    ]
+  },
+  "agents": {
+    "total": 0,
+    "byType": {
+      "aiAgents": 0,
+      "qualityAgents": 0,
+      "hybridAgents": 0
+    },
+    "items": []
+  },
+  "rubrics": {
+    "total": 0,
+    "byType": {
+      "BINARY": 0,
+      "THRESHOLD": 0,
+      "MULTI_CRITERIA": 0,
+      "HYBRID": 0,
+      "CUSTOM": 0
+    },
+    "items": []
+  },
+  "requirements": {
+    "total": 0,
+    "byCategory": {},
+    "byPriority": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "items": []
+  },
+  "extractionCategories": {
+    "total": 0,
+    "items": []
+  },
+  "workflow": {
+    "stages": [],
+    "totalDuration": "0 minutes",
+    "automationLevel": 0,
+    "qualityGates": []
+  },
+  "personas": {
+    "total": 0,
+    "items": []
+  },
+  "knowledgeGraph": {
+    "nodes": 0,
+    "relationships": 0,
+    "items": []
+  },
+  "businessMetrics": {
+    "timeReduction": {
+      "current": "120 minutes",
+      "optimized": "120 minutes",
+      "percentage": 40
+    },
+    "accuracyImprovement": {
+      "baseline": 70,
+      "current": 70,
+      "target": 95
+    },
+    "costSavings": {
+      "annual": 0,
+      "perTransaction": 25,
+      "breakdown": {
+        "automation": 0.0,
+        "quality_improvement": 0.0
+      }
+    },
+    "scaleCapability": {
+      "current": 100,
+      "optimized": 100,
+      "multiplier": 2
+    },
+    "automationRate": {
+      "current": 25,
+      "target": 30,
+      "fullyAutomated": 10,
+      "semiAutomated": 20
+    },
+    "roi": {
+      "months": 12,
+      "totalSavings": 0,
+      "investmentRequired": 0
+    }
+  },
+  "humanFeedback": {
+    "total": 0,
+    "approvalRate": 85,
+    "correctionRate": 15,
+    "items": [],
+    "learningInsights": [
+      {
+        "id": "insight_001",
+        "pattern": "Domain-specific validation improves accuracy",
+        "frequency": 8,
+        "impact": "high",
+        "recommendation": "Implement domain-specific quality gates",
+        "priority": "high",
+        "confidenceGain": 12
+      }
+    ]
+  },
+  "universalComponents": [
+    {
+      "id": "comp_001",
+      "name": "Domain-Specific Validator",
+      "coverage": "100%",
+      "reusability": 85,
+      "purpose": "Validates content according to domain rules",
+      "status": "ready"
+    },
+    {
+      "id": "comp_002",
+      "name": "Quality Gate Orchestrator",
+      "coverage": "95%",
+      "reusability": 90,
+      "purpose": "Manages quality checkpoints in workflow",
+      "status": "ready"
+    }
+  ]
+}

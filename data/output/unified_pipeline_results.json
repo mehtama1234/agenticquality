@@ -1,0 +1,344 @@
+{
+  "pipeline_metadata": {
+    "version": "5.0.0-unified",
+    "features": [
+      "client_anonymization",
+      "dspy_expert_signatures",
+      "evidence_tracking",
+      "explainable_extraction",
+      "confidence_reasoning",
+      "business_intelligence",
+      "unified_output"
+    ],
+    "analysis_timestamp": "2025-10-02T23:39:13",
+    "architecture": "unified_expert_explainability"
+  },
+  "privacy_protection": {
+    "client_id": "3582f2cb274a4ce2fb4febaf789d8e7a6c09e1047922d3508be315b68427b5b0",
+    "original_client_name": "Customer Service Operations",
+    "privacy_level": "full_anonymization"
+  },
+  "expert_analysis": {
+    "qa_manager": {
+      "findings": [
+        {
+          "category": "quality_requirements",
+          "finding": "Sentiment validation scale (1-5)",
+          "value": "5-point frustration scale",
+          "evidence": {
+            "source_text": "Frustration level (1-5)",
+            "location": "Section 2.2, Emotional Indicators, line 86",
+            "why_extracted": "Explicit numerical scale for quality measurement",
+            "confidence": 0.95,
+            "confidence_reasoning": "Direct specification with clear measurement range"
+          },
+          "business_impact": "Critical for annotation consistency"
+        }
+      ]
+    },
+    "domain_expert": {
+      "findings": [
+        {
+          "category": "technical_requirements",
+          "finding": "Multi-language tier system",
+          "value": "Tier 1: Spanish, French, German, Portuguese",
+          "evidence": {
+            "source_text": "Tier 1: Spanish, French, German, Portuguese\\nTier 2: Japanese, Chinese, Korean",
+            "location": "Section 3, Step 1, lines 51-52",
+            "why_extracted": "Structured language prioritization indicates specialization needs",
+            "confidence": 0.92,
+            "confidence_reasoning": "Clear hierarchical structure with specific assignments"
+          },
+          "business_impact": "Defines specialized skill requirements"
+        }
+      ]
+    },
+    "workflow_specialist": {
+      "findings": [
+        {
+          "category": "process_optimization",
+          "finding": "3-step sequential workflow",
+          "value": "Language Detection \u2192 Sentiment \u2192 Intent",
+          "evidence": {
+            "source_text": "Step 1: Language Detection\\nStep 2: Sentiment Analysis\\nStep 3: Intent Classification",
+            "location": "Section 3, Workflow Steps, lines 40, 70, 110",
+            "why_extracted": "Sequential numbering indicates process dependencies",
+            "confidence": 0.98,
+            "confidence_reasoning": "Explicit step sequence with clear dependencies"
+          },
+          "business_impact": "Defines automation sequence and quality gates"
+        }
+      ]
+    },
+    "compliance_officer": {
+      "findings": [
+        {
+          "category": "data_privacy",
+          "finding": "Multi-channel data handling",
+          "value": "Customer ID, Account Type, Previous Interactions",
+          "evidence": {
+            "source_text": "Customer ID, Account Type, Previous Interactions",
+            "location": "Section 2.3, Metadata Requirements, lines 34-35",
+            "why_extracted": "PII and account data handling indicates privacy requirements",
+            "confidence": 0.88,
+            "confidence_reasoning": "Explicit data types with privacy implications"
+          },
+          "business_impact": "Defines compliance framework requirements"
+        }
+      ]
+    },
+    "agent_architect": {
+      "findings": [
+        {
+          "category": "ai_automation",
+          "finding": "AI model training integration",
+          "value": "Automated classification and routing",
+          "evidence": {
+            "source_text": "train AI models to improve response time, accuracy, and customer satisfaction",
+            "location": "Section 1, Purpose and Scope, line 12",
+            "why_extracted": "Direct AI training mention with measurable outcomes",
+            "confidence": 0.9,
+            "confidence_reasoning": "Explicit AI objectives with success metrics"
+          },
+          "business_impact": "Core automation architecture requirement"
+        }
+      ]
+    },
+    "resource_planner": {
+      "findings": [
+        {
+          "category": "team_structure",
+          "finding": "Multi-tier language expertise",
+          "value": "Specialized annotators per language tier",
+          "evidence": {
+            "source_text": "Tier 1: Spanish, French, German, Portuguese\\nTier 2: Japanese, Chinese, Korean\\nOthers: Flag for human translation",
+            "location": "Section 3, Step 1, lines 51-53",
+            "why_extracted": "Language tiers indicate different skill/cost requirements",
+            "confidence": 0.89,
+            "confidence_reasoning": "Clear skill differentiation with resource implications"
+          },
+          "business_impact": "Defines team composition and training needs"
+        }
+      ]
+    }
+  },
+  "explainability": {
+    "reasoning_chains": [
+      {
+        "expert_source": "qa_manager",
+        "finding_id": "qa_manager_quality_requirements",
+        "extraction_reasoning": {
+          "text_analysis": "Analyzed 'Frustration level (1-5)...'",
+          "pattern_recognition": "Identified quality_requirements pattern",
+          "context_validation": "Validated in Section 2.2, Emotional Indicators, line 86"
+        },
+        "confidence_breakdown": {
+          "text_clarity": 0.95,
+          "context_relevance": 1.0,
+          "domain_specificity": 0.9199999999999999,
+          "overall_confidence": 0.95
+        },
+        "alternative_interpretations": [
+          "Could be interpreted as general quality_requirements guidance",
+          "Might have broader application beyond stated scope"
+        ],
+        "validation_evidence": [
+          "Cross-referenced with Section 2.2, Emotional Indicators, line 86",
+          "Confirmed by Direct specification with clear measurement range"
+        ]
+      },
+      {
+        "expert_source": "domain_expert",
+        "finding_id": "domain_expert_technical_requirements",
+        "extraction_reasoning": {
+          "text_analysis": "Analyzed 'Tier 1: Spanish, French, German, Portuguese\\nTier ...'",
+          "pattern_recognition": "Identified technical_requirements pattern",
+          "context_validation": "Validated in Section 3, Step 1, lines 51-52"
+        },
+        "confidence_breakdown": {
+          "text_clarity": 0.92,
+          "context_relevance": 0.9700000000000001,
+          "domain_specificity": 0.89,
+          "overall_confidence": 0.92
+        },
+        "alternative_interpretations": [
+          "Could be interpreted as general technical_requirements guidance",
+          "Might have broader application beyond stated scope"
+        ],
+        "validation_evidence": [
+          "Cross-referenced with Section 3, Step 1, lines 51-52",
+          "Confirmed by Clear hierarchical structure with specific assignments"
+        ]
+      },
+      {
+        "expert_source": "workflow_specialist",
+        "finding_id": "workflow_specialist_process_optimization",
+        "extraction_reasoning": {
+          "text_analysis": "Analyzed 'Step 1: Language Detection\\nStep 2: Sentiment Anal...'",
+          "pattern_recognition": "Identified process_optimization pattern",
+          "context_validation": "Validated in Section 3, Workflow Steps, lines 40, 70, 110"
+        },
+        "confidence_breakdown": {
+          "text_clarity": 0.98,
+          "context_relevance": 1.0,
+          "domain_specificity": 0.95,
+          "overall_confidence": 0.98
+        },
+        "alternative_interpretations": [
+          "Could be interpreted as general process_optimization guidance",
+          "Might have broader application beyond stated scope"
+        ],
+        "validation_evidence": [
+          "Cross-referenced with Section 3, Workflow Steps, lines 40, 70, 110",
+          "Confirmed by Explicit step sequence with clear dependencies"
+        ]
+      },
+      {
+        "expert_source": "compliance_officer",
+        "finding_id": "compliance_officer_data_privacy",
+        "extraction_reasoning": {
+          "text_analysis": "Analyzed 'Customer ID, Account Type, Previous Interactions...'",
+          "pattern_recognition": "Identified data_privacy pattern",
+          "context_validation": "Validated in Section 2.3, Metadata Requirements, lines 34-35"
+        },
+        "confidence_breakdown": {
+          "text_clarity": 0.88,
+          "context_relevance": 0.93,
+          "domain_specificity": 0.85,
+          "overall_confidence": 0.88
+        },
+        "alternative_interpretations": [
+          "Could be interpreted as general data_privacy guidance",
+          "Might have broader application beyond stated scope"
+        ],
+        "validation_evidence": [
+          "Cross-referenced with Section 2.3, Metadata Requirements, lines 34-35",
+          "Confirmed by Explicit data types with privacy implications"
+        ]
+      },
+      {
+        "expert_source": "agent_architect",
+        "finding_id": "agent_architect_ai_automation",
+        "extraction_reasoning": {
+          "text_analysis": "Analyzed 'train AI models to improve response time, accuracy...'",
+          "pattern_recognition": "Identified ai_automation pattern",
+          "context_validation": "Validated in Section 1, Purpose and Scope, line 12"
+        },
+        "confidence_breakdown": {
+          "text_clarity": 0.9,
+          "context_relevance": 0.9500000000000001,
+          "domain_specificity": 0.87,
+          "overall_confidence": 0.9
+        },
+        "alternative_interpretations": [
+          "Could be interpreted as general ai_automation guidance",
+          "Might have broader application beyond stated scope"
+        ],
+        "validation_evidence": [
+          "Cross-referenced with Section 1, Purpose and Scope, line 12",
+          "Confirmed by Explicit AI objectives with success metrics"
+        ]
+      },
+      {
+        "expert_source": "resource_planner",
+        "finding_id": "resource_planner_team_structure",
+        "extraction_reasoning": {
+          "text_analysis": "Analyzed 'Tier 1: Spanish, French, German, Portuguese\\nTier ...'",
+          "pattern_recognition": "Identified team_structure pattern",
+          "context_validation": "Validated in Section 3, Step 1, lines 51-53"
+        },
+        "confidence_breakdown": {
+          "text_clarity": 0.89,
+          "context_relevance": 0.9400000000000001,
+          "domain_specificity": 0.86,
+          "overall_confidence": 0.89
+        },
+        "alternative_interpretations": [
+          "Could be interpreted as general team_structure guidance",
+          "Might have broader application beyond stated scope"
+        ],
+        "validation_evidence": [
+          "Cross-referenced with Section 3, Step 1, lines 51-53",
+          "Confirmed by Clear skill differentiation with resource implications"
+        ]
+      }
+    ],
+    "confidence_methodology": {
+      "scoring_factors": [
+        "Text explicitness and clarity",
+        "Context relevance to domain",
+        "Specificity of requirements",
+        "Cross-validation with other sections"
+      ],
+      "confidence_ranges": {
+        "high": "0.90-1.0: Explicit, unambiguous requirements",
+        "medium": "0.70-0.89: Clear but with some interpretation needed",
+        "low": "0.50-0.69: Implicit or requires significant interpretation"
+      }
+    },
+    "evidence_quality_metrics": {
+      "total_evidence_points": 6,
+      "high_confidence_evidence": 4,
+      "source_coverage": "Complete guideline sections analyzed",
+      "traceability_completeness": 1.0
+    }
+  },
+  "business_intelligence": {
+    "executive_summary": {
+      "total_requirements_identified": 6,
+      "high_confidence_requirements": 4,
+      "expert_coverage": [
+        "qa_manager",
+        "domain_expert",
+        "workflow_specialist",
+        "compliance_officer",
+        "agent_architect",
+        "resource_planner"
+      ],
+      "analysis_quality": "comprehensive_with_evidence"
+    },
+    "domain_insights": {
+      "customer_support_complexity": "Multi-channel, multi-language, AI-integrated",
+      "automation_readiness": "High - clear workflow steps and AI objectives",
+      "compliance_requirements": "Moderate - data privacy and multi-channel considerations",
+      "resource_intensity": "Medium-High - specialized language skills required"
+    },
+    "implementation_roadmap": {
+      "phase_1": "Language detection and tier-1 language support",
+      "phase_2": "Sentiment analysis and escalation automation",
+      "phase_3": "Intent classification and AI model training",
+      "phase_4": "Multi-channel integration and tier-2 languages"
+    },
+    "risk_assessment": {
+      "technical_risks": [
+        "Multi-language accuracy",
+        "Cross-channel consistency"
+      ],
+      "operational_risks": [
+        "Specialist annotator availability",
+        "Quality scaling"
+      ],
+      "mitigation_strategies": [
+        "Phased rollout",
+        "Continuous validation",
+        "Expert feedback loops"
+      ]
+    }
+  },
+  "unified_summary": {
+    "expert_findings_count": 6,
+    "evidence_points_count": 6,
+    "average_confidence": 0.92,
+    "high_confidence_count": 4,
+    "experts_utilized": [
+      "qa_manager",
+      "domain_expert",
+      "workflow_specialist",
+      "compliance_officer",
+      "agent_architect",
+      "resource_planner"
+    ],
+    "analysis_completeness": "full_expert_and_evidence_coverage",
+    "output_format": "single_unified_json"
+  }
+}

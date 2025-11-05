@@ -1,0 +1,23 @@
+{
+  "timestamp": "2025-09-13T17:06:43.252259",
+  "files_processed": 1,
+  "successful": 1,
+  "total_violations_fixed": 17936,
+  "results": [
+    {
+      "success": true,
+      "violations_fixed": 17936,
+      "output_path": "/home/anishehta/agenticquality/SANITIZED_KG_DATA/main_kg_sanitized.json",
+      "validation": {
+        "safe": false,
+        "violations": [
+          "Found forbidden term: Amazon",
+          "Found forbidden term: Meta",
+          "Found forbidden term: Polaris",
+          "Found forbidden term: SOP"
+        ],
+        "file_size": 9457907
+      }
+    }
+  ]
+}

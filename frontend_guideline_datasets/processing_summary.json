@@ -1,0 +1,18 @@
+{
+  "total_processed": 10,
+  "domains": [
+    "text_collection",
+    "multilingual",
+    "privacy",
+    "localization",
+    "ecommerce",
+    "text_quality",
+    "data_collection",
+    "education",
+    "computer_vision"
+  ],
+  "total_agents": 0,
+  "total_rubrics": 0,
+  "total_requirements": 0,
+  "processed_at": "2025-09-28T14:59:38.603374"
+}

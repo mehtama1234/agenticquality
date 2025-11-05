@@ -1,0 +1,1124 @@
+{
+  "unified_dynamic_kg_mockup": {
+    "meta": {
+      "purpose": "Complete unified mockup for Dynamic KG with all features using Lucide React icons",
+      "created_for": "Figma Design Team",
+      "includes": "Decision tracking, patterns, multi-modal, human control, workflows",
+      "icon_system": "Lucide React with standardized sizing and containers",
+      "design_system": "Glass morphism with OKLCH colors"
+    },
+    "navigation": {
+      "primary_sections": [
+        {
+          "name": "Decision Stream",
+          "icon": "BarChart3",
+          "icon_size": "h-4 w-4",
+          "icon_container": "w-8 h-8 rounded-lg bg-primary text-primary-foreground",
+          "path": "/decisions",
+          "badge": "LIVE",
+          "badge_color": "insight",
+          "badge_class": "px-2 py-1 text-xs rounded-full bg-insight-subtle text-insight",
+          "subsections": [
+            {
+              "name": "Live Feed",
+              "icon": "Activity",
+              "icon_size": "h-3 w-3"
+            },
+            {
+              "name": "Decision History",
+              "icon": "Clock",
+              "icon_size": "h-3 w-3"
+            },
+            {
+              "name": "Chain of Thought",
+              "icon": "GitBranch",
+              "icon_size": "h-3 w-3"
+            },
+            {
+              "name": "Explainability",
+              "icon": "HelpCircle",
+              "icon_size": "h-3 w-3"
+            }
+          ]
+        },
+        {
+          "name": "Pattern Intelligence",
+          "icon": "Brain",
+          "icon_size": "h-4 w-4",
+          "icon_container": "w-8 h-8 rounded-lg bg-insight text-white",
+          "path": "/patterns",
+          "badge": "3 new",
+          "badge_color": "warning",
+          "badge_class": "px-2 py-1 text-xs rounded-full bg-warning text-warning-foreground",
+          "subsections": [
+            {
+              "name": "Active Patterns",
+              "icon": "TrendingUp",
+              "icon_size": "h-3 w-3"
+            },
+            {
+              "name": "Learning Center",
+              "icon": "GraduationCap",
+              "icon_size": "h-3 w-3"
+            },
+            {
+              "name": "Edge Cases",
+              "icon": "AlertTriangle",
+              "icon_size": "h-3 w-3"
+            },
+            {
+              "name": "Predictions",
+              "icon": "Crystal",
+              "icon_size": "h-3 w-3"
+            }
+          ]
+        },
+        {
+          "name": "Multi-Modal Quality",
+          "icon": "Target",
+          "icon_size": "h-4 w-4",
+          "icon_container": "w-8 h-8 rounded-lg bg-success text-white",
+          "path": "/quality",
+          "badge": null,
+          "subsections": [
+            {
+              "name": "Modality Performance",
+              "icon": "PieChart",
+              "icon_size": "h-3 w-3"
+            },
+            {
+              "name": "Cross-Modal Analysis",
+              "icon": "Shuffle",
+              "icon_size": "h-3 w-3"
+            },
+            {
+              "name": "Quality Metrics",
+              "icon": "Award",
+              "icon_size": "h-3 w-3"
+            },
+            {
+              "name": "RLHF Feedback",
+              "icon": "MessageSquare",
+              "icon_size": "h-3 w-3"
+            }
+          ]
+        },
+        {
+          "name": "Agent Management",
+          "icon": "Bot",
+          "icon_size": "h-4 w-4",
+          "icon_container": "w-8 h-8 rounded-lg bg-info text-white",
+          "path": "/agents",
+          "badge": "27 active",
+          "badge_color": "success",
+          "badge_class": "px-2 py-1 text-xs rounded-full bg-success text-success-foreground",
+          "subsections": [
+            {
+              "name": "Performance Grid",
+              "icon": "Grid3x3",
+              "icon_size": "h-3 w-3"
+            },
+            {
+              "name": "Agent Generation",
+              "icon": "Plus",
+              "icon_size": "h-3 w-3"
+            },
+            {
+              "name": "Testing Lab",
+              "icon": "FlaskConical",
+              "icon_size": "h-3 w-3"
+            },
+            {
+              "name": "Configuration",
+              "icon": "Settings",
+              "icon_size": "h-3 w-3"
+            }
+          ]
+        },
+        {
+          "name": "Human Control",
+          "icon": "Shield",
+          "icon_size": "h-4 w-4",
+          "icon_container": "w-8 h-8 rounded-lg bg-warning text-warning-foreground",
+          "path": "/control",
+          "badge": "3 pending",
+          "badge_color": "warning",
+          "badge_class": "px-2 py-1 text-xs rounded-full bg-warning text-warning-foreground",
+          "subsections": [
+            {
+              "name": "Override Queue",
+              "icon": "ListTodo",
+              "icon_size": "h-3 w-3"
+            },
+            {
+              "name": "Emergency Controls",
+              "icon": "AlertOctagon",
+              "icon_size": "h-3 w-3"
+            },
+            {
+              "name": "Audit Trail",
+              "icon": "ScrollText",
+              "icon_size": "h-3 w-3"
+            },
+            {
+              "name": "Permissions",
+              "icon": "Key",
+              "icon_size": "h-3 w-3"
+            }
+          ]
+        },
+        {
+          "name": "Workflow Design",
+          "icon": "Zap",
+          "icon_size": "h-4 w-4",
+          "icon_container": "w-8 h-8 rounded-lg bg-metric text-white",
+          "path": "/workflows",
+          "badge": null,
+          "subsections": [
+            {
+              "name": "Visual Builder",
+              "icon": "Workflow",
+              "icon_size": "h-3 w-3"
+            },
+            {
+              "name": "Templates",
+              "icon": "Layout",
+              "icon_size": "h-3 w-3"
+            },
+            {
+              "name": "Optimization",
+              "icon": "Gauge",
+              "icon_size": "h-3 w-3"
+            },
+            {
+              "name": "Deployment",
+              "icon": "Rocket",
+              "icon_size": "h-3 w-3"
+            }
+          ]
+        },
+        {
+          "name": "Knowledge Graph",
+          "icon": "Network",
+          "icon_size": "h-4 w-4",
+          "icon_container": "w-8 h-8 rounded-lg bg-primary text-primary-foreground",
+          "path": "/knowledge",
+          "badge": null,
+          "subsections": [
+            {
+              "name": "Usage Analytics",
+              "icon": "BarChart",
+              "icon_size": "h-3 w-3"
+            },
+            {
+              "name": "Query Patterns",
+              "icon": "Search",
+              "icon_size": "h-3 w-3"
+            },
+            {
+              "name": "Updates",
+              "icon": "RefreshCw",
+              "icon_size": "h-3 w-3"
+            },
+            {
+              "name": "Coverage",
+              "icon": "Map",
+              "icon_size": "h-3 w-3"
+            }
+          ]
+        }
+      ],
+      "quick_actions": {
+        "emergency": {
+          "pause_all": {
+            "label": "Pause All",
+            "icon": "Pause",
+            "icon_size": "h-4 w-4",
+            "icon_container": "w-8 h-8 rounded-lg bg-warning text-warning-foreground",
+            "button_class": "px-4 py-2 rounded-lg bg-warning text-warning-foreground font-medium hover-lift",
+            "severity": "warning",
+            "requires_confirmation": true
+          },
+          "stop_all": {
+            "label": "Emergency Stop",
+            "icon": "Square",
+            "icon_size": "h-4 w-4",
+            "icon_container": "w-8 h-8 rounded-lg bg-destructive text-destructive-foreground",
+            "button_class": "px-4 py-2 rounded-lg bg-destructive text-destructive-foreground font-medium hover-lift",
+            "severity": "critical",
+            "requires_confirmation": true
+          }
+        },
+        "common": [
+          {
+            "action": "Apply Learnings",
+            "count": 2,
+            "icon": "Lightbulb",
+            "icon_size": "h-4 w-4",
+            "color": "insight",
+            "button_class": "flex items-center gap-2 px-3 py-2 text-sm rounded-lg hover:bg-insight-subtle transition-colors"
+          },
+          {
+            "action": "Review Queue",
+            "count": 12,
+            "icon": "Eye",
+            "icon_size": "h-4 w-4",
+            "color": "primary",
+            "button_class": "flex items-center gap-2 px-3 py-2 text-sm rounded-lg hover:bg-primary-subtle transition-colors"
+          },
+          {
+            "action": "Adjust Thresholds",
+            "count": 3,
+            "icon": "Settings",
+            "icon_size": "h-4 w-4",
+            "color": "muted",
+            "button_class": "flex items-center gap-2 px-3 py-2 text-sm rounded-lg hover:bg-muted transition-colors"
+          },
+          {
+            "action": "Export Reports",
+            "count": null,
+            "icon": "FileText",
+            "icon_size": "h-4 w-4",
+            "color": "muted",
+            "button_class": "flex items-center gap-2 px-3 py-2 text-sm rounded-lg hover:bg-muted transition-colors"
+          }
+        ]
+      }
+    },
+    "unified_dashboard": {
+      "hero_metrics": [
+        {
+          "title": "Annotations at Scale",
+          "icon": "Activity",
+          "icon_size": "h-4 w-4",
+          "icon_color": "text-primary",
+          "value": "52,847",
+          "subtitle": "Today",
+          "change": "+18%",
+          "trend": "up",
+          "trend_icon": "TrendingUp",
+          "trend_color": "text-success",
+          "sparkline": [
+            38,
+            42,
+            45,
+            48,
+            51,
+            49,
+            52,
+            55,
+            53,
+            58
+          ],
+          "team_equivalent": "Work of 67 annotators",
+          "team_icon": "Users",
+          "consistency_score": "94.3%",
+          "geographic_coverage": "12 regions",
+          "card_class": "p-4 glass-morphism rounded-lg hover-lift"
+        },
+        {
+          "title": "Quality at Scale",
+          "icon": "Award",
+          "icon_size": "h-4 w-4",
+          "icon_color": "text-success",
+          "value": "95.3%",
+          "change": "+3.2%",
+          "trend": "up",
+          "trend_icon": "TrendingUp",
+          "trend_color": "text-success",
+          "target": "95%",
+          "progress": 0.953,
+          "benchmark": "+73% vs traditional QA",
+          "benchmark_icon": "Trophy",
+          "by_modality": {
+            "text": 0.962,
+            "image": 0.948,
+            "audio": 0.873,
+            "video": 0.915
+          },
+          "card_class": "p-4 glass-morphism rounded-lg hover-lift"
+        },
+        {
+          "title": "RLHF Impact",
+          "icon": "Brain",
+          "icon_size": "h-4 w-4",
+          "icon_color": "text-insight",
+          "value": "+3.2%",
+          "subtitle": "Accuracy gain/week",
+          "change": "+0.8%",
+          "trend": "up",
+          "trend_icon": "TrendingUp",
+          "trend_color": "text-success",
+          "feedback_today": 1234,
+          "learning_velocity": "287 updates/hour",
+          "velocity_icon": "Gauge",
+          "model_improvements": 23,
+          "human_corrections_incorporated": 892,
+          "pulse_indicator": "w-2 h-2 rounded-full bg-insight animate-pulse",
+          "card_class": "p-4 glass-morphism rounded-lg hover-lift"
+        },
+        {
+          "title": "Benchmark Score",
+          "icon": "Trophy",
+          "icon_size": "h-4 w-4",
+          "icon_color": "text-warning",
+          "value": "A+",
+          "subtitle": "Industry leader",
+          "vs_traditional": "+73% efficiency",
+          "vs_industry_avg": "Top 5%",
+          "rank_icon": "Medal",
+          "cost_per_quality": "$0.42",
+          "cost_icon": "DollarSign",
+          "roi_timeframe": "6 months",
+          "card_class": "p-4 glass-morphism rounded-lg hover-lift"
+        }
+      ],
+      "live_decision_feed": [
+        {
+          "id": "dec_001",
+          "timestamp": "14:32:17",
+          "clock_icon": "Clock",
+          "agent": {
+            "id": "cv_001",
+            "name": "Medical Vision Agent",
+            "icon": "Eye",
+            "icon_size": "h-5 w-5",
+            "icon_container": "w-10 h-10 rounded-lg bg-insight text-white flex items-center justify-center",
+            "type": "computer_vision"
+          },
+          "decision": {
+            "type": "classification",
+            "type_icon": "Tag",
+            "summary": "Chest X-ray: Pneumonia detected",
+            "confidence": 0.88,
+            "confidence_color": "text-warning",
+            "status": "escalated",
+            "status_icon": "AlertTriangle",
+            "status_color": "text-warning",
+            "reason": "Below 95% medical threshold"
+          },
+          "workflow": {
+            "step": 3,
+            "total_steps": 5,
+            "progress_icon": "ArrowRight",
+            "workflow_name": "Medical Imaging Pipeline"
+          },
+          "modality": "image",
+          "modality_icon": "Image",
+          "chain_of_thought": [
+            "Image quality assessment: High (score: 0.92)",
+            "Feature extraction: 15 pneumonia markers identified",
+            "Confidence calculation: 88% (below 95% threshold)",
+            "Triggering human review protocol"
+          ],
+          "performance": {
+            "execution_time_ms": 1847,
+            "time_icon": "Timer",
+            "tokens_used": 2450,
+            "token_icon": "Hash",
+            "gpu_utilization": 0.82,
+            "gpu_icon": "Cpu"
+          },
+          "actions": [
+            {
+              "label": "View Reasoning",
+              "icon": "GitBranch",
+              "class": "px-3 py-1.5 text-xs font-medium rounded-lg bg-primary text-primary-foreground"
+            },
+            {
+              "label": "Override",
+              "icon": "Edit",
+              "class": "px-3 py-1.5 text-xs font-medium rounded-lg border"
+            }
+          ]
+        },
+        {
+          "id": "dec_002",
+          "timestamp": "14:32:19",
+          "clock_icon": "Clock",
+          "agent": {
+            "id": "nlp_003",
+            "name": "Document Analyzer",
+            "icon": "FileText",
+            "icon_size": "h-5 w-5",
+            "icon_container": "w-10 h-10 rounded-lg bg-info text-white flex items-center justify-center",
+            "type": "nlp"
+          },
+          "decision": {
+            "type": "extraction",
+            "type_icon": "Search",
+            "summary": "Invoice processed: $45,678.90",
+            "confidence": 0.97,
+            "confidence_color": "text-success",
+            "status": "success",
+            "status_icon": "CheckCircle",
+            "status_color": "text-success",
+            "auto_approved": true
+          },
+          "workflow": {
+            "step": 2,
+            "total_steps": 3,
+            "progress_icon": "ArrowRight",
+            "workflow_name": "Financial Document Processing"
+          },
+          "modality": "text",
+          "modality_icon": "FileText",
+          "extracted_data": {
+            "invoice_number": "INV-2024-0892",
+            "amount": 45678.9,
+            "vendor": "TechCorp Solutions",
+            "due_date": "2024-10-15"
+          },
+          "actions": [
+            {
+              "label": "View Details",
+              "icon": "ExternalLink",
+              "class": "px-3 py-1.5 text-xs font-medium rounded-lg bg-success text-success-foreground"
+            },
+            {
+              "label": "Export",
+              "icon": "Download",
+              "class": "px-3 py-1.5 text-xs font-medium rounded-lg border"
+            }
+          ]
+        }
+      ],
+      "pattern_alerts": [
+        {
+          "pattern_id": "pat_001",
+          "type": "error",
+          "type_icon": "AlertCircle",
+          "severity": "high",
+          "severity_color": "destructive",
+          "title": "OCR Failures on Scanned Invoices",
+          "description": "34 failures in last 2 hours",
+          "affected_agents": [
+            "ocr_001",
+            "ocr_002"
+          ],
+          "agent_icon": "Bot",
+          "recommendation": {
+            "action": "Enable image preprocessing",
+            "action_icon": "Image",
+            "impact": "Reduce errors by ~25%",
+            "impact_icon": "TrendingDown",
+            "effort": "5 minutes",
+            "effort_icon": "Clock",
+            "confidence": "high",
+            "confidence_icon": "CheckCircle"
+          },
+          "examples": [
+            {
+              "time": "14:15",
+              "document": "scan_892.pdf",
+              "error": "low_quality",
+              "error_icon": "AlertTriangle"
+            },
+            {
+              "time": "14:23",
+              "document": "scan_897.pdf",
+              "error": "low_quality",
+              "error_icon": "AlertTriangle"
+            }
+          ],
+          "learning_ready": true,
+          "learning_icon": "GraduationCap",
+          "card_class": "p-4 rounded-lg border bg-destructive/10 border-destructive/20"
+        },
+        {
+          "pattern_id": "pat_002",
+          "type": "escalation",
+          "type_icon": "ArrowUp",
+          "severity": "medium",
+          "severity_color": "warning",
+          "title": "Medical Confidence Below Threshold",
+          "description": "67 escalations today (40% increase)",
+          "trend_icon": "TrendingUp",
+          "affected_agents": [
+            "cv_001",
+            "cv_002"
+          ],
+          "agent_icon": "Bot",
+          "current_threshold": 0.95,
+          "actual_average": 0.89,
+          "threshold_icon": "Gauge",
+          "recommendation": {
+            "action": "Lower threshold to 92% for validated cases",
+            "action_icon": "Settings",
+            "impact": "Reduce escalations by 35%",
+            "impact_icon": "TrendingDown",
+            "risk": "medium",
+            "risk_icon": "AlertTriangle",
+            "requires_approval": true,
+            "approval_icon": "Shield"
+          },
+          "card_class": "p-4 rounded-lg border bg-warning/10 border-warning/20"
+        }
+      ],
+      "multi_modal_performance": {
+        "overall_quality_score": 0.923,
+        "score_icon": "Award",
+        "by_modality": [
+          {
+            "type": "text",
+            "icon": "FileText",
+            "icon_size": "h-4 w-4",
+            "icon_color": "text-info",
+            "score": 0.962,
+            "volume": 8234,
+            "volume_icon": "Hash",
+            "trend": "stable",
+            "trend_icon": "Minus",
+            "trend_color": "text-muted-foreground",
+            "top_issue": "Handwritten text recognition",
+            "issue_icon": "Edit"
+          },
+          {
+            "type": "image",
+            "icon": "Image",
+            "icon_size": "h-4 w-4",
+            "icon_color": "text-insight",
+            "score": 0.948,
+            "volume": 3421,
+            "volume_icon": "Hash",
+            "trend": "improving",
+            "trend_icon": "TrendingUp",
+            "trend_color": "text-success",
+            "top_issue": "Low light conditions",
+            "issue_icon": "Sun"
+          },
+          {
+            "type": "audio",
+            "icon": "Mic",
+            "icon_size": "h-4 w-4",
+            "icon_color": "text-success",
+            "score": 0.873,
+            "volume": 1876,
+            "volume_icon": "Hash",
+            "trend": "declining",
+            "trend_icon": "TrendingDown",
+            "trend_color": "text-destructive",
+            "top_issue": "Background noise >60dB",
+            "issue_icon": "Volume2"
+          },
+          {
+            "type": "video",
+            "icon": "Video",
+            "icon_size": "h-4 w-4",
+            "icon_color": "text-warning",
+            "score": 0.915,
+            "volume": 743,
+            "volume_icon": "Hash",
+            "trend": "stable",
+            "trend_icon": "Minus",
+            "trend_color": "text-muted-foreground",
+            "top_issue": "Motion blur detection",
+            "issue_icon": "Move"
+          }
+        ],
+        "cross_modal_insights": [
+          {
+            "insight": "Audio+Video fusion improves accuracy by 12%",
+            "insight_icon": "Shuffle",
+            "applicable_to": "Customer support analysis",
+            "implementation": "ready",
+            "status_icon": "CheckCircle",
+            "status_color": "text-success"
+          },
+          {
+            "insight": "Text+Image context reduces ambiguity by 28%",
+            "insight_icon": "Shuffle",
+            "applicable_to": "Document processing",
+            "implementation": "testing",
+            "status_icon": "TestTube",
+            "status_color": "text-warning"
+          }
+        ]
+      },
+      "human_control_status": {
+        "mode": "normal",
+        "mode_icon": "CheckCircle",
+        "mode_color": "text-success",
+        "active_interventions": 3,
+        "intervention_icon": "Hand",
+        "pending_reviews": 12,
+        "review_icon": "Eye",
+        "emergency_available": true,
+        "emergency_icon": "AlertOctagon",
+        "control_hierarchy": {
+          "users_online": {
+            "admin": {
+              "count": 2,
+              "icon": "Shield",
+              "color": "text-destructive"
+            },
+            "reviewer": {
+              "count": 5,
+              "icon": "Eye",
+              "color": "text-warning"
+            },
+            "user": {
+              "count": 23,
+              "icon": "User",
+              "color": "text-muted-foreground"
+            }
+          }
+        },
+        "recent_overrides": [
+          {
+            "time": "14:28",
+            "time_icon": "Clock",
+            "user": "Dr. Sarah Chen",
+            "user_icon": "User",
+            "user_role": "Medical Expert",
+            "role_icon": "Stethoscope",
+            "action": "Approved low-confidence medical classification",
+            "action_icon": "CheckCircle",
+            "action_color": "text-success",
+            "reason": "Clinical context supports diagnosis"
+          },
+          {
+            "time": "14:15",
+            "time_icon": "Clock",
+            "user": "Mike Rodriguez",
+            "user_icon": "User",
+            "user_role": "Financial Analyst",
+            "role_icon": "Calculator",
+            "action": "Rejected invoice extraction",
+            "action_icon": "XCircle",
+            "action_color": "text-destructive",
+            "reason": "Duplicate submission detected"
+          }
+        ],
+        "queue": [
+          {
+            "priority": "high",
+            "priority_icon": "ArrowUp",
+            "priority_color": "text-destructive",
+            "decision_id": "dec_001",
+            "type": "Medical classification",
+            "type_icon": "Stethoscope",
+            "waiting_time": "2 min",
+            "time_icon": "Clock",
+            "assigned_to": "Medical Review Team",
+            "team_icon": "Users"
+          },
+          {
+            "priority": "medium",
+            "priority_icon": "Minus",
+            "priority_color": "text-warning",
+            "decision_id": "dec_045",
+            "type": "Contract terms extraction",
+            "type_icon": "FileText",
+            "waiting_time": "5 min",
+            "time_icon": "Clock",
+            "assigned_to": null,
+            "unassigned_icon": "UserX"
+          }
+        ]
+      },
+      "workflow_optimization": {
+        "active_workflows": 12,
+        "workflow_icon": "Workflow",
+        "total_time_saved": "847 hours this week",
+        "time_icon": "Clock",
+        "top_optimizations": [
+          {
+            "workflow": "Medical Imaging Pipeline",
+            "workflow_icon": "Activity",
+            "before": "45 min/case",
+            "after": "12 min/case",
+            "reduction": "73%",
+            "reduction_icon": "TrendingDown",
+            "reduction_color": "text-success",
+            "cases_processed": 234,
+            "case_icon": "Hash"
+          },
+          {
+            "workflow": "Invoice Processing",
+            "workflow_icon": "Receipt",
+            "before": "15 min/doc",
+            "after": "2 min/doc",
+            "reduction": "87%",
+            "reduction_icon": "TrendingDown",
+            "reduction_color": "text-success",
+            "cases_processed": 1876,
+            "case_icon": "Hash"
+          }
+        ],
+        "ai_human_distribution": {
+          "fully_automated": {
+            "value": 0.68,
+            "icon": "Bot",
+            "color": "text-success"
+          },
+          "ai_assisted": {
+            "value": 0.24,
+            "icon": "Users",
+            "color": "text-info"
+          },
+          "human_only": {
+            "value": 0.08,
+            "icon": "User",
+            "color": "text-warning"
+          }
+        }
+      },
+      "knowledge_graph_usage": {
+        "queries_today": 45678,
+        "query_icon": "Search",
+        "unique_patterns": 234,
+        "pattern_icon": "Network",
+        "top_queries": [
+          {
+            "query": "Domain context lookups",
+            "query_icon": "Database",
+            "count": 12453,
+            "count_icon": "Hash",
+            "avg_response_time": "12ms",
+            "time_icon": "Timer",
+            "cache_hit_rate": 0.87,
+            "cache_icon": "HardDrive"
+          },
+          {
+            "query": "Accuracy threshold checks",
+            "query_icon": "Gauge",
+            "count": 8976,
+            "count_icon": "Hash",
+            "avg_response_time": "8ms",
+            "time_icon": "Timer",
+            "cache_hit_rate": 0.92,
+            "cache_icon": "HardDrive"
+          },
+          {
+            "query": "Error pattern matching",
+            "query_icon": "AlertTriangle",
+            "count": 6234,
+            "count_icon": "Hash",
+            "avg_response_time": "23ms",
+            "time_icon": "Timer",
+            "cache_hit_rate": 0.76,
+            "cache_icon": "HardDrive"
+          }
+        ],
+        "knowledge_impact": {
+          "decisions_influenced": 0.89,
+          "influence_icon": "TrendingUp",
+          "confidence_boost_avg": 0.12,
+          "boost_icon": "ArrowUp",
+          "error_reduction": 0.34,
+          "reduction_icon": "TrendingDown",
+          "learning_velocity": "287 updates/day",
+          "velocity_icon": "Zap"
+        }
+      },
+      "agent_generation_status": {
+        "agents_in_development": 3,
+        "development_icon": "Wrench",
+        "pipeline": [
+          {
+            "agent": "Multi-lingual Text Analyzer",
+            "agent_icon": "Languages",
+            "phase": "Testing",
+            "phase_icon": "TestTube",
+            "progress": 0.87,
+            "progress_icon": "BarChart",
+            "eta": "2 hours",
+            "time_icon": "Clock",
+            "test_results": {
+              "passed": {
+                "count": 156,
+                "icon": "CheckCircle",
+                "color": "text-success"
+              },
+              "failed": {
+                "count": 12,
+                "icon": "XCircle",
+                "color": "text-destructive"
+              },
+              "pending": {
+                "count": 34,
+                "icon": "Clock",
+                "color": "text-warning"
+              }
+            }
+          },
+          {
+            "agent": "Video Scene Detector",
+            "agent_icon": "Video",
+            "phase": "Code Generation",
+            "phase_icon": "Code",
+            "progress": 0.45,
+            "progress_icon": "BarChart",
+            "eta": "6 hours",
+            "time_icon": "Clock",
+            "capabilities_identified": 23,
+            "capability_icon": "List"
+          }
+        ],
+        "success_metrics": {
+          "agents_deployed_mtd": {
+            "value": 5,
+            "icon": "Rocket"
+          },
+          "average_generation_time": {
+            "value": "18 hours",
+            "icon": "Clock"
+          },
+          "first_try_success_rate": {
+            "value": 0.78,
+            "icon": "Target"
+          }
+        }
+      }
+    },
+    "interaction_states": {
+      "hover_previews": {
+        "decision_card": {
+          "shows": [
+            "Full reasoning chain",
+            "Performance metrics",
+            "Related patterns"
+          ],
+          "delay_ms": 300,
+          "hover_class": "hover-lift transform transition-all duration-300",
+          "expanded_icon": "ChevronDown",
+          "preview_icons": {
+            "reasoning": "GitBranch",
+            "performance": "Gauge",
+            "patterns": "Network"
+          }
+        },
+        "pattern_card": {
+          "shows": [
+            "Example decisions",
+            "Trend graph",
+            "Quick actions"
+          ],
+          "delay_ms": 200,
+          "hover_class": "hover:shadow-lg transition-shadow",
+          "action_icon": "ArrowRight",
+          "preview_icons": {
+            "examples": "List",
+            "trends": "TrendingUp",
+            "actions": "Settings"
+          }
+        },
+        "agent_status": {
+          "shows": [
+            "Recent decisions",
+            "Performance trend",
+            "Resource usage"
+          ],
+          "delay_ms": 400,
+          "hover_class": "hover:bg-muted/50 transition-colors",
+          "status_icons": {
+            "active": {
+              "icon": "CheckCircle",
+              "color": "text-success"
+            },
+            "warning": {
+              "icon": "AlertTriangle",
+              "color": "text-warning"
+            },
+            "error": {
+              "icon": "AlertCircle",
+              "color": "text-destructive"
+            }
+          },
+          "preview_icons": {
+            "decisions": "BarChart3",
+            "performance": "TrendingUp",
+            "resources": "Cpu"
+          }
+        }
+      },
+      "click_behaviors": {
+        "decision": {
+          "action": "Expand to full explainability view",
+          "icon": "Maximize2",
+          "class": "cursor-pointer"
+        },
+        "pattern": {
+          "action": "Open pattern analysis with recommendations",
+          "icon": "ExternalLink",
+          "class": "cursor-pointer"
+        },
+        "agent": {
+          "action": "Navigate to agent detail dashboard",
+          "icon": "ArrowRight",
+          "class": "cursor-pointer"
+        },
+        "metric": {
+          "action": "Drill down to detailed analytics",
+          "icon": "ZoomIn",
+          "class": "cursor-pointer"
+        }
+      },
+      "keyboard_shortcuts": {
+        "space": {
+          "action": "Pause/Resume live feed",
+          "icon": "Play",
+          "alt_icon": "Pause",
+          "key_class": "kbd"
+        },
+        "e": {
+          "action": "Open emergency controls",
+          "icon": "AlertTriangle",
+          "key_class": "kbd"
+        },
+        "r": {
+          "action": "Refresh current view",
+          "icon": "RefreshCw",
+          "key_class": "kbd"
+        },
+        "cmd+k": {
+          "action": "Quick search",
+          "icon": "Search",
+          "key_class": "kbd"
+        },
+        "cmd+/": {
+          "action": "Toggle help",
+          "icon": "HelpCircle",
+          "key_class": "kbd"
+        }
+      }
+    },
+    "responsive_breakpoints": {
+      "desktop_full": {
+        "min_width": 1920,
+        "layout": "4-column grid with sidebar",
+        "features": "All features enabled",
+        "icon_size": "h-5 w-5",
+        "card_padding": "p-6",
+        "navigation_icon": "Menu"
+      },
+      "desktop": {
+        "min_width": 1440,
+        "layout": "3-column grid with collapsible sidebar",
+        "features": "All features enabled",
+        "icon_size": "h-4 w-4",
+        "card_padding": "p-4",
+        "sidebar_toggle_icon": "PanelLeft"
+      },
+      "tablet": {
+        "min_width": 768,
+        "layout": "2-column with bottom navigation",
+        "features": "Core features, simplified visualizations",
+        "icon_size": "h-4 w-4",
+        "card_padding": "p-4",
+        "collapse_icon": "ChevronUp",
+        "bottom_nav_icons": {
+          "dashboard": "LayoutDashboard",
+          "agents": "Bot",
+          "quality": "Award",
+          "settings": "Settings"
+        }
+      },
+      "mobile": {
+        "max_width": 767,
+        "layout": "Single column with tabs",
+        "features": "Essential metrics and actions only",
+        "icon_size": "h-3 w-3",
+        "card_padding": "p-3",
+        "menu_icon": "Menu",
+        "tab_icons": {
+          "overview": "Home",
+          "alerts": "Bell",
+          "controls": "Settings"
+        }
+      }
+    },
+    "glass_morphism_system": {
+      "primary_glass": {
+        "class": "glass-morphism",
+        "background": "rgba(255, 255, 255, 0.8)",
+        "backdrop_filter": "blur(24px)",
+        "border": "1px solid rgba(255, 255, 255, 0.18)",
+        "box_shadow": "0 8px 32px 0 rgba(31, 38, 135, 0.37)",
+        "border_radius": "12px",
+        "padding": "24px"
+      },
+      "strong_glass": {
+        "class": "glass-morphism-strong",
+        "background": "rgba(255, 255, 255, 0.95)",
+        "backdrop_filter": "blur(40px)",
+        "box_shadow": "0 25px 50px -12px rgba(0, 0, 0, 0.25)"
+      },
+      "hover_effects": {
+        "lift": {
+          "class": "hover-lift",
+          "transform": "translateY(-2px)",
+          "shadow_increase": "0 10px 40px -10px rgba(31, 38, 135, 0.5)",
+          "transition": "all 300ms cubic-bezier(0.4, 0, 0.2, 1)"
+        }
+      }
+    },
+    "lucide_icon_reference": {
+      "status_health": [
+        "CheckCircle",
+        "AlertTriangle",
+        "Shield",
+        "Eye",
+        "Activity"
+      ],
+      "analytics_intelligence": [
+        "Brain",
+        "Target",
+        "TrendingUp",
+        "BarChart3",
+        "PieChart"
+      ],
+      "business_revenue": [
+        "DollarSign",
+        "ShoppingCart",
+        "Users",
+        "Star"
+      ],
+      "actions_controls": [
+        "Settings",
+        "RefreshCw",
+        "Play",
+        "Pause",
+        "Zap"
+      ],
+      "navigation_structure": [
+        "ChevronRight",
+        "ChevronDown",
+        "ArrowUp",
+        "ArrowDown",
+        "ArrowRight"
+      ],
+      "modality_types": [
+        "FileText",
+        "Image",
+        "Mic",
+        "Video"
+      ],
+      "agent_types": [
+        "Bot",
+        "Eye",
+        "Brain",
+        "Cpu"
+      ],
+      "time_related": [
+        "Clock",
+        "Timer",
+        "Calendar"
+      ],
+      "data_analysis": [
+        "Database",
+        "Network",
+        "Search",
+        "Hash",
+        "BarChart"
+      ],
+      "user_interaction": [
+        "User",
+        "Users",
+        "Hand",
+        "MessageSquare"
+      ]
+    }
+  }
+}

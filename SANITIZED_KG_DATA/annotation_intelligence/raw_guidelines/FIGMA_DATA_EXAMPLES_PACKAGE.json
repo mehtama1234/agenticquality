@@ -1,0 +1,646 @@
+{
+  "design_data_package": {
+    "package_info": {
+      "created_for": "Figma UX Design Team",
+      "purpose": "Real data examples for annotation guidelines intelligence platform",
+      "created_at": "2025-09-04",
+      "data_source": "20 processed annotation guidelines with 3,427 requirements"
+    },
+    "sample_personas_with_queries": {
+      "executive_decision_maker": {
+        "name": "Sarah Chen, VP of Operations",
+        "typical_queries": [
+          "Show me all critical requirements with budget impact > $50K",
+          "What's the ROI projection for AI automation initiatives?",
+          "Which domains have the highest compliance risk?"
+        ],
+        "dashboard_priorities": [
+          "Cost Impact",
+          "Risk Assessment",
+          "ROI Metrics",
+          "Implementation Timeline"
+        ]
+      },
+      "operations_manager": {
+        "name": "Mike Rodriguez, Operations Manager",
+        "typical_queries": [
+          "What requirements must be completed before Q2 2025?",
+          "Show dependencies for medical imaging implementation",
+          "Which requirements need Quality Team approval?"
+        ],
+        "dashboard_priorities": [
+          "Implementation Status",
+          "Team Assignments",
+          "Dependencies",
+          "Timeline"
+        ]
+      },
+      "compliance_officer": {
+        "name": "Dr. Lisa Wang, Compliance Officer",
+        "typical_queries": [
+          "Show all HIPAA requirements across medical guidelines",
+          "Which requirements are mandatory vs recommended?",
+          "Find all data retention and encryption requirements"
+        ],
+        "dashboard_priorities": [
+          "Regulatory Requirements",
+          "Mandatory vs Optional",
+          "Risk Level",
+          "Audit Trail"
+        ]
+      },
+      "ai_engineer": {
+        "name": "Alex Kumar, Senior ML Engineer",
+        "typical_queries": [
+          "Which requirements can be automated with >90% accuracy?",
+          "Show technical specifications for Computer Vision Agent",
+          "What training data is needed for NLP requirements?"
+        ],
+        "dashboard_priorities": [
+          "Automation Opportunities",
+          "Technical Specs",
+          "Agent Performance",
+          "Development Status"
+        ]
+      },
+      "domain_expert": {
+        "name": "Dr. Emily Foster, Medical Imaging Specialist",
+        "typical_queries": [
+          "Show all medical imaging quality thresholds",
+          "Which requirements need clinical expertise validation?",
+          "Find annotation specifications for DICOM files"
+        ],
+        "dashboard_priorities": [
+          "Domain-Specific Requirements",
+          "Quality Standards",
+          "Validation Needs",
+          "Expert Review Queue"
+        ]
+      }
+    },
+    "sample_dashboard_metrics": {
+      "overview_cards": [
+        {
+          "title": "Total Guidelines",
+          "value": "20",
+          "subtitle": "Processed and analyzed",
+          "trend": "+5 this month",
+          "color": "blue",
+          "click_action": "Navigate to Guidelines Library"
+        },
+        {
+          "title": "Total Requirements",
+          "value": "3,427",
+          "subtitle": "Extracted with traceability",
+          "trend": "+847 from latest batch",
+          "color": "green",
+          "click_action": "Navigate to Requirements Explorer"
+        },
+        {
+          "title": "Critical Requirements",
+          "value": "584",
+          "subtitle": "Need immediate attention",
+          "trend": "17% of total",
+          "color": "red",
+          "click_action": "Filter to Critical priority"
+        },
+        {
+          "title": "AI Automation Ready",
+          "value": "67%",
+          "subtitle": "Requirements can be automated",
+          "trend": "2,297 requirements",
+          "color": "purple",
+          "click_action": "Navigate to AI Agents Portfolio"
+        },
+        {
+          "title": "Potential Savings",
+          "value": "$1.2M",
+          "subtitle": "Annual cost reduction estimate",
+          "trend": "Based on 60-80% time savings",
+          "color": "green",
+          "click_action": "Navigate to Cost Analysis"
+        }
+      ],
+      "domain_distribution": {
+        "chart_type": "donut",
+        "data": [
+          {
+            "domain": "Amazon",
+            "count": 7,
+            "percentage": 35,
+            "color": "#FF9500"
+          },
+          {
+            "domain": "Medical",
+            "count": 1,
+            "percentage": 5,
+            "color": "#10B981"
+          },
+          {
+            "domain": "Safety",
+            "count": 2,
+            "percentage": 10,
+            "color": "#EF4444"
+          },
+          {
+            "domain": "Speech",
+            "count": 3,
+            "percentage": 15,
+            "color": "#3B82F6"
+          },
+          {
+            "domain": "Data Collection",
+            "count": 4,
+            "percentage": 20,
+            "color": "#8B5CF6"
+          },
+          {
+            "domain": "Other",
+            "count": 3,
+            "percentage": 15,
+            "color": "#6B7280"
+          }
+        ]
+      },
+      "priority_heatmap": {
+        "categories": [
+          {
+            "name": "Quality Requirements",
+            "critical": 62,
+            "high": 45,
+            "medium": 28,
+            "low": 12
+          },
+          {
+            "name": "AI Agent Requirements",
+            "critical": 69,
+            "high": 38,
+            "medium": 22,
+            "low": 8
+          },
+          {
+            "name": "Tools & Technology",
+            "critical": 102,
+            "high": 67,
+            "medium": 45,
+            "low": 18
+          },
+          {
+            "name": "Cost & Pricing",
+            "critical": 38,
+            "high": 29,
+            "medium": 15,
+            "low": 6
+          }
+        ]
+      }
+    },
+    "sample_search_results": {
+      "query": "accuracy requirements above 95%",
+      "results_count": 23,
+      "results": [
+        {
+          "requirement_id": "req_001",
+          "title": "Medical Image Classification Accuracy",
+          "snippet": "Must achieve 95% accuracy for medical image classification with inter-annotator agreement >0.85",
+          "category": "Quality Requirements",
+          "priority": "Critical",
+          "source": "Medical_Guidelines.pdf, Page 12",
+          "domain": "Medical Imaging",
+          "business_impact": "Prevents costly misdiagnosis errors",
+          "stakeholder": "Quality Team",
+          "tags": [
+            "accuracy",
+            "medical",
+            "threshold",
+            "classification"
+          ]
+        },
+        {
+          "requirement_id": "req_047",
+          "title": "OCR Processing Accuracy Standard",
+          "snippet": "OCR Agent must achieve 98.5% accuracy for financial document processing",
+          "category": "AI Agent Requirements",
+          "priority": "Critical",
+          "source": "Financial_Processing_SOP.pdf, Page 8",
+          "domain": "Financial Processing",
+          "business_impact": "Ensures accurate financial data extraction",
+          "stakeholder": "AI Team",
+          "tags": [
+            "ocr",
+            "accuracy",
+            "financial",
+            "agent"
+          ]
+        },
+        {
+          "requirement_id": "req_152",
+          "title": "Speech Recognition Accuracy",
+          "snippet": "Speech-to-text processing should achieve 96.8% accuracy for customer support analysis",
+          "category": "AI Agent Requirements",
+          "priority": "High",
+          "source": "Speech_Analysis_Guide.pdf, Page 15",
+          "domain": "Customer Support",
+          "business_impact": "Improves customer sentiment analysis quality",
+          "stakeholder": "Operations Team",
+          "tags": [
+            "speech",
+            "accuracy",
+            "customer",
+            "nlp"
+          ]
+        }
+      ],
+      "suggested_filters": {
+        "domains": [
+          "Medical Imaging",
+          "Financial Processing",
+          "Customer Support"
+        ],
+        "categories": [
+          "Quality Requirements",
+          "AI Agent Requirements"
+        ],
+        "priorities": [
+          "Critical",
+          "High"
+        ],
+        "stakeholders": [
+          "Quality Team",
+          "AI Team",
+          "Operations Team"
+        ]
+      },
+      "related_queries": [
+        "error rate requirements below 5%",
+        "quality thresholds for AI agents",
+        "accuracy benchmarks by domain",
+        "performance requirements for automation"
+      ]
+    },
+    "sample_requirement_detail": {
+      "requirement_id": "req_001_quality_95pct",
+      "title": "Medical Image Classification Accuracy Requirement",
+      "exact_text": "Must achieve 95% accuracy for medical image classification with inter-annotator agreement >0.85 across all imaging modalities including X-ray, CT, and MRI scans",
+      "category": {
+        "name": "Quality Requirements",
+        "number": 1,
+        "priority": "Critical",
+        "color": "#DC2626"
+      },
+      "requirement_type": "Mandatory",
+      "business_impact": "Prevents costly misdiagnosis errors and ensures regulatory compliance with FDA medical device standards",
+      "implementation_complexity": "High",
+      "estimated_effort_hours": 240,
+      "stakeholder_owner": "Dr. Emily Foster, Medical Quality Team",
+      "target_completion": "Q2 2025",
+      "implementation_status": "Planning",
+      "source_traceability": {
+        "guideline": "Medical_Imaging_Guidelines_v3.2.pdf",
+        "page_number": 12,
+        "section": "Quality Assurance Standards",
+        "organization": "Amazon Healthcare",
+        "domain": "Medical Imaging",
+        "extraction_confidence": 0.95,
+        "last_reviewed": "2025-01-15"
+      },
+      "concrete_values": [
+        {
+          "value": "95%",
+          "type": "Accuracy Threshold",
+          "is_target": true,
+          "risk_level": "Critical",
+          "validation_method": "Cross-validation testing"
+        },
+        {
+          "value": "0.85",
+          "type": "Inter-annotator Agreement",
+          "is_constraint": true,
+          "risk_level": "High",
+          "validation_method": "Statistical correlation analysis"
+        }
+      ],
+      "ai_agents_needed": [
+        {
+          "agent_name": "Computer Vision Agent",
+          "current_accuracy": "94.2%",
+          "required_accuracy": "95%",
+          "automation_confidence": 0.88,
+          "development_status": "Testing",
+          "estimated_completion": "Q1 2025"
+        },
+        {
+          "agent_name": "Quality Assessment Agent",
+          "current_accuracy": "96.8%",
+          "required_accuracy": "95%",
+          "automation_confidence": 0.95,
+          "development_status": "Production Ready",
+          "estimated_completion": "Available Now"
+        }
+      ],
+      "related_requirements": [
+        {
+          "requirement_id": "req_002",
+          "title": "Medical Image Preprocessing Standards",
+          "similarity_score": 0.87,
+          "relationship": "Prerequisite"
+        },
+        {
+          "requirement_id": "req_045",
+          "title": "DICOM Format Compliance",
+          "similarity_score": 0.76,
+          "relationship": "Technical Dependency"
+        }
+      ],
+      "implementation_plan": {
+        "phase_1": "Model Development (6 weeks)",
+        "phase_2": "Clinical Validation (4 weeks)",
+        "phase_3": "Integration Testing (2 weeks)",
+        "phase_4": "Production Deployment (2 weeks)",
+        "total_timeline": "14 weeks",
+        "key_milestones": [
+          "IRB Approval Required",
+          "FDA Consultation Recommended",
+          "Clinical Expert Review"
+        ]
+      },
+      "risk_factors": [
+        {
+          "risk": "Accuracy target may be difficult to achieve",
+          "probability": "Medium",
+          "impact": "High",
+          "mitigation": "Human-in-the-loop fallback for edge cases"
+        },
+        {
+          "risk": "Regulatory approval delays",
+          "probability": "Low",
+          "impact": "High",
+          "mitigation": "Early FDA engagement and pre-submission meeting"
+        }
+      ]
+    },
+    "sample_categories_framework": [
+      {
+        "category_id": "1_quality_requirements",
+        "number": 1,
+        "name": "Quality Requirements",
+        "layman_definition": "How good does the work need to be for it to count as 'correct'",
+        "priority": "Critical",
+        "color": "#DC2626",
+        "icon": "🎯",
+        "found_in_guidelines": "18/20",
+        "requirements_count": 62,
+        "concrete_values": 15,
+        "typical_examples": [
+          "95% accuracy threshold",
+          "Inter-annotator agreement >0.85",
+          "Error rate <5%"
+        ],
+        "stakeholders": [
+          "Quality Teams",
+          "Compliance",
+          "Operations"
+        ],
+        "business_impact": "Prevents costly errors, ensures regulatory compliance"
+      },
+      {
+        "category_id": "12_tools_technology",
+        "number": 12,
+        "name": "Tools & Technology",
+        "layman_definition": "Software, platforms, and tech stack needed",
+        "priority": "Critical",
+        "color": "#DC2626",
+        "icon": "🔧",
+        "found_in_guidelines": "20/20",
+        "requirements_count": 102,
+        "concrete_values": 45,
+        "typical_examples": [
+          "DICOM viewers required",
+          "PyTorch ML framework",
+          "REST API integration"
+        ],
+        "stakeholders": [
+          "IT/Technical",
+          "Architecture",
+          "DevOps"
+        ],
+        "business_impact": "Core infrastructure, determines system capabilities"
+      },
+      {
+        "category_id": "9_ai_agent_requirements",
+        "number": 9,
+        "name": "AI Agent Requirements",
+        "layman_definition": "What skills the AI helper must have",
+        "priority": "Critical",
+        "color": "#DC2626",
+        "icon": "🤖",
+        "found_in_guidelines": "19/20",
+        "requirements_count": 69,
+        "concrete_values": 28,
+        "typical_examples": [
+          "Computer Vision Agent (94.2% accuracy)",
+          "NLP Agent for text analysis",
+          "Real-time processing required"
+        ],
+        "stakeholders": [
+          "AI/ML Teams",
+          "Engineering",
+          "Product"
+        ],
+        "business_impact": "Enables automation, reduces labor costs by 60-80%"
+      }
+    ],
+    "sample_ai_agents_portfolio": [
+      {
+        "agent_id": "computer_vision_agent",
+        "agent_name": "Computer Vision Agent",
+        "agent_type": "Vision",
+        "icon": "👁️",
+        "primary_capability": "Medical image analysis and object detection",
+        "current_accuracy": 94.2,
+        "required_accuracy": 95.0,
+        "development_status": "Testing",
+        "integration_complexity": "High",
+        "requirements_coverage": 127,
+        "annual_savings": "$180K",
+        "time_reduction": "60-80%",
+        "input_formats": [
+          "DICOM",
+          "PNG",
+          "JPG",
+          "TIFF"
+        ],
+        "output_formats": [
+          "JSON",
+          "XML",
+          "Structured Reports"
+        ],
+        "infrastructure_needs": [
+          "GPU Clusters",
+          "High Memory",
+          "Fast Storage"
+        ],
+        "use_cases": [
+          "Medical image classification",
+          "Bounding box detection",
+          "Quality assessment",
+          "Anomaly detection"
+        ],
+        "deployment_timeline": "Q1 2025",
+        "team_contact": "Alex Kumar, Senior ML Engineer"
+      },
+      {
+        "agent_id": "nlp_agent",
+        "agent_name": "Natural Language Processing Agent",
+        "agent_type": "NLP",
+        "icon": "💬",
+        "primary_capability": "Text analysis and sentiment classification",
+        "current_accuracy": 96.8,
+        "required_accuracy": 94.5,
+        "development_status": "Production Ready",
+        "integration_complexity": "Medium",
+        "requirements_coverage": 89,
+        "annual_savings": "$240K",
+        "time_reduction": "70-85%",
+        "input_formats": [
+          "TXT",
+          "PDF",
+          "JSON",
+          "CSV"
+        ],
+        "output_formats": [
+          "JSON",
+          "Structured Analysis"
+        ],
+        "infrastructure_needs": [
+          "CPU Clusters",
+          "Standard Memory"
+        ],
+        "use_cases": [
+          "Sentiment analysis",
+          "Text classification",
+          "Entity extraction",
+          "Content moderation"
+        ],
+        "deployment_timeline": "Available Now",
+        "team_contact": "Sarah Chen, NLP Lead"
+      }
+    ],
+    "sample_traceability_flow": {
+      "flow_title": "Medical Accuracy Requirement Traceability",
+      "nodes": [
+        {
+          "type": "Guideline",
+          "id": "medical_guidelines_v3_2",
+          "title": "Medical_Guidelines_v3.2.pdf",
+          "subtitle": "Amazon Healthcare",
+          "metadata": "23 pages, updated Jan 2025"
+        },
+        {
+          "type": "Requirement",
+          "id": "req_001_quality_95pct",
+          "title": "95% Accuracy Requirement",
+          "subtitle": "Medical image classification",
+          "metadata": "Critical priority, Quality Team owner"
+        },
+        {
+          "type": "Category",
+          "id": "quality_requirements",
+          "title": "Quality Requirements",
+          "subtitle": "Category 1 of 21",
+          "metadata": "Found in 18/20 guidelines"
+        },
+        {
+          "type": "AI Agent",
+          "id": "computer_vision_agent",
+          "title": "Computer Vision Agent",
+          "subtitle": "94.2% current accuracy",
+          "metadata": "Testing phase, Q1 2025 ready"
+        },
+        {
+          "type": "Implementation",
+          "id": "medical_ai_project",
+          "title": "Medical AI Initiative",
+          "subtitle": "Q2 2025 target completion",
+          "metadata": "$180K savings projected"
+        }
+      ],
+      "relationships": [
+        {
+          "from": "medical_guidelines_v3_2",
+          "to": "req_001_quality_95pct",
+          "type": "contains"
+        },
+        {
+          "from": "req_001_quality_95pct",
+          "to": "quality_requirements",
+          "type": "belongs_to"
+        },
+        {
+          "from": "req_001_quality_95pct",
+          "to": "computer_vision_agent",
+          "type": "needs"
+        },
+        {
+          "from": "computer_vision_agent",
+          "to": "medical_ai_project",
+          "type": "used_by"
+        }
+      ]
+    },
+    "ui_component_examples": {
+      "priority_badges": {
+        "critical": {
+          "color": "#DC2626",
+          "bg": "#FEE2E2",
+          "text": "CRITICAL"
+        },
+        "high": {
+          "color": "#F59E0B",
+          "bg": "#FEF3C7",
+          "text": "HIGH"
+        },
+        "medium": {
+          "color": "#3B82F6",
+          "bg": "#DBEAFE",
+          "text": "MEDIUM"
+        },
+        "low": {
+          "color": "#6B7280",
+          "bg": "#F3F4F6",
+          "text": "LOW"
+        }
+      },
+      "status_indicators": {
+        "completed": {
+          "color": "#059669",
+          "icon": "✓",
+          "text": "Completed"
+        },
+        "in_progress": {
+          "color": "#F59E0B",
+          "icon": "⏳",
+          "text": "In Progress"
+        },
+        "not_started": {
+          "color": "#6B7280",
+          "icon": "○",
+          "text": "Not Started"
+        },
+        "blocked": {
+          "color": "#DC2626",
+          "icon": "⚠️",
+          "text": "Blocked"
+        }
+      },
+      "domain_icons": {
+        "Medical": "🏥",
+        "Financial": "💰",
+        "Amazon": "📦",
+        "Safety": "🛡️",
+        "Speech": "🎤",
+        "Vision": "👁️"
+      }
+    }
+  }
+}

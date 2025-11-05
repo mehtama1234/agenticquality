@@ -1,0 +1,87 @@
+{
+  "basic_exploration": {
+    "title": "Basic Graph Exploration",
+    "queries": {
+      "overview": {
+        "description": "Get overview of all node types",
+        "cypher": "MATCH (n) RETURN labels(n)[0] as NodeType, count(n) as Count ORDER BY Count DESC"
+      },
+      "domains": {
+        "description": "List all domains with guideline counts",
+        "cypher": "MATCH (g:Guideline) RETURN g.domain as Domain, count(g) as Guidelines ORDER BY Guidelines DESC"
+      },
+      "categories": {
+        "description": "Show category distribution",
+        "cypher": "MATCH (r:Requirement)-[:HAS_CATEGORY]->(c:Category) RETURN c.name as Category, c.priority as Priority, count(r) as Requirements ORDER BY Requirements DESC LIMIT 10"
+      }
+    }
+  },
+  "complexity_analysis": {
+    "title": "Complexity and Metrics Analysis",
+    "queries": {
+      "high_complexity": {
+        "description": "Find high complexity requirements",
+        "cypher": "MATCH (r:Requirement) WHERE r.complexity_score >= 7 RETURN r.text, r.complexity_score, r.category ORDER BY r.complexity_score DESC LIMIT 20"
+      },
+      "complexity_by_domain": {
+        "description": "Average complexity by domain",
+        "cypher": "MATCH (g:Guideline)<-[:BELONGS_TO]-(r:Requirement) RETURN g.domain as Domain, avg(r.complexity_score) as AvgComplexity, count(r) as Requirements ORDER BY AvgComplexity DESC"
+      },
+      "quantitative_metrics": {
+        "description": "Find requirements with quantitative metrics",
+        "cypher": "MATCH (r:Requirement) WHERE r.has_quantitative_metrics = true RETURN r.text, r.category, r.source_guideline LIMIT 20"
+      }
+    }
+  },
+  "relationship_analysis": {
+    "title": "Relationship and Dependency Analysis",
+    "queries": {
+      "interdependencies": {
+        "description": "Find requirements with interdependencies",
+        "cypher": "MATCH (r:Requirement) WHERE r.has_interdependencies = true RETURN r.text, r.category, r.priority LIMIT 20"
+      },
+      "guideline_relationships": {
+        "description": "Show guideline to requirement relationships",
+        "cypher": "MATCH (g:Guideline)<-[:BELONGS_TO]-(r:Requirement)-[:HAS_CATEGORY]->(c:Category) RETURN g.name, c.name, count(r) as Requirements ORDER BY Requirements DESC LIMIT 15"
+      },
+      "category_connections": {
+        "description": "Find most connected categories",
+        "cypher": "MATCH (c:Category)<-[:HAS_CATEGORY]-(r:Requirement) RETURN c.name, c.priority, count(r) as ConnectionCount ORDER BY ConnectionCount DESC LIMIT 10"
+      }
+    }
+  },
+  "business_intelligence": {
+    "title": "Business Intelligence Queries",
+    "queries": {
+      "critical_requirements": {
+        "description": "Critical requirements by domain",
+        "cypher": "MATCH (g:Guideline)<-[:BELONGS_TO]-(r:Requirement)-[:HAS_CATEGORY]->(c:Category) WHERE c.priority = 'Critical' RETURN g.domain, count(r) as CriticalRequirements ORDER BY CriticalRequirements DESC"
+      },
+      "implementation_priority": {
+        "description": "Implementation priority analysis",
+        "cypher": "MATCH (r:Requirement) RETURN r.priority, avg(r.complexity_score) as AvgComplexity, count(r) as Count ORDER BY CASE r.priority WHEN 'Critical' THEN 1 WHEN 'High' THEN 2 ELSE 3 END"
+      },
+      "guideline_coverage": {
+        "description": "Guideline coverage analysis",
+        "cypher": "MATCH (g:Guideline) RETURN g.domain, g.type, g.extractions_count, g.name ORDER BY g.extractions_count DESC LIMIT 20"
+      }
+    }
+  },
+  "advanced_analytics": {
+    "title": "Advanced Analytics Queries",
+    "queries": {
+      "domain_similarity": {
+        "description": "Find similar domains based on categories",
+        "cypher": "MATCH (g1:Guideline)-[:BELONGS_TO]->(r1:Requirement)-[:HAS_CATEGORY]->(c:Category)<-[:HAS_CATEGORY]-(r2:Requirement)<-[:BELONGS_TO]-(g2:Guideline) WHERE g1.domain <> g2.domain RETURN g1.domain, g2.domain, count(c) as SharedCategories ORDER BY SharedCategories DESC LIMIT 10"
+      },
+      "complexity_hotspots": {
+        "description": "Find complexity hotspots by category",
+        "cypher": "MATCH (r:Requirement)-[:HAS_CATEGORY]->(c:Category) WHERE r.complexity_score >= 5 RETURN c.name, avg(r.complexity_score) as AvgComplexity, count(r) as HighComplexityCount ORDER BY AvgComplexity DESC LIMIT 15"
+      },
+      "enhancement_opportunities": {
+        "description": "Find requirements that enhance others",
+        "cypher": "MATCH (r:Requirement) WHERE r.has_interdependencies = true AND r.priority IN ['High', 'Critical'] RETURN r.text, r.category, r.priority, r.complexity_score ORDER BY r.complexity_score ASC LIMIT 20"
+      }
+    }
+  }
+}

@@ -1,0 +1,105 @@
+export type UserPersona = 
+  | 'operations-manager'
+  | 'data-scientist'
+  | 'business-executive'
+  | 'quality-analyst'
+  | 'technical-implementer';
+
+export type JobStage = 'discover' | 'build' | 'run' | 'improve' | 'demo';
+
+export type JobScreen = 
+  | 'discover-value'
+  | 'build-workflow'
+  | 'run-operations'
+  | 'improve-analytics'
+  | 'demo-workflow-intelligence'
+  | 'demo-workflow-canvas'
+  | 'demo-agent-creation'
+  | 'simple-agent-creation'
+  | 'technical-agent-creation';
+
+export interface WorkflowNode {
+  id: string;
+  type: 'data-source' | 'ai-agent' | 'human-review' | 'output';
+  label: string;
+  status: 'active' | 'pending' | 'completed' | 'error';
+  x: number;
+  y: number;
+  confidence?: number;
+  throughput?: string;
+  accuracy?: number;
+  connections?: string[];
+}
+
+export interface AIAgentConfig {
+  strictness: number;
+  speedVsAccuracy: number;
+  confidenceThreshold: number;
+  humanHelp: boolean;
+  role: string;
+  domain: string;
+  taskSpecialization: string[];
+  customInstructions: string;
+  outputFormat: string;
+  integrations: string[];
+  language: string;
+  complianceRequirements: string[];
+  escalationRules: string;
+  specialization: string;
+  riskTolerance: string;
+}
+
+export interface PersonaConfig {
+  id: UserPersona;
+  label: string;
+  description: string;
+  primaryGoals: string[];
+  painPoints: string[];
+  preferredViews: JobScreen[];
+}
+
+export interface JobStageConfig {
+  id: JobStage;
+  label: string;
+  icon: React.ComponentType<{ className?: string }>;
+  description: string;
+  screens: Array<{
+    id: JobScreen;
+    label: string;
+  }>;
+}
+
+export interface Project {
+  id: string;
+  name: string;
+  description: string;
+  accuracy: number;
+  throughput: string;
+  confidence: number;
+  status: 'active' | 'paused' | 'completed';
+  lastUpdated: string;
+}
+
+export interface DataProvenance {
+  id: string;
+  timestamp: string;
+  source: string;
+  confidence: number;
+  status: 'validated' | 'pending' | 'flagged';
+}
+
+export interface MetricData {
+  time: string;
+  accuracy: number;
+  confidence: number;
+  throughput: number;
+}
+
+export interface AgentTemplate {
+  id: string;
+  name: string;
+  category: string;
+  description: string;
+  icon?: React.ComponentType<{ className?: string }>;
+  config: Partial<AIAgentConfig>;
+}

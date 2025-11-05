@@ -1,0 +1,318 @@
+{
+  "schema_analysis": {
+    "node_types": [
+      "Guideline",
+      "Category",
+      "Requirement",
+      "Domain",
+      "QuantitativeMetric",
+      "Interdependency",
+      "ComplexityFactor"
+    ],
+    "relationship_types": [
+      "BELONGS_TO",
+      "HAS_CATEGORY",
+      "REQUIRES",
+      "CONFLICTS_WITH",
+      "ENHANCES",
+      "HAS_METRIC",
+      "HAS_COMPLEXITY",
+      "DEPENDS_ON"
+    ],
+    "node_type_distribution": {
+      "Guideline": 15,
+      "Category": 3,
+      "Requirement": 2367
+    },
+    "relationship_patterns": {
+      "BELONGS_TO": [
+        [
+          "Requirement",
+          "Guideline"
+        ]
+      ],
+      "HAS_CATEGORY": [
+        [
+          "Requirement",
+          "Category"
+        ]
+      ]
+    },
+    "schema_complexity": {
+      "node_type_count": 7,
+      "relationship_type_count": 8,
+      "total_unique_patterns": 2
+    }
+  },
+  "data_statistics": {
+    "total_nodes": 2385,
+    "total_relationships": 4734,
+    "relationship_density": 0.0008325946561985564,
+    "node_properties": {
+      "Guideline.name": {
+        "string": 15
+      },
+      "Guideline.domain": {
+        "string": 15
+      },
+      "Guideline.type": {
+        "string": 15
+      },
+      "Guideline.extractions_count": {
+        "446": 1,
+        "386": 1,
+        "452": 1,
+        "227": 1,
+        "189": 1,
+        "124": 1,
+        "134": 1,
+        "71": 1,
+        "105": 1,
+        "32": 1,
+        "26": 1,
+        "20": 1,
+        "77": 1,
+        "45": 1,
+        "33": 1
+      },
+      "Category.name": {
+        "string": 3
+      },
+      "Category.count": {
+        "1387": 1,
+        "811": 1,
+        "169": 1
+      },
+      "Category.priority": {
+        "string": 3
+      },
+      "Category.percentage": {
+        "58.597380650612585": 1,
+        "34.26277989015632": 1,
+        "7.139839459231094": 1
+      },
+      "Requirement.text": {
+        "string": 2367
+      },
+      "Requirement.category": {
+        "string": 2367
+      },
+      "Requirement.priority": {
+        "string": 2367
+      },
+      "Requirement.confidence_score": {
+        "0.8": 365,
+        "1.0": 722,
+        "0.6": 388,
+        "0.4": 409,
+        "0.0": 169,
+        "0.2": 314
+      },
+      "Requirement.complexity_score": {
+        "1": 2365,
+        "3": 2
+      },
+      "Requirement.has_quantitative_metrics": {
+        "false": 2367
+      },
+      "Requirement.has_interdependencies": {
+        "false": 2367
+      },
+      "Requirement.enhanced": {
+        "true": 2367
+      }
+    },
+    "hub_nodes": [
+      {
+        "id": "category_9__AI_Agent_Requirements",
+        "degree": 1387
+      },
+      {
+        "id": "category_3__Classification_Taxonomy",
+        "degree": 811
+      },
+      {
+        "id": "guideline_Guidelines for Search - Podcasts Top Results Training — BaseLine.pdf",
+        "degree": 452
+      },
+      {
+        "id": "guideline_Guidelines for Search - Video Training — BaseLine (1).pdf",
+        "degree": 446
+      },
+      {
+        "id": "guideline_Guidelines for Search - App Store Training — BaseLine (1).pdf",
+        "degree": 386
+      },
+      {
+        "id": "guideline_Guidelines for Video Siri (Complex Queries) Training — BaseLine (1).pdf",
+        "degree": 227
+      },
+      {
+        "id": "guideline_Guidelines for Search - Podcasts Top Hits Training — BaseLine.pdf",
+        "degree": 189
+      },
+      {
+        "id": "category_21__Modal_Requirements_&_Context",
+        "degree": 169
+      },
+      {
+        "id": "guideline_Guidelines for Search - Fitness+ Training — BaseLine.pdf",
+        "degree": 134
+      },
+      {
+        "id": "guideline_Guidelines for Search - Fitness+ Hints Training — BaseLine.pdf",
+        "degree": 124
+      }
+    ],
+    "average_degree": 3.969811320754717
+  },
+  "visualization_recommendations": {
+    "primary_approach": {
+      "tool_stack": "Neo4j Community + D3.js + React",
+      "reasoning": "With 2385 nodes, need database-backed visualization with custom frontend",
+      "implementation": "Multi-level visualization with intelligent filtering"
+    },
+    "visualization_layers": {
+      "overview_layer": {
+        "description": "Domain and guideline overview",
+        "visualization": "Clustered force-directed graph",
+        "nodes_shown": "~50 (domains + major guidelines)",
+        "interactions": [
+          "Click to drill down",
+          "Hover for details"
+        ]
+      },
+      "category_layer": {
+        "description": "Category and priority analysis",
+        "visualization": "Hierarchical tree + network hybrid",
+        "nodes_shown": "~200 (categories + key requirements)",
+        "interactions": [
+          "Filter by priority",
+          "Search categories"
+        ]
+      },
+      "detail_layer": {
+        "description": "Individual requirements and relationships",
+        "visualization": "Detailed network with rich tooltips",
+        "nodes_shown": "Query-based (50-500 nodes)",
+        "interactions": [
+          "Full-text search",
+          "Relationship filtering",
+          "Property inspection"
+        ]
+      }
+    },
+    "key_features": {
+      "search_interface": "Full-text search with autocomplete",
+      "filtering_system": "Multi-dimensional filtering (domain, category, complexity, priority)",
+      "navigation_breadcrumbs": "Clear navigation path with history",
+      "detail_panels": "Rich detail panels with quantitative metrics",
+      "export_capabilities": "Export subgraphs, generate reports",
+      "collaboration": "Shared views, annotations, bookmarks"
+    },
+    "performance_optimizations": [
+      "Server-side layout computation for large subgraphs",
+      "Virtualized rendering for 1000+ nodes",
+      "Progressive loading with pagination",
+      "Intelligent caching of expensive queries",
+      "WebGL acceleration for smooth interactions"
+    ]
+  },
+  "query_patterns": {
+    "common_queries": {
+      "domain_exploration": {
+        "description": "Explore guidelines by domain",
+        "cypher": "MATCH (g:Guideline)-[:BELONGS_TO]->(d:Domain) RETURN g, d",
+        "use_case": "Understanding domain coverage"
+      },
+      "category_analysis": {
+        "description": "Find requirements by category priority",
+        "cypher": "MATCH (r:Requirement)-[:HAS_CATEGORY]->(c:Category) WHERE c.priority = $priority RETURN r, c",
+        "use_case": "Priority-based development planning"
+      },
+      "complexity_insights": {
+        "description": "Find high complexity requirements",
+        "cypher": "MATCH (r:Requirement) WHERE r.complexity_score >= $threshold RETURN r ORDER BY r.complexity_score DESC",
+        "use_case": "Technical planning and resource allocation"
+      },
+      "guideline_requirements": {
+        "description": "Get all requirements from specific guideline",
+        "cypher": "MATCH (g:Guideline)<-[:BELONGS_TO]-(r:Requirement) WHERE g.name = $guideline_name RETURN g, r",
+        "use_case": "Guideline deep-dive analysis"
+      },
+      "interdependency_mapping": {
+        "description": "Find requirement dependencies",
+        "cypher": "MATCH (r1:Requirement)-[rel:REQUIRES|CONFLICTS_WITH|ENHANCES]->(r2:Requirement) RETURN r1, rel, r2",
+        "use_case": "Implementation sequence planning"
+      },
+      "quantitative_metrics": {
+        "description": "Find requirements with quantitative metrics",
+        "cypher": "MATCH (r:Requirement)-[:HAS_METRIC]->(m:QuantitativeMetric) RETURN r, m",
+        "use_case": "Performance target identification"
+      },
+      "cross_domain_patterns": {
+        "description": "Find patterns across domains",
+        "cypher": "MATCH (g1:Guideline)-[:BELONGS_TO]->(d1:Domain), (g2:Guideline)-[:BELONGS_TO]->(d2:Domain) WHERE d1 <> d2 AND g1.type = g2.type RETURN d1, d2, g1, g2",
+        "use_case": "Cross-domain learning and standardization"
+      }
+    },
+    "navigation_patterns": {
+      "drill_down": "Domain → Guideline → Category → Requirement → Details",
+      "horizontal_exploration": "Category → Related Categories → Cross-domain Requirements",
+      "dependency_traversal": "Requirement → Dependencies → Impact Analysis",
+      "complexity_journey": "Simple Requirements → Medium → Complex → Expert Review"
+    },
+    "query_optimization": {
+      "indexes_needed": [
+        "Domain.name",
+        "Category.priority",
+        "Requirement.complexity_score"
+      ],
+      "performance_tips": [
+        "Use parameters for better query caching",
+        "Limit result sets for large traversals",
+        "Use relationship direction for better performance"
+      ]
+    }
+  },
+  "neo4j_setup": {},
+  "d3js_config": {},
+  "navigation_strategies": {},
+  "connectivity": {
+    "is_connected": true,
+    "number_of_components": 1,
+    "diameter": 6,
+    "average_clustering": 0.0,
+    "density": 0.0016651893123971128,
+    "communities": 4,
+    "largest_community_size": 701
+  },
+  "visualization_requirements": {
+    "scale_category": "large",
+    "visualization_approach": "Multi-level visualization with filtering",
+    "complexity_features": [
+      "Color coding by node type",
+      "Legend system",
+      "Type-based filtering",
+      "Edge styling by relationship type",
+      "Relationship filtering"
+    ],
+    "recommended_tools": {
+      "primary": "Neo4j Browser + Custom D3.js",
+      "alternatives": [
+        "GraphQL + Apollo + D3.js",
+        "Linkurious"
+      ],
+      "backend": "Neo4j Enterprise with clustering"
+    },
+    "performance_considerations": [
+      "Implement virtualization for large node sets",
+      "Use LOD (Level of Detail) rendering",
+      "Use server-side layout computation",
+      "Implement progressive loading",
+      "Implement zoom-based detail loading",
+      "Use WebGL for better performance",
+      "Implement efficient search/filtering"
+    ]
+  }
+}

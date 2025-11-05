@@ -1,0 +1,68 @@
+{
+  "selection_date": "2025-09-04",
+  "purpose": "Third batch of 10 completely new guidelines from unexplored domains",
+  "total_guidelines": 10,
+  "batch_number": 3,
+  "selected_guidelines": [
+    {
+      "file": "Guidelines for Search - App Store Suggestions — BaseLine (1).pdf",
+      "path": "/home/anishehta/agenticquality/guidelines/Data annotation/Atlantis (AMP, ASE)/Guidelines for Search - App Store Suggestions — BaseLine (1).pdf",
+      "domain": "Apple-AppStore",
+      "type": "Search Ranking & Recommendations"
+    },
+    {
+      "file": "Guidelines for Search - Music v4 Training — BaseLine 1.pdf",
+      "path": "/home/anishehta/agenticquality/guidelines/Data annotation/Atlantis (AMP, ASE)/Guidelines for Search - Music v4 Training — BaseLine 1.pdf",
+      "domain": "Apple-Music",
+      "type": "Music Content Classification"
+    },
+    {
+      "file": "Guidelines for Search - Fitness+ Training — BaseLine.pdf",
+      "path": "/home/anishehta/agenticquality/guidelines/Data annotation/Atlantis (AMP, ASE)/Guidelines for Search - Fitness+ Training — BaseLine.pdf",
+      "domain": "Apple-Fitness",
+      "type": "Fitness Content Evaluation"
+    },
+    {
+      "file": "Maps Search Guidelines June 2024.pdf",
+      "path": "/home/anishehta/agenticquality/guidelines/Data annotation/Maps/Maps Search Guidelines June 2024.pdf",
+      "domain": "Maps-Search",
+      "type": "Geospatial Search Quality"
+    },
+    {
+      "file": "POI Evaluation April 2025.pdf",
+      "path": "/home/anishehta/agenticquality/guidelines/Data annotation/Maps/POI Evaluation April 2025.pdf",
+      "domain": "Maps-POI",
+      "type": "Location Data Accuracy"
+    },
+    {
+      "file": "Text Composition - Mail Long Reply v.25.07.02.pdf",
+      "path": "/home/anishehta/agenticquality/guidelines/Data annotation/Lighthouse/TA-TC/Text Composition - Mail Long Reply v.25.07.02.pdf",
+      "domain": "AI-Writing",
+      "type": "Email Composition Quality"
+    },
+    {
+      "file": "Image-to-Image Eval PDF.pdf",
+      "path": "/home/anishehta/agenticquality/guidelines/Data annotation/Lighthouse/VCG/Image-to-Image Eval PDF.pdf",
+      "domain": "Computer-Vision",
+      "type": "Visual Content Quality Assessment"
+    },
+    {
+      "file": "Handwriting Synthesis and Refinement SBS Guidelines.pdf",
+      "path": "/home/anishehta/agenticquality/guidelines/Data annotation/Lighthouse/VCG/Handwriting Synthesis and Refinement SBS Guidelines.pdf",
+      "domain": "Handwriting-AI",
+      "type": "Synthetic Handwriting Quality"
+    },
+    {
+      "file": "Snapdragon_Annotation_Guidelines.pptx",
+      "path": "/home/anishehta/agenticquality/guidelines/Isaac/Snapdragon_Annotation_Guidelines.pptx",
+      "domain": "Isaac-CV",
+      "type": "Visual Annotation Protocol"
+    },
+    {
+      "file": "Guidelinev5.pdf",
+      "path": "/home/anishehta/agenticquality/guidelines/Data collection/Sho/Guidelinev5.pdf",
+      "domain": "Sho-Collection",
+      "type": "Data Collection Methodology"
+    }
+  ]
+}

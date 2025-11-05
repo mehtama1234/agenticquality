@@ -1,0 +1,630 @@
+{
+  "unified_dynamic_kg_mockup": {
+    "meta": {
+      "purpose": "Complete unified mockup for Dynamic KG with all features",
+      "created_for": "Figma Design Team",
+      "includes": "Decision tracking, patterns, multi-modal, human control, workflows"
+    },
+    "navigation": {
+      "primary_sections": [
+        {
+          "name": "Decision Stream",
+          "icon": "📊",
+          "path": "/decisions",
+          "badge": "LIVE",
+          "subsections": [
+            "Live Feed",
+            "Decision History",
+            "Chain of Thought",
+            "Explainability"
+          ]
+        },
+        {
+          "name": "Pattern Intelligence",
+          "icon": "🧠",
+          "path": "/patterns",
+          "badge": "3 new",
+          "subsections": [
+            "Active Patterns",
+            "Learning Center",
+            "Edge Cases",
+            "Predictions"
+          ]
+        },
+        {
+          "name": "Multi-Modal Quality",
+          "icon": "🎯",
+          "path": "/quality",
+          "badge": null,
+          "subsections": [
+            "Modality Performance",
+            "Cross-Modal Analysis",
+            "Quality Metrics",
+            "RLHF Feedback"
+          ]
+        },
+        {
+          "name": "Agent Management",
+          "icon": "🤖",
+          "path": "/agents",
+          "badge": "27 active",
+          "subsections": [
+            "Performance Grid",
+            "Agent Generation",
+            "Testing Lab",
+            "Configuration"
+          ]
+        },
+        {
+          "name": "Human Control",
+          "icon": "🛡️",
+          "path": "/control",
+          "badge": "3 pending",
+          "subsections": [
+            "Override Queue",
+            "Emergency Controls",
+            "Audit Trail",
+            "Permissions"
+          ]
+        },
+        {
+          "name": "Workflow Design",
+          "icon": "⚡",
+          "path": "/workflows",
+          "badge": null,
+          "subsections": [
+            "Visual Builder",
+            "Templates",
+            "Optimization",
+            "Deployment"
+          ]
+        },
+        {
+          "name": "Knowledge Graph",
+          "icon": "🔗",
+          "path": "/knowledge",
+          "badge": null,
+          "subsections": [
+            "Usage Analytics",
+            "Query Patterns",
+            "Updates",
+            "Coverage"
+          ]
+        }
+      ],
+      "quick_actions": {
+        "emergency": {
+          "pause_all": {
+            "label": "Pause All",
+            "icon": "⏸️",
+            "severity": "warning",
+            "requires_confirmation": true
+          },
+          "stop_all": {
+            "label": "Emergency Stop",
+            "icon": "🛑",
+            "severity": "critical",
+            "requires_confirmation": true
+          }
+        },
+        "common": [
+          {
+            "action": "Apply Learnings",
+            "count": 2,
+            "icon": "💡"
+          },
+          {
+            "action": "Review Queue",
+            "count": 12,
+            "icon": "👁️"
+          },
+          {
+            "action": "Adjust Thresholds",
+            "count": 3,
+            "icon": "🎚️"
+          },
+          {
+            "action": "Export Reports",
+            "count": null,
+            "icon": "📊"
+          }
+        ]
+      }
+    },
+    "unified_dashboard": {
+      "hero_metrics": [
+        {
+          "title": "Annotations at Scale",
+          "value": "52,847",
+          "subtitle": "Today",
+          "change": "+18%",
+          "trend": "up",
+          "sparkline": [
+            38,
+            42,
+            45,
+            48,
+            51,
+            49,
+            52,
+            55,
+            53,
+            58
+          ],
+          "team_equivalent": "Work of 67 annotators",
+          "consistency_score": "94.3%",
+          "geographic_coverage": "12 regions"
+        },
+        {
+          "title": "Quality at Scale",
+          "value": "95.3%",
+          "change": "+3.2%",
+          "trend": "up",
+          "target": "95%",
+          "progress": 0.953,
+          "benchmark": "+73% vs traditional QA",
+          "by_modality": {
+            "text": 0.962,
+            "image": 0.948,
+            "audio": 0.873,
+            "video": 0.915
+          }
+        },
+        {
+          "title": "RLHF Impact",
+          "value": "+3.2%",
+          "subtitle": "Accuracy gain/week",
+          "change": "+0.8%",
+          "trend": "up",
+          "feedback_today": 1234,
+          "learning_velocity": "287 updates/hour",
+          "model_improvements": 23,
+          "human_corrections_incorporated": 892
+        },
+        {
+          "title": "Benchmark Score",
+          "value": "A+",
+          "subtitle": "Industry leader",
+          "vs_traditional": "+73% efficiency",
+          "vs_industry_avg": "Top 5%",
+          "cost_per_quality": "$0.42",
+          "roi_timeframe": "6 months"
+        }
+      ],
+      "live_decision_feed": [
+        {
+          "id": "dec_001",
+          "timestamp": "14:32:17",
+          "agent": {
+            "id": "cv_001",
+            "name": "Medical Vision Agent",
+            "icon": "👁️",
+            "type": "computer_vision"
+          },
+          "decision": {
+            "type": "classification",
+            "summary": "Chest X-ray: Pneumonia detected",
+            "confidence": 0.88,
+            "status": "escalated",
+            "reason": "Below 95% medical threshold"
+          },
+          "workflow": {
+            "step": 3,
+            "total_steps": 5,
+            "workflow_name": "Medical Imaging Pipeline"
+          },
+          "modality": "image",
+          "chain_of_thought": [
+            "Image quality assessment: High (score: 0.92)",
+            "Feature extraction: 15 pneumonia markers identified",
+            "Confidence calculation: 88% (below 95% threshold)",
+            "Triggering human review protocol"
+          ],
+          "performance": {
+            "execution_time_ms": 1847,
+            "tokens_used": 2450,
+            "gpu_utilization": 0.82
+          }
+        },
+        {
+          "id": "dec_002",
+          "timestamp": "14:32:19",
+          "agent": {
+            "id": "nlp_003",
+            "name": "Document Analyzer",
+            "icon": "📄",
+            "type": "nlp"
+          },
+          "decision": {
+            "type": "extraction",
+            "summary": "Invoice processed: $45,678.90",
+            "confidence": 0.97,
+            "status": "success",
+            "auto_approved": true
+          },
+          "workflow": {
+            "step": 2,
+            "total_steps": 3,
+            "workflow_name": "Financial Document Processing"
+          },
+          "modality": "text",
+          "extracted_data": {
+            "invoice_number": "INV-2024-0892",
+            "amount": 45678.9,
+            "vendor": "TechCorp Solutions",
+            "due_date": "2024-10-15"
+          }
+        }
+      ],
+      "pattern_alerts": [
+        {
+          "pattern_id": "pat_001",
+          "type": "error",
+          "severity": "high",
+          "title": "OCR Failures on Scanned Invoices",
+          "description": "34 failures in last 2 hours",
+          "affected_agents": [
+            "ocr_001",
+            "ocr_002"
+          ],
+          "recommendation": {
+            "action": "Enable image preprocessing",
+            "impact": "Reduce errors by ~25%",
+            "effort": "5 minutes",
+            "confidence": "high"
+          },
+          "examples": [
+            {
+              "time": "14:15",
+              "document": "scan_892.pdf",
+              "error": "low_quality"
+            },
+            {
+              "time": "14:23",
+              "document": "scan_897.pdf",
+              "error": "low_quality"
+            }
+          ],
+          "learning_ready": true
+        },
+        {
+          "pattern_id": "pat_002",
+          "type": "escalation",
+          "severity": "medium",
+          "title": "Medical Confidence Below Threshold",
+          "description": "67 escalations today (40% increase)",
+          "affected_agents": [
+            "cv_001",
+            "cv_002"
+          ],
+          "current_threshold": 0.95,
+          "actual_average": 0.89,
+          "recommendation": {
+            "action": "Lower threshold to 92% for validated cases",
+            "impact": "Reduce escalations by 35%",
+            "risk": "medium",
+            "requires_approval": true
+          }
+        }
+      ],
+      "multi_modal_performance": {
+        "overall_quality_score": 0.923,
+        "by_modality": [
+          {
+            "type": "text",
+            "icon": "📄",
+            "score": 0.962,
+            "volume": 8234,
+            "trend": "stable",
+            "top_issue": "Handwritten text recognition"
+          },
+          {
+            "type": "image",
+            "icon": "📷",
+            "score": 0.948,
+            "volume": 3421,
+            "trend": "improving",
+            "top_issue": "Low light conditions"
+          },
+          {
+            "type": "audio",
+            "icon": "🎤",
+            "score": 0.873,
+            "volume": 1876,
+            "trend": "declining",
+            "top_issue": "Background noise >60dB"
+          },
+          {
+            "type": "video",
+            "icon": "🎥",
+            "score": 0.915,
+            "volume": 743,
+            "trend": "stable",
+            "top_issue": "Motion blur detection"
+          }
+        ],
+        "cross_modal_insights": [
+          {
+            "insight": "Audio+Video fusion improves accuracy by 12%",
+            "applicable_to": "Customer support analysis",
+            "implementation": "ready"
+          },
+          {
+            "insight": "Text+Image context reduces ambiguity by 28%",
+            "applicable_to": "Document processing",
+            "implementation": "testing"
+          }
+        ]
+      },
+      "human_control_status": {
+        "mode": "normal",
+        "active_interventions": 3,
+        "pending_reviews": 12,
+        "emergency_available": true,
+        "control_hierarchy": {
+          "users_online": {
+            "admin": 2,
+            "reviewer": 5,
+            "user": 23
+          }
+        },
+        "recent_overrides": [
+          {
+            "time": "14:28",
+            "user": "Dr. Sarah Chen",
+            "action": "Approved low-confidence medical classification",
+            "reason": "Clinical context supports diagnosis"
+          },
+          {
+            "time": "14:15",
+            "user": "Mike Rodriguez",
+            "action": "Rejected invoice extraction",
+            "reason": "Duplicate submission detected"
+          }
+        ],
+        "queue": [
+          {
+            "priority": "high",
+            "decision_id": "dec_001",
+            "type": "Medical classification",
+            "waiting_time": "2 min",
+            "assigned_to": "Medical Review Team"
+          },
+          {
+            "priority": "medium",
+            "decision_id": "dec_045",
+            "type": "Contract terms extraction",
+            "waiting_time": "5 min",
+            "assigned_to": null
+          }
+        ]
+      },
+      "workflow_optimization": {
+        "active_workflows": 12,
+        "total_time_saved": "847 hours this week",
+        "top_optimizations": [
+          {
+            "workflow": "Medical Imaging Pipeline",
+            "before": "45 min/case",
+            "after": "12 min/case",
+            "reduction": "73%",
+            "cases_processed": 234
+          },
+          {
+            "workflow": "Invoice Processing",
+            "before": "15 min/doc",
+            "after": "2 min/doc",
+            "reduction": "87%",
+            "cases_processed": 1876
+          }
+        ],
+        "ai_human_distribution": {
+          "fully_automated": 0.68,
+          "ai_assisted": 0.24,
+          "human_only": 0.08
+        }
+      },
+      "knowledge_graph_usage": {
+        "queries_today": 45678,
+        "unique_patterns": 234,
+        "top_queries": [
+          {
+            "query": "Domain context lookups",
+            "count": 12453,
+            "avg_response_time": "12ms",
+            "cache_hit_rate": 0.87
+          },
+          {
+            "query": "Accuracy threshold checks",
+            "count": 8976,
+            "avg_response_time": "8ms",
+            "cache_hit_rate": 0.92
+          },
+          {
+            "query": "Error pattern matching",
+            "count": 6234,
+            "avg_response_time": "23ms",
+            "cache_hit_rate": 0.76
+          }
+        ],
+        "knowledge_impact": {
+          "decisions_influenced": 0.89,
+          "confidence_boost_avg": 0.12,
+          "error_reduction": 0.34,
+          "learning_velocity": "287 updates/day"
+        }
+      },
+      "agent_generation_status": {
+        "agents_in_development": 3,
+        "pipeline": [
+          {
+            "agent": "Multi-lingual Text Analyzer",
+            "phase": "Testing",
+            "progress": 0.87,
+            "eta": "2 hours",
+            "test_results": {
+              "passed": 156,
+              "failed": 12,
+              "pending": 34
+            }
+          },
+          {
+            "agent": "Video Scene Detector",
+            "phase": "Code Generation",
+            "progress": 0.45,
+            "eta": "6 hours",
+            "capabilities_identified": 23
+          }
+        ],
+        "success_metrics": {
+          "agents_deployed_mtd": 5,
+          "average_generation_time": "18 hours",
+          "first_try_success_rate": 0.78
+        }
+      },
+      "rlhf_feedback_summary": {
+        "feedback_collected_today": 1234,
+        "model_updates_pending": 8,
+        "learning_velocity": "287 updates/hour",
+        "accuracy_improvements": [
+          {
+            "model": "cv_001",
+            "before": 0.918,
+            "after": 0.943,
+            "improvement": "+2.5%",
+            "feedback_incorporated": 567,
+            "time_to_improvement": "3.2 days"
+          },
+          {
+            "model": "nlp_003",
+            "before": 0.956,
+            "after": 0.967,
+            "improvement": "+1.1%",
+            "feedback_incorporated": 234,
+            "time_to_improvement": "1.8 days"
+          }
+        ],
+        "continuous_learning_metrics": {
+          "daily_accuracy_gain": "+0.46%",
+          "weekly_accuracy_gain": "+3.2%",
+          "feedback_to_production": "2.4 hours avg",
+          "human_agreement_rate": "94.7%"
+        },
+        "top_corrections": [
+          {
+            "type": "Medical terminology",
+            "frequency": 145,
+            "impact": "High",
+            "accuracy_boost": "+1.2%"
+          },
+          {
+            "type": "Domain-specific patterns",
+            "frequency": 89,
+            "impact": "High",
+            "accuracy_boost": "+0.8%"
+          }
+        ]
+      },
+      "scale_metrics": {
+        "annotations_today": 52847,
+        "annotations_this_week": 287654,
+        "team_equivalent": {
+          "human_annotators_replaced": 67,
+          "cost_savings_daily": "$42,350",
+          "geographic_distribution": "12 regions, 24/7 coverage"
+        },
+        "consistency_metrics": {
+          "cross_team_agreement": "94.3%",
+          "vs_single_annotator": "+18% consistency",
+          "outlier_reduction": "73% fewer outliers"
+        },
+        "throughput": {
+          "peak_capacity": "127 annotations/minute",
+          "average_processing": "52.8k/day",
+          "scale_factor": "87x vs manual"
+        }
+      },
+      "benchmark_performance": {
+        "vs_traditional_qa": {
+          "efficiency": "+73%",
+          "accuracy": "+8.2%",
+          "cost_reduction": "68%",
+          "time_to_market": "3x faster"
+        },
+        "industry_comparison": {
+          "rank": "Top 5%",
+          "score": "A+",
+          "certified_by": "Industry Benchmark Council"
+        },
+        "cost_efficiency": {
+          "cost_per_annotation": "$0.42",
+          "vs_human_only": "$3.85",
+          "roi_achieved": "4.2 months"
+        }
+      }
+    },
+    "interaction_states": {
+      "hover_previews": {
+        "decision_card": {
+          "shows": [
+            "Full reasoning chain",
+            "Performance metrics",
+            "Related patterns"
+          ],
+          "delay_ms": 300
+        },
+        "pattern_card": {
+          "shows": [
+            "Example decisions",
+            "Trend graph",
+            "Quick actions"
+          ],
+          "delay_ms": 200
+        },
+        "agent_status": {
+          "shows": [
+            "Recent decisions",
+            "Performance trend",
+            "Resource usage"
+          ],
+          "delay_ms": 400
+        }
+      },
+      "click_behaviors": {
+        "decision": "Expand to full explainability view",
+        "pattern": "Open pattern analysis with recommendations",
+        "agent": "Navigate to agent detail dashboard",
+        "metric": "Drill down to detailed analytics"
+      },
+      "keyboard_shortcuts": {
+        "space": "Pause/Resume live feed",
+        "e": "Open emergency controls",
+        "r": "Refresh current view",
+        "cmd+k": "Quick search",
+        "cmd+/": "Toggle help"
+      }
+    },
+    "responsive_breakpoints": {
+      "desktop_full": {
+        "min_width": 1920,
+        "layout": "4-column grid with sidebar",
+        "features": "All features enabled"
+      },
+      "desktop": {
+        "min_width": 1440,
+        "layout": "3-column grid with collapsible sidebar",
+        "features": "All features enabled"
+      },
+      "tablet": {
+        "min_width": 768,
+        "layout": "2-column with bottom navigation",
+        "features": "Core features, simplified visualizations"
+      },
+      "mobile": {
+        "max_width": 767,
+        "layout": "Single column with tabs",
+        "features": "Essential metrics and actions only"
+      }
+    }
+  }
+}

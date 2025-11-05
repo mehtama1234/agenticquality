@@ -1,0 +1,122 @@
+[
+  {
+    "id": "guideline-amazon_consistency",
+    "source": "guideline",
+    "domain": "ecommerce",
+    "label": "Amazon 3P Consistency Evaluation",
+    "description": "E-commerce product consistency evaluation guidelines",
+    "icon": "ShoppingCart",
+    "primaryColor": "#8B5CF6",
+    "accentColor": "#F3F4F6",
+    "lastUpdated": "2025-09-28T14:59:33.420416",
+    "dataCompleteness": 100
+  },
+  {
+    "id": "guideline-amazon_relevance",
+    "source": "guideline",
+    "domain": "ecommerce",
+    "label": "Amazon 3P Relevance Evaluation",
+    "description": "E-commerce product relevance evaluation guidelines",
+    "icon": "ShoppingCart",
+    "primaryColor": "#8B5CF6",
+    "accentColor": "#F3F4F6",
+    "lastUpdated": "2025-09-28T14:59:33.593388",
+    "dataCompleteness": 100
+  },
+  {
+    "id": "guideline-amazon_localization",
+    "source": "guideline",
+    "domain": "localization",
+    "label": "Amazon Localization Guidelines",
+    "description": "Multi-language content localization guidelines",
+    "icon": "Globe",
+    "primaryColor": "#8B5CF6",
+    "accentColor": "#F3F4F6",
+    "lastUpdated": "2025-09-28T14:59:36.715437",
+    "dataCompleteness": 100
+  },
+  {
+    "id": "guideline-amazon_pii",
+    "source": "guideline",
+    "domain": "privacy",
+    "label": "Amazon PII Protection Guidelines",
+    "description": "Personal information protection and privacy guidelines",
+    "icon": "Shield",
+    "primaryColor": "#8B5CF6",
+    "accentColor": "#F3F4F6",
+    "lastUpdated": "2025-09-28T14:59:36.800723",
+    "dataCompleteness": 100
+  },
+  {
+    "id": "guideline-hand_gestures",
+    "source": "guideline",
+    "domain": "computer_vision",
+    "label": "Hand Gesture Data Collection",
+    "description": "Computer vision hand gesture annotation guidelines",
+    "icon": "Eye",
+    "primaryColor": "#8B5CF6",
+    "accentColor": "#F3F4F6",
+    "lastUpdated": "2025-09-28T14:59:36.899016",
+    "dataCompleteness": 100
+  },
+  {
+    "id": "guideline-polaris_qa",
+    "source": "guideline",
+    "domain": "text_quality",
+    "label": "Polaris Text Collection QA",
+    "description": "Text collection quality assurance guidelines",
+    "icon": "FileText",
+    "primaryColor": "#8B5CF6",
+    "accentColor": "#F3F4F6",
+    "lastUpdated": "2025-09-28T14:59:37.019861",
+    "dataCompleteness": 100
+  },
+  {
+    "id": "guideline-shinmachi",
+    "source": "guideline",
+    "domain": "data_collection",
+    "label": "Shinmachi Data Collection",
+    "description": "Specialized data collection methodology guidelines",
+    "icon": "Database",
+    "primaryColor": "#8B5CF6",
+    "accentColor": "#F3F4F6",
+    "lastUpdated": "2025-09-28T14:59:38.236965",
+    "dataCompleteness": 100
+  },
+  {
+    "id": "guideline-college_qa",
+    "source": "guideline",
+    "domain": "education",
+    "label": "College-Level Q&A Guidelines",
+    "description": "Educational content quality assurance guidelines",
+    "icon": "GraduationCap",
+    "primaryColor": "#8B5CF6",
+    "accentColor": "#F3F4F6",
+    "lastUpdated": "2025-09-28T14:59:38.390096",
+    "dataCompleteness": 100
+  },
+  {
+    "id": "guideline-multilingual_pii",
+    "source": "guideline",
+    "domain": "multilingual",
+    "label": "Multilingual PII Detection",
+    "description": "Cross-language privacy protection guidelines",
+    "icon": "Languages",
+    "primaryColor": "#8B5CF6",
+    "accentColor": "#F3F4F6",
+    "lastUpdated": "2025-09-28T14:59:38.491535",
+    "dataCompleteness": 100
+  },
+  {
+    "id": "guideline-polaris_participant",
+    "source": "guideline",
+    "domain": "text_collection",
+    "label": "Polaris Participant Guidelines",
+    "description": "Text collection participant instruction guidelines",
+    "icon": "BookOpen",
+    "primaryColor": "#8B5CF6",
+    "accentColor": "#F3F4F6",
+    "lastUpdated": "2025-09-28T14:59:38.599754",
+    "dataCompleteness": 100
+  }
+]

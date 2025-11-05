@@ -1,0 +1,27 @@
+{
+  "timestamp": "2025-09-13T17:08:12.503023",
+  "sanitization_result": {
+    "success": true,
+    "violations_fixed": 18326,
+    "input_size": 9487179,
+    "output_size": 9454203,
+    "output_path": "/home/anishehta/agenticquality/SANITIZED_KG_DATA/main_kg_completely_sanitized.json"
+  },
+  "validation_result": {
+    "completely_safe": false,
+    "violations": [
+      "'Amazon' found 33 times",
+      "'Meta' found 365 times",
+      "'Polaris' found 3 times",
+      "'SOP' found 37 times",
+      "Specific monetary values: 16 instances"
+    ],
+    "file_size": 9454203,
+    "total_chars": 9424523
+  },
+  "summary": {
+    "completely_safe": false,
+    "violations_fixed": 18326,
+    "ready_for_demo": false
+  }
+}

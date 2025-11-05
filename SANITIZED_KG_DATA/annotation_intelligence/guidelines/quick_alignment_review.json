@@ -1,0 +1,742 @@
+{
+  "summary": {
+    "processed": 10,
+    "total_findings": 112,
+    "domains": [
+      "Polaris Text Collection",
+      "HandGesture",
+      "Sho",
+      "AFM 2",
+      "Amazon"
+    ],
+    "agents": [
+      "Exception Handler Agent",
+      "Classification Agent",
+      "Text Annotation Agent",
+      "Workflow Orchestration Agent"
+    ]
+  },
+  "extractions": [
+    {
+      "guideline": "3P Consistency Evaluation SOP V8.pdf",
+      "domain": "Amazon",
+      "findings": [
+        {
+          "category": "3. Classification",
+          "text": "7\n%\n1 0 obj\n<</Type/Catalog/Pages 2 0 R/Lang(en-US) /StructTreeRoot 124 0 R/MarkInfo<</Marked true>>/Metadata 1084 0 R/ViewerPreferences 1085 0 R>>\nen",
+          "keyword": "type"
+        },
+        {
+          "category": "3. Classification",
+          "text": "|ug%y/=`zG\u0003d83\u001fP]sBĥ9\u001cws \u0000G6m\u0010\n8f\u0004G\u00024'\u0004KYݼ7^\u001b1)scѥ\n\u0015ۿ)p9y\tܓ\u0000ӅC\nendstream\nendobj\n5 0 obj\n<</Type/Font/Subtype/TrueType/Name/F1/BaseFont/BCDEEE+Calibri-",
+          "keyword": "type"
+        },
+        {
+          "category": "3. Classification",
+          "text": "))HnTsvXYa9\u000b\u0004\"aI\u0010B\u0013\fT5{21|T2\u0002\u0013솳%8CݕLQ((\u0011*B\u001c&3\u0011v<\u000f=\u0011;~o\u00070Z\nendstream\nendobj\n11 0 obj\n<</Type/XObject/Subtype/Image/Width 789/Height 1980/ColorSpace/Dev",
+          "keyword": "type"
+        },
+        {
+          "category": "4. Annotation",
+          "text": "7\n%\n1 0 obj\n<</Type/Catalog/Pages 2 0 R/Lang(en-US) /StructTreeRoot 124 0 R/MarkInfo<</Marked true>>/Metadata 1084 0 R/ViewerPreferences 1085 0 R>>\nen",
+          "keyword": "mark"
+        },
+        {
+          "category": "18. Cost/Pricing",
+          "text": "-\u0000\u0000T^^#$-dggw)__ߐ\u001b\u001aCvv͛7sssܹSXX(,\u0018\u0017\u0017\u0017\u0019\u0019\u0019\u0010\u0010p9\u0017\u0017\u0017i;w\u0007\u0007\u0007\u0017\u0014\u0014\u0002\u0000\u0000hLr(<<رc&&&^^^\u0012",
+          "keyword": "$"
+        },
+        {
+          "category": "18. Cost/Pricing",
+          "text": "OfݹsNNNjB\u0000\u0000/\u001e<xp\t\u001f\u001f4L\u0005gg)SN4)''g̘1ͻy׃rss$5ufggWǵQ\\\u0002\u0000\u0000 oUaYMLLdNOO\u001f9r\u00193^JY\u00181ȑ#F׮]-,,",
+          "keyword": "$"
+        },
+        {
+          "category": "18. Cost/Pricing",
+          "text": "Fs\t\u0000\u0000\u001b7g\u001f0\f\u000f\u000f\u000f77`\u0019\u0016\u0016&sZZKRMJu___^ɑ\fS\\\u0002\u0000\u0000PZZf͚]$S\\\u0002\u0000\u0000}u۷o\u001dAZ~\fjH\u0000\u0000G\u0002\u0002\u0002\u001e=z-Sʒܹ)\u0004\u0000\u0000L\nСC999j\u0007Qe\u0015\u0016\u0016XZZ}\u0000\u0000JJJڲetT=ASvvɓ'v\u0000\u0000@uyyy>>>\u0017/^W; ==%%%j0\u0000\u0000djj\u001a\u0012\u0012]PP",
+          "keyword": "$"
+        },
+        {
+          "category": "21. UNCATEGORIZED",
+          "subcategory": "cost",
+          "text": "CՏyΜ9r3!!OfݹsNNNjB\u0000\u0000/\u001e<xp\t\u001f\u001f4L\u0005gg)SN4)''g̘1ͻy׃rss$5ufggWǵQ\\\u0002\u0000\u0000 oUaYMLLdNOO\u001f9r\u00193^JY\u00181ȑ#F׮]-,,...jK\u0000\u0000\u0017%i\u001f0\u0013'vI0<yʕ+244j:xСCe_\u001fW\u0003jK\u0000\u0000\u0017|}}\u0013\u0012\u0012\u001f0\u0015,,,\\\\\\|d^\u001f7",
+          "pattern": "\\$\\d+"
+        }
+      ],
+      "agents": [
+        "Classification Agent",
+        "Text Annotation Agent"
+      ],
+      "total": 8
+    },
+    {
+      "guideline": "3P Relevance Evaluation SOP V12 Final.pdf",
+      "domain": "Amazon",
+      "findings": [
+        {
+          "category": "3. Classification",
+          "text": "7\n%\n1 0 obj\n<</Type/Catalog/Pages 2 0 R/Lang(en-US) /StructTreeRoot 209 0 R/MarkInfo<</Marked true>>/Metadata 2016 0 R/ViewerPreferences 2017 0 R>>\nen",
+          "keyword": "type"
+        },
+        {
+          "category": "3. Classification",
+          "text": "ha*[{գKm;\u001e_*\u0001o\nendstream\nendobj\n5 0 obj\n<</Type/Font/Subtype/TrueType/Name/F1/BaseFont/BCDEEE+Calibri-Light/Encoding/WinAnsiEncoding/FontDescriptor 6 ",
+          "keyword": "type"
+        },
+        {
+          "category": "3. Classification",
+          "text": "$\u0017\bog\u000fj\n\nendstream\nendobj\n31 0 obj\n<</Type/Page/Parent 2 0 R/Resources<</Font<</F2 9 0 R/F6 17 0 R/F7 22 0 R/F3 11 0 R/F5 15 0 R/F8 24 0 R>>/ExtGState",
+          "keyword": "type"
+        },
+        {
+          "category": "4. Annotation",
+          "text": "7\n%\n1 0 obj\n<</Type/Catalog/Pages 2 0 R/Lang(en-US) /StructTreeRoot 209 0 R/MarkInfo<</Marked true>>/Metadata 2016 0 R/ViewerPreferences 2017 0 R>>\nen",
+          "keyword": "mark"
+        },
+        {
+          "category": "14. Time/Throughput",
+          "text": "ha*[{գKm;\u001e_*\u0001o\nendstream\nendobj\n5 0 obj\n<</Type/Font/Subtype/TrueType/Name/F1/BaseFont/BCDEEE+Calibri-Light/Encoding/WinAnsiEncoding/FontDescriptor 6 ",
+          "keyword": "time"
+        },
+        {
+          "category": "18. Cost/Pricing",
+          "text": "gp\u000b\u001eI=lF\u00026K6;\t*\u0000ImK\u0005ez\thj37s\u0016\u0007z\u0005\u0015ªW\u001e\u0003p{\u0013j7\u0007Z\u0005q\u0019\u0013;\u0016J<iezC&\n)\"\t$ph\u0005\u000e\to",
+          "keyword": "$"
+        },
+        {
+          "category": "18. Cost/Pricing",
+          "text": "%O=92\u0014-\u0015T\nY\nn-M&)qtB\u0003܂\u001eKVY6\u0012oHORǀ68i~EY<bELT UQ\u001cy#a>I)g\u0019fA\u0019}o\\FB\n\t<C\u0006N(/\u0016Zi \"MXT|-*\u001a4h6$[r%~O1\u000f\u00136w",
+          "keyword": "$"
+        },
+        {
+          "category": "18. Cost/Pricing",
+          "text": "~7\u001fȋۊ d7pZu4t\u0015/\u001a\u0000\u0016Y6\u001a$]\u0003T~lM'_Ra$\u0001~\u0018+\u001c\u000e/(0OK%ro*Y\u0018Ro\u0012nRUb\nər1X",
+          "keyword": "$"
+        },
+        {
+          "category": "21. UNCATEGORIZED",
+          "subcategory": "percentage",
+          "text": "I;fm-Ԣ\nN\u0016Ki9i\u0010\u0014Em6ykj\u0005:CU\u000340\u0018h\u0003?6f.{yD!\u000eO\u00107B0_\u0007_\u001fj2%eK+\u0017^3ưjώ7\u0000\u0006`W\u000b.\u001d/\tfU˚l\u001cI\u001c\tM\tgqdMOgQ/G%)ygx0\"$\u000f8EG(eb\u000f{(<;$'}D~VG\u0016\n(\u0007\u0012 iI\u000e\u0014P\u000f\bTB5P7[T\n|r۴mAu7P}]@\u0015",
+          "pattern": "\\d+%"
+        },
+        {
+          "category": "21. UNCATEGORIZED",
+          "subcategory": "percentage",
+          "text": "@#w0n\u001ct+c\u0012m7muC\u0013o\u001c|\u00123Wqɉ[\u0013\u0013ҵa0Ez&g%ں%n|\u0001 ӣP߅g\u0015+\u0016n8%H˒䥏,\u0016kͶ6\u000ep6Xhw\u001d\u001b\u0010@`3`m\"b9'`rNrX5fwf\u001d\b\u0019̌D\bG\\Q\u0013H\u000f+\u0003{V\u000b\u0016+Jl7F1#\u0017\"2jU\u0018\u0016\u0019s\u000fۂ4\u0018Ne\u001cuoSIƩ\u001e*\nPe7\ngOxdJ\u0001@CEA\\\b",
+          "pattern": "\\d+%"
+        }
+      ],
+      "agents": [
+        "Classification Agent",
+        "Text Annotation Agent"
+      ],
+      "total": 10
+    },
+    {
+      "guideline": "Localization SOP v3.4- 3P.pdf",
+      "domain": "Amazon",
+      "findings": [
+        {
+          "category": "3. Classification",
+          "text": "6\nendstream\nendobj\n13 0 obj\n   985\nendobj\n11 0 obj\n<<\n   /ExtGState <<\n      /a0 << /CA 1 /ca 1 >>\n   >>\n   /XObject << /x16 16 0 R /x17 17 0 R >>\n   ",
+          "keyword": "type"
+        },
+        {
+          "category": "18. Cost/Pricing",
+          "text": ",Zb\u0014s\u0012k$G{h\u0019\u0010폩Gc\u0018\u0010g$x\u0002\u001b/F(D{/\u000b*sU",
+          "keyword": "$"
+        },
+        {
+          "category": "18. Cost/Pricing",
+          "text": "\\\u0012OԻW \tE\u00041D|\u000fP\u000e\u0018\u0017q\u0001iڅq\t@s\u0006F)vW\u0018)\\U}G\u0012~bW\u0007hFox\u0012\n\u0011#@в\u001cybsu4\\9%\u0019w\u0006hN{CG\u00037G\t\u001f`t$}a]\u0000֗1d6n:<7׮P_%\u001aEoÕ\\Y\u0003_bv+_&-\"q03$\u0018=\u0011D\u0013c;Q8\"\u0019ر&*D]\u0010K",
+          "keyword": "$"
+        },
+        {
+          "category": "18. Cost/Pricing",
+          "text": "9N1\u001aM_<tB\nݢ i|$\u0006 j:QNn\fVb+dɺCze-n\u000eĿ\u0000*\u0017Z",
+          "keyword": "$"
+        },
+        {
+          "category": "21. UNCATEGORIZED",
+          "subcategory": "percentage",
+          "text": "\u00041D|\u000fP\u000e\u0018\u0017q\u0001iڅq\t@s\u0006F)vW\u0018)\\U}G\u0012~bW\u0007hFox\u0012\n\u0011#@в\u001cybsu4\\9%\u0019w\u0006hN{CG\u00037G\t\u001f`t$}a]\u0000֗1d6n:<7׮P_%\u001aEoÕ\\Y\u0003_bv+_&-\"q03$\u0018=\u0011D\u0013c;Q8\"\u0019ر&*D]\u0010K!\t\u001e҈3[m\u001a\u0004\u001e\u0015\u0016j\u0006O%\u0012L\u0013ߪ\"\u0011\u001f@\u0011\b7\fbAò",
+          "pattern": "\\d+%"
+        }
+      ],
+      "agents": [
+        "Classification Agent"
+      ],
+      "total": 5
+    },
+    {
+      "guideline": "Hand Gestures - Holding Objects II - Guide.pdf",
+      "domain": "HandGesture",
+      "findings": [
+        {
+          "category": "3. Classification",
+          "text": "3\n%\n1 0 obj\n<</Type/Page/Parent 2 0 R /Resources 4 0 R /Contents 60 0 R /MediaBox[ 0 0 612 792]>>\nendobj\n2 0 obj\n<</Type/Pages/MediaBox[ 0 0 612 792]/",
+          "keyword": "type"
+        },
+        {
+          "category": "3. Classification",
+          "text": "hGӖj7&\\\u0001 \u001bԕ~=y\u001a憝ul\tk0\nendstream\nendobj\n4 0 obj\n<</ProcSet[/PDF/Text]/ColorSpace<</Cs1 5 0 R >>/Font<</TT1 6 0 R /TT3 8 0 R /TT5 10 0 R /TT7 12 0 R /",
+          "keyword": "type"
+        },
+        {
+          "category": "3. Classification",
+          "text": "w|\tx&mf\nendstream\nendobj\n16 0 obj\n<</Type/Page/Parent 2 0 R /Resources 18 0 R /Contents 17 0 R /MediaBox[ 0 0 612 792]>>\nendobj\n17 0 obj\n<</Filter/Fla",
+          "keyword": "type"
+        },
+        {
+          "category": "18. Cost/Pricing",
+          "text": "\u0001&ù\u001eR\f@\u0004qWZFe\u0000c޲W$/m[ \u0010S\u0004\u0000@ܒ^\u0012@\u0000t#X<BI\u0018呛@+'xc\u000b')\u000eUBrpJ\u0011",
+          "keyword": "$"
+        },
+        {
+          "category": "18. Cost/Pricing",
+          "text": "Z2\u00036{\b\u0007$O4\u0013(8tmq_h\u000f(_:e-\u0018m",
+          "keyword": "$"
+        },
+        {
+          "category": "18. Cost/Pricing",
+          "text": "S^LpIz}Հ\u001cd|\u0007PǼ\u0005IæI'pL/xH\u0006HW$얒&\u0019U",
+          "keyword": "$"
+        },
+        {
+          "category": "21. UNCATEGORIZED",
+          "subcategory": "percentage",
+          "text": "QN4&\u001fƄbE`}̉X%\u000b#>Cfi\u0007Dk=:Goc8Uf\bMV@]-2[cr\u0016#<\b],7\u0003\u001d\u001b0%Ù\u000f+e0 N'P\n12ŕMiy/\t\u001bQj\f=A\u000b{I>^(lS\u0019&*k\u0019Y/':`n=\u0012*c23\u0018J[\u000e^-\u001f\b_&X\u0001%\n%oR\u001epL'sp\u0001\u0016%F;/cKd\u0005.:P@\u0012!-~\u0018,P JTTyW[",
+          "pattern": "\\d+%"
+        },
+        {
+          "category": "21. UNCATEGORIZED",
+          "subcategory": "percentage",
+          "text": "ld&9^f\u0004`/0Ȁk!52r-\u001f\"z-yBBf\tkӰR6dSJ=\u000ejƶ$Pa[Ub'DINBl\\5%SDU~a+4\u0014\b\u0004Z,Ci~îMp AqT\u0010jTLc&G!ލ/֟|\u001c\u000bh\u0014@hN@\u000fX\u001b\ne25\u0017n\u0005UVSؕ=Q\u001ds3,VSC{\b}'r^DmJ=8s]r6VF*\u0017\u001a\u0013$]\u0010\u001c6\t\\}.0;jS\u0007",
+          "pattern": "\\d+%"
+        },
+        {
+          "category": "21. UNCATEGORIZED",
+          "subcategory": "cost",
+          "text": "\u000e^-\u001f\b_&X\u0001%\n%oR\u001epL'sp\u0001\u0016%F;/cKd\u0005.:P@\u0012!-~\u0018,P JTTyW[[\u001d$8\u000ftd\u0002s~\u0005hɰKH{\u0014ϥrڥYFj{b֔o\u0002RcaP\u0012$.:.\u0006gv\u000e\n|y˼\u0010<҂UM@)UȆjз.jf/\u0019C;n)mi_\nCj\u000f\tG81Iٖ79'\u0007\u0019yKz\u000e\u001c\"3\b\u001c\u0019M\u0010\u0018,B.m8H",
+          "pattern": "\\$\\d+"
+        },
+        {
+          "category": "21. UNCATEGORIZED",
+          "subcategory": "cost",
+          "text": "\u000387WĤ>x\u001e@r]>\u0014d`q3jIp\u001e5vr|\nΔ C7zV\u0003J\u0016\u000e骺t'{o#C>9)\u00001\u000b%$8H|^8#4\u0003dٙN\b\u0012g/f\b\u000e+d`,E\"\bxC'j&,;\u0019Ll\u0000m *\u0002s4Q9?j\u0003\u0018\u001aF\u001e8`pG3V|As\u0005_֥\u0005\t,nQtxwG3JpwQ\u0002k\\S)\u0002N?NЄh\fӺ;\u0016A\u000b͟#xDG\u0013",
+          "pattern": "\\$\\d+"
+        },
+        {
+          "category": "21. UNCATEGORIZED",
+          "subcategory": "cost",
+          "text": "FnA\u0013Ik ,2\u000eJ8sTٸ\u0017s\u001d\u0006\u0003auf\u0002\t\u0005s\u0004\u000ev>N\u001drIVIpLl\"\u0014YnJfN1\u0001$7=qܑ<Nf?\f~<\b\fo\"m'ډ\u0017Bi\u0004\u0006D{\u0007'\\G.\u0010\u001eL7*eHf\u000e0&\u0013Ȑe\u0002׫G\u0016oD\u0015\\ n\u000e9l\u0005u;'hE{\u0012.ؕ[\u0007me-\u001dR?\\\u0016Qp9k\u001a\u0019f(t\u0004;k\\4^]}h\tkW/4",
+          "pattern": "\\$\\d+"
+        },
+        {
+          "category": "21. UNCATEGORIZED",
+          "subcategory": "cost",
+          "text": "T#3ӕ@~MtsfD\u0012\u0010RPMz^1\u000f\ntU~X#`LfPԺð;;\u001dZ\\w\bBCQ9(Fע'VV$6ˇX0\u0004\u0014j],\u0002YWDw\u0014`\u0014DXu4f\u001d%\u0004\nFw\u0018twfu2Rg?_}+1\u0003ߜ6A\u0013\u001dd=m;\u000f\u0011KZP\u001dҌg$v]a\u0015QD\"5F&dXXvU؊\u00180H\u0004\f\u001b,mvoҠt<V݆Ç[\u0005l\u001a\u001d8\u001d=",
+          "pattern": "\\$\\d+"
+        }
+      ],
+      "agents": [
+        "Classification Agent"
+      ],
+      "total": 12
+    },
+    {
+      "guideline": "Polaris Text Collection QA Guide_v4 .pdf",
+      "domain": "Polaris Text Collection",
+      "findings": [
+        {
+          "category": "3. Classification",
+          "text": "7\n%\n1 0 obj\n<</Type/Catalog/Pages 2 0 R/Lang(zh) /StructTreeRoot 108 0 R/MarkInfo<</Marked true>>/Metadata 1635 0 R/ViewerPreferences 1636 0 R>>\nendob",
+          "keyword": "type"
+        },
+        {
+          "category": "3. Classification",
+          "text": "04] /Contents 4 0 R/Group<</Type/Group/S/Transparency/CS/DeviceRGB>>/Tabs/S/StructParents 0>>\nendobj\n4 0 obj\n<</Filter/FlateDecode/Length 3833>>\nstrea",
+          "keyword": "type"
+        },
+        {
+          "category": "3. Classification",
+          "text": "{w2\u0013l\u001a8a\u001ce`*ʈЭP&\u0001\u0003*ʈ0P\u0006\u0016'\b\ne\\\\48\fa\u001cu\u001f8}\u001caV^2ФP+\u0016\u00000{\"@\u001ap/U\"\u0000fש\u001eǼ#Ǎ#\u001f3;\nendstream\nendobj\n5 0 obj\n<</Type/Font/Subtype/Type0/BaseFont/BCDEEE+Calibri-Bold",
+          "keyword": "type"
+        },
+        {
+          "category": "4. Annotation",
+          "text": "7\n%\n1 0 obj\n<</Type/Catalog/Pages 2 0 R/Lang(zh) /StructTreeRoot 108 0 R/MarkInfo<</Marked true>>/Metadata 1635 0 R/ViewerPreferences 1636 0 R>>\nendob",
+          "keyword": "mark"
+        },
+        {
+          "category": "18. Cost/Pricing",
+          "text": "04] /Contents 4 0 R/Group<</Type/Group/S/Transparency/CS/DeviceRGB>>/Tabs/S/StructParents 0>>\nendobj\n4 0 obj\n<</Filter/FlateDecode/Length 3833>>\nstrea",
+          "keyword": "$"
+        },
+        {
+          "category": "18. Cost/Pricing",
+          "text": "\u001a\u0012z\"\u0013F\u001d\u001cd*ntDg\u0005M4%\u0007|@Vh]v8eIEVT*Pi\u0000<\u0002K\u0014_\nyalLj\u00171)tLut\u0018lkEؤF\u0016aV\u000bA$(Fc)QMѵ;w;8XMa\u00053\u0013bLuT(jR\u0003",
+          "keyword": "$"
+        },
+        {
+          "category": "18. Cost/Pricing",
+          "text": "e\u0007%\u0014a-z=d9\u001b#=@\u000e>\\d\u0019tI\u001e\u000e>\\4Ɂ9۷ )x^t\u0007I\u0000t$D\"\u000fN\nɼ>kYQ\t_",
+          "keyword": "$"
+        },
+        {
+          "category": "21. UNCATEGORIZED",
+          "subcategory": "percentage",
+          "text": "rY\b]\u001b\u0003\u0005HTZ͔{c!A\u001bioJ;vc\u00166$#W\u0015'ه<\u0002w.\u001a\u0012z\"\u0013F\u001d\u001cd*ntDg\u0005M4%\u0007|@Vh]v8eIEVT*Pi\u0000<\u0002K\u0014_\nyalLj\u00171)tLut\u0018lkEؤF\u0016aV\u000bA$(Fc)QMѵ;w;8XMa\u00053\u0013bLuT(jR\u0003.yWF,\u000e\u0004;;c7\u0017\u0011x\u0004mm]$.\u000be\u0007%\u0014a-",
+          "pattern": "\\d+%"
+        },
+        {
+          "category": "21. UNCATEGORIZED",
+          "subcategory": "percentage",
+          "text": "D\u0015\u001c\u000bFJpx\"\f\u0004\u000eqy_\u001b\u0002\u0016'CY-A\u0004\u0010,1]N,\u0012\nJc+\u001cJ*h\"q4Xbʄ\\\u0012:-9% kS\u001co2Fl\u0014\u0014|6`\u0015L\"O\u001cuIƀ\u0014>W9\u000bYC'\u001d:u`\u000fe\u0012]2K7cDV3\u0000f\u001d\u001dҘ2h27ҒK0DTq\u0015@J\u001b6^JiQ\u0007R&\u001fT\u0015\u001eٚ?$\tUi/E>ej7ƒ{x6t[\u0006ȹ\u0014\u000eb,ћ",
+          "pattern": "\\d+%"
+        },
+        {
+          "category": "21. UNCATEGORIZED",
+          "subcategory": "percentage",
+          "text": "kԺ\u001bT0(\u001a\u00111F:%p\"ﭔqҀ\u0004ЏϘ\u0013\u0015>ɻ5`,\u0016Qi-~{\ni\bUB0\u001bTWi`\u0010\u0016o+\u0004U5%)vą*\\fNKYs4\u001d<t\u0019eG*#:AǃXa\u000b\u0001.\u001b`a\u0007\bm zo\u0002\u0011HJ\u001dMX\u0001N )Ŕy#\u000b\u0003\u0013ս0\u001dGL\u000ev,&&jژzLp\u000fBǘ_e*%^\f\u001c!6)y}'^r9>3\u001fg[˼Ef`np",
+          "pattern": "\\d+%"
+        },
+        {
+          "category": "21. UNCATEGORIZED",
+          "subcategory": "percentage",
+          "text": "I\u0018\u0002rf\f@\u0004`c3\t2\u00106.3\n\u0016!b.\u001eSo0Y.\n\u00197=\\?D),J%\u0012pꙪA\u0012'=|cь\u001d7%Ʌ\u0018hJUP\u001d߾\fFEh\f0b^7\u0007rY\u001c\t\u0005+\u0012?\u000b%'\u0006\u0003\u001cL*q/XwR\u00053Q N0bB~ \u0015ˌIݍbz{$\u000fT-\u000e\u000b9E*讀QK]iHà\u000eh\b2\"+z(F-JhCn!;'1u7d[ybZ",
+          "pattern": "\\d+%"
+        },
+        {
+          "category": "21. UNCATEGORIZED",
+          "subcategory": "percentage",
+          "text": "%\u0019pU\u0004}\u0013ʍ\n:(\u001e\u001c\u0004ޟb\u0001\u000f\u001e\fI.I:9X_(\u0015x)S;L\b\u001eFØX%\u0017\u001c^yM۞2\u0017P!9%>R\u000e'(\u0018T\u0003h\t!Wly\u0010a*\u0011$cQPҳ\\H2*WY*)4\u000e\u0007y\njZ!\u0017ь\u0000",
+          "pattern": "\\d+%"
+        },
+        {
+          "category": "21. UNCATEGORIZED",
+          "subcategory": "cost",
+          "text": "yF)\"\u000exA\"HTR0!z\fJ\u0013\u0015.o\u001b\u001c\"R1*\u0017]\u00183:mc\f\u0010ɮ睵hvUd#{c<\u0010\u0001^qc$3D\u0015\u001c\u000bFJpx\"\f\u0004\u000eqy_\u001b\u0002\u0016'CY-A\u0004\u0010,1]N,\u0012\nJc+\u001cJ*h\"q4Xbʄ\\\u0012:-9% kS\u001co2Fl\u0014\u0014|6`\u0015L\"O\u001cuIƀ\u0014>W9\u000bYC'\u001d:u`\u000fe\u0012]2K7cDV3\u0000f",
+          "pattern": "\\$\\d+"
+        }
+      ],
+      "agents": [
+        "Classification Agent",
+        "Text Annotation Agent"
+      ],
+      "total": 13
+    },
+    {
+      "guideline": "Guidelinev5.pdf",
+      "domain": "Sho",
+      "findings": [
+        {
+          "category": "3. Classification",
+          "text": "5\n%\n1 0 obj\n<</Type/Catalog/Pages 2 0 R/Lang(en-US) /StructTreeRoot 118 0 R/MarkInfo<</Marked true>>>>\nendobj\n2 0 obj\n<</Type/Pages/Count 26/Kids[ 3 0",
+          "keyword": "type"
+        },
+        {
+          "category": "3. Classification",
+          "text": "92] /Contents 4 0 R/Group<</Type/Group/S/Transparency/CS/DeviceRGB>>/Tabs/S/StructParents 0>>\nendobj\n4 0 obj\n<</Filter/FlateDecode/Length 2352>>\nstrea",
+          "keyword": "type"
+        },
+        {
+          "category": "3. Classification",
+          "text": "K\nendstream\nendobj\n5 0 obj\n<</Type/Font/Subtype/TrueType/Name/F1/BaseFont/ABCDEE+DengXian-Light/Encoding/WinAnsiEncoding/FontDescriptor 6 0 R/FirstCha",
+          "keyword": "type"
+        },
+        {
+          "category": "4. Annotation",
+          "text": "5\n%\n1 0 obj\n<</Type/Catalog/Pages 2 0 R/Lang(en-US) /StructTreeRoot 118 0 R/MarkInfo<</Marked true>>>>\nendobj\n2 0 obj\n<</Type/Pages/Count 26/Kids[ 3 0",
+          "keyword": "mark"
+        },
+        {
+          "category": "18. Cost/Pricing",
+          "text": "92] /Contents 4 0 R/Group<</Type/Group/S/Transparency/CS/DeviceRGB>>/Tabs/S/StructParents 0>>\nendobj\n4 0 obj\n<</Filter/FlateDecode/Length 2352>>\nstrea",
+          "keyword": "$"
+        },
+        {
+          "category": "18. Cost/Pricing",
+          "text": "jsϬx3~\u0019\u000f,fӳ\n\\32xA\u0010$L0`KX8a\n(_x}}N7'o~z3n4\u0017\n\u001b:\u0012Nx^[s\n\u0017rf\u001b{@ן\u001blp%\u0006=\u0006yx\u001eO4;@f0̀qz\b\"ߓ\t\u0007D\u0007gMÎܭؙ<tܭiL\u001f4BU",
+          "keyword": "$"
+        },
+        {
+          "category": "18. Cost/Pricing",
+          "text": "bR\u0003/^-峢t\u0007;:q\u0002$e`-Y{\u0006H|\u0007\u001f\u0010׏sgazY\u001fD<b\u0012-_\u000eK\niMohH\u0010\u000e\u0011lK^{~\n\u0012X{\u000f+(x\u0006d|://\u001580Ҋf\u001fhl5՚2i<ш\u001b\"\u0013/\u0010\u0005\u0001^`QmQqy֨EY\u0016",
+          "keyword": "$"
+        },
+        {
+          "category": "21. UNCATEGORIZED",
+          "subcategory": "percentage",
+          "text": "l_=?\u001dL*h;\u00123\u000f'L\nҚK\u000f9uPлx/8\byOr1\u0017čUr:\u000e\u0013}:LN2\f\u0012;،Q:9\u00035%t\u000f\u0001\u000f(G d&gRx\u001cY\u0006'G\u0002t\u0001\b4/\n`&wv޻\"\u000e\u0000+-\u001erqiXa\u0002`A-D\u0002\u0003\u0011@2t\u000fz\"nr/b8]5\u0015@\u0000\u0007T\\81Q!\nr\nN\u0012ř~\u000f\u001b(\t\u000f<\u00190dh\u001ad\\\u001av|>sPk0",
+          "pattern": "\\d+%"
+        },
+        {
+          "category": "21. UNCATEGORIZED",
+          "subcategory": "percentage",
+          "text": "\u0000\u0011\u0000\u0002\u0001\u0002\u0004\u0004\u0003\u0004\u0007\u0005\u0004\u0004\u0000\u0001\u0002w\u0000\u0001\u0002\u0003\u0011\u0004\u0005!1\u0006\u0012AQ\u0007aq\u0013\"2\b\u0014B\t#3R\u0015br\n\u0016$4%\u0017\u0018\u0019\u001a&'()*56789:CDEFGHIJSTUVWXYZcdefghijstuvwxyz\u0000\f\u0003\u0001\u0000\u0002\u0011\u0003\u0011\u0000?\u0000(\n(\n(\n(\n(\n(\n(\n(\n(\n(\n(\n(\n(\n(\n(\n(\n(\n(\n(\n(\n(",
+          "pattern": "\\d+%"
+        },
+        {
+          "category": "21. UNCATEGORIZED",
+          "subcategory": "cost",
+          "text": "Length 2352>>\nstream\nxZISF\u0014SSJ\u0007VkuR\t68&&fl\u001fB\u000eaT\bA$1y$ep\u0018\u0016}~ep7+{.gs|Kӄ3EY䉀!jsϬx3~\u0019\u000f,fӳ\n\\32xA\u0010$L0`KX8a\n(_x}}N7'o~z3n4\u0017\n\u001b:\u0012Nx^[s\n\u0017rf\u001b{@ן\u001blp%\u0006=\u0006yx\u001eO4;@f0̀",
+          "pattern": "\\$\\d+"
+        },
+        {
+          "category": "21. UNCATEGORIZED",
+          "subcategory": "cost",
+          "text": "\u0005\u0006\u0007\b\t\n\u000b\u0000\u0010\u0000\u0002\u0001\u0003\u0003\u0002\u0004\u0003\u0005\u0005\u0004\u0004\u0000\u0000\u0001}\u0001\u0002\u0003\u0000\u0004\u0011\u0005\u0012!1A\u0006\u0013Qa\u0007\"q\u00142\b#B\u0015R$3br\t\n\u0016\u0017\u0018\u0019\u001a%&'()*456789:CDEFGHIJSTUVWXYZcdefghijstuvwxyz\u0000\u001f\u0001\u0000\u0003\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0001\u0002\u0003\u0004\u0005\u0006\u0007\b\t\n\u000b\u0000\u0011\u0000\u0002\u0001\u0002\u0004\u0004\u0003\u0004\u0007\u0005\u0004\u0004\u0000",
+          "pattern": "\\$\\d+"
+        },
+        {
+          "category": "21. UNCATEGORIZED",
+          "subcategory": "cost",
+          "text": "\u0000\u0011\u0000\u0002\u0001\u0002\u0004\u0004\u0003\u0004\u0007\u0005\u0004\u0004\u0000\u0001\u0002w\u0000\u0001\u0002\u0003\u0011\u0004\u0005!1\u0006\u0012AQ\u0007aq\u0013\"2\b\u0014B\t#3R\u0015br\n\u0016$4%\u0017\u0018\u0019\u001a&'()*56789:CDEFGHIJSTUVWXYZcdefghijstuvwxyz\u0000\f\u0003\u0001\u0000\u0002\u0011\u0003\u0011\u0000?\u0000(\n(\n(\n(\n(\n(\n(\n(\n(\n(\n(\n(\n(\n(\n(\n(\n(\n(\n(\n(",
+          "pattern": "\\$\\d+"
+        }
+      ],
+      "agents": [
+        "Classification Agent",
+        "Text Annotation Agent"
+      ],
+      "total": 12
+    },
+    {
+      "guideline": "Safety AFM V3 - REQUEST Evaluation.pdf",
+      "domain": "AFM 2",
+      "findings": [
+        {
+          "category": "3. Classification",
+          "text": "Q\u0004M)˴ꢤlsOlJ\u001e\u0019Mv\u001ceO5{k\u0010T\u001a˓d\u0014̠0\u0005\u0000\u00033Р1$Ծ]\u0011Z\u0012kaT$Y\u0014\u0015\u0016942W\b\u000fx(Ȇ\u0010 <\u0013q\u001b\u00073 p_X}=\"\u000f\tkxFSC \u0010Ň&\u0010w%\u0017\u0013,n`\u0011\u0002}`\u0004\u0000r\u0019^(̥\u0011\u0010\u0017\fL\n;w=C\u0019U\u0002\u0006>@\n\tXi\u0001$(6'OM,$5ݴt/\nendstream\ne",
+          "keyword": "type"
+        },
+        {
+          "category": "18. Cost/Pricing",
+          "text": "Q\u0004M)˴ꢤlsOlJ\u001e\u0019Mv\u001ceO5{k\u0010T\u001a˓d\u0014̠0\u0005\u0000\u00033Р1$Ծ]\u0011Z\u0012kaT$Y\u0014\u0015\u0016942W\b\u000fx(Ȇ\u0010 <\u0013q\u001b\u00073 p_X}=\"\u000f\tkxFSC \u0010Ň&\u0010w%\u0017\u0013,n`\u0011\u0002}`\u0004\u0000r\u0019^(̥\u0011\u0010\u0017\fL\n;w=C\u0019U\u0002\u0006>@\n\tXi\u0001$(6'OM,$5ݴt/\nendstream\ne",
+          "keyword": "$"
+        },
+        {
+          "category": "18. Cost/Pricing",
+          "text": "<1OG\u000f\t>EwĞ~h29X\u000bJ쭰q\u0012X#\f@-,[0:CydC]\t\u001cA>>\u0007u`\u0003>ܲDxN_\u0018}]9Mf8>$\n|^N_3M\"Z\tH3X\u0004}ܯ_-˼@\u000b\u0019\u000e\u001c33p[\n[\u0018KeY\u001b6#4",
+          "keyword": "$"
+        },
+        {
+          "category": "18. Cost/Pricing",
+          "text": "w賐v>O,\u000befga̯Gvz4\n؇\u0004\u000b\u0001v=~E ؜RxB\u0010:\\q\u0012ްnaY0%\\l@~,H$\no\tݞ0\u0006d9\n6؍\u0001>]HY(s7̾\u0010Hw{;8Lw\u0016@+rQwH",
+          "keyword": "$"
+        },
+        {
+          "category": "21. UNCATEGORIZED",
+          "subcategory": "percentage",
+          "text": "[\u0018KeY\u001b6#4.w賐v>O,\u000befga̯Gvz4\n؇\u0004\u000b\u0001v=~E ؜RxB\u0010:\\q\u0012ްnaY0%\\l@~,H$\no\tݞ0\u0006d9\n6؍\u0001>]HY(s7̾\u0010Hw{;8Lw\u0016@+rQwH. v5va!G\u000bS\u0004;M:ݾ\u001e|{p\u0005\u0017Ox\u001e9#æzhg,1/\u000e\u0013&\fb/t\u0007leI\u0007d덹ycVO\u001bY\u0006\u001b(\u000b7",
+          "pattern": "\\d+%"
+        },
+        {
+          "category": "21. UNCATEGORIZED",
+          "subcategory": "percentage",
+          "text": "0\u0011K~âa KZ!\tf_1\u0013V>&\u0019>a,8߉#k8\t{(سݰ\u001f7.<k_nQ\f\t\u0019K;DOi%g2%\u0016\u0019\u001c\tnru\u0003\u001cV\u0018\u0001v> X2\u001b1\u001b\f#Opuc7\t\u0017bvC\u00073\u0014\u0000V=띓`=v\u000f\u001b\u0018\fl\u0010=\bu9޳\"z\u000bA]\u001f,|@\u0013\";ݳ\u001c\u00029\t\u0015\u0013>?s4C&|P\u0003i/6mpDl\u0014\u000e,F#Zs`e\u001ax;",
+          "pattern": "\\d+%"
+        },
+        {
+          "category": "21. UNCATEGORIZED",
+          "subcategory": "percentage",
+          "text": "\u001b4GݫՂM\u000e\u0002XJ%M\u001aS˅hV\u0018\u0003@\u0015\u0006?\\+v\u0012[sz\n\u000e\u0001H\t\u0017\u0012˫\u0016lNݰ&>/C\u001bwk6%\u0019Cv\u0012uFD5QVf2ȚVJBJX+\u0002NKWrV\u000bAb\u000e\u0013ӃM\u0012\u000b\u0007hI\u001dۦS\u0010.+MWFf8g%kw\fO!|\tE,綷xe×*\f\"\u0007\u001b\u0011}ca\u0018O):7͇5L\u001eBma\u0019MiwRkwU\u001eFbVmxe",
+          "pattern": "\\d+%"
+        },
+        {
+          "category": "21. UNCATEGORIZED",
+          "subcategory": "percentage",
+          "text": "RkwU\u001eFbVmxebq#@Z\u0016\u0012w\u00022\baaJ\u0001W\u001artl\u0016Scd9qѐr\u0005Scv\u0015ߦ =Hh@0%\"z%;t\ng\n3eG\u0019bm*6,t\u001a7=bg8+PV\u0014-Ǹ0\u0006\u0015EWU\u000b\u000b\u001e&3Nhs\u0005a\u0006!hD qdTu\u0011)n5c^x0]=\u0012)@FbSJ\u0010MYK%e\u0018\u001dڝcc\u0015m\u001a\t}u\u0013h;\u001f\u0005Zpuh\u0018\u0006",
+          "pattern": "\\d+%"
+        },
+        {
+          "category": "21. UNCATEGORIZED",
+          "subcategory": "percentage",
+          "text": "1q_n\u0010\u00128a\u001eڦ2s\u00023v\n\u0011xXw\u0012\u001dz\u0014Ij\u001cdm6ݾ`\u0014)J8>u/hM\u0019\u000f\u001b;d,mf0%}H7|ri\u0005>;\bזcL\u0001E0\u0014\u0007\u0019\u0014\nM7ss$\u0002HeZ\u0010L[f\u0018\u0010*0Gq \u001e\u001b\u0002뫱^\u0012:2el\u0011z0Ѯ\u0004^\u0018[\u0004YO\u000b>́p)\n'*\u0012\u0014h.}-c3$\n\u0011]\u001fOLo9蓙\"\u0007\u0003Ge\u001a6U]8Q",
+          "pattern": "\\d+%"
+        },
+        {
+          "category": "21. UNCATEGORIZED",
+          "subcategory": "percentage",
+          "text": "7@6doT:\"4uF{4\u0016H{eb\b7DB\f1֪1FǟuU\u0015܍z1.\u000eɌ]ه{I0,U:L$\nR\"1%\u001cf9\nep\nmY\u0016ebYnsZd7]V1k*n|\u0000h\u0015Uѿ#KBSڷAjvMcrt1mC\u0007\\\u000b\f\u0019uT1pPa`\u001cժn\u0006\n=Ɣ$b _\n^0_Ə%I\u0006)sgJr\u001a<L\u001e\\+e\u0018K6nx\u00012@\u0002?+",
+          "pattern": "\\d+%"
+        },
+        {
+          "category": "21. UNCATEGORIZED",
+          "subcategory": "cost",
+          "text": "Ň&\u0010w%\u0017\u0013,n`\u0011\u0002}`\u0004\u0000r\u0019^(̥\u0011\u0010\u0017\fL\n;w=C\u0019U\u0002\u0006>@\n\tXi\u0001$(6'OM,$5ݴt/\nendstream\nendobj\n1 0 obj\n<< /Type /Page /Parent 2 0 R /Resources 4 0 R /Contents 3 0 R /MediaBox",
+          "pattern": "\\$\\d+"
+        },
+        {
+          "category": "21. UNCATEGORIZED",
+          "subcategory": "cost",
+          "text": "!kq`\u0002tHxW\u0015ckՕ\u0010#\u0015C{X;3#(\u001c/\u000f$/|=p(E!2u\u0013\n@\u0011>tP\b*\u001dմF>$3Gn6\fXNg0RKMc:cY5ja\u001b\u0013}aZgǪ\u0003O+w=c\"Ѐg6i\u0014)H\n\u0004m`upVL\u0001Q\u001a\u0001?\u001c\bz gj\u0019l\u000e0l+7\u0011鄹!=\u0006\u001b|=\f9\u0016\tŀ&\t1ƂS\u0004\u0007X?Q\u0004GX\u0006CM?Mbahǡ",
+          "pattern": "\\$\\d+"
+        },
+        {
+          "category": "21. UNCATEGORIZED",
+          "subcategory": "cost",
+          "text": "7G4R> \u001a.GxrFzI\u001bbsh`U9\u0016&X\u0005\u001f>,l\u001bt\b(:\u000fJ\u001f\u0013\f<F8/\b\u0006\bx\u0001Į$0F$L\u0011L;+DUF\u0018\u001e/&Y\u001cq1 \u0002\u001c\u001fZD\u0011\n$\fD-9:\u000b*\n?\u001b+bJA#CzyiTEu\u0017,}iiײeegkϰW\u0007\u0005b\u001ef\u000e\u001bJ&\u001b\u0014FDhpZBm\fTy\u0019\u0002I\u001c'v\u0010\u0015sn\u0001\tEQx\u0007~q",
+          "pattern": "\\$\\d+"
+        },
+        {
+          "category": "21. UNCATEGORIZED",
+          "subcategory": "cost",
+          "text": "u\u0006!\u0005]\u0019\b!!PzڰmL\"2y)!\f*8Cýp\u0001rL[\u000e bp8A[ͶE V\f,0dY$Mf d$0~\u000b\n\u0013HA9L9\u0005'EF9!\n\u0003K\u001a0h<\nœ\u001a\u000b+\u0014V5v|\u0007\t#H5\u0017\u0005b^(vO8 犢FeRcA\u0013m8ɋF}nM\u0007\b\u0015ilLt\u000eC\u0012U\u001c\u0006L\u0012\u0004~جp{La\u0006N\u001b\u000bN-/\u0013k3P֒b_a\u0005(q",
+          "pattern": "\\$\\d+"
+        },
+        {
+          "category": "21. UNCATEGORIZED",
+          "subcategory": "cost",
+          "text": "(a:V\u0012\u0013\u001f\u0010EuF9ƪTv\u0011a\u0018ؔ\u0012F<>0Zb\nja0u\u0003և&]+eHp@\u0013j|@\u0011BrSL$3\tH%*@\u0016-U\\ʤ\u001a\u0015j+\u0012G\u0006xm\u0005\u0007UB!<\n\u0001T26jf#K׳'w˂\u0010ʆ\u001fԐ\n,Yv'Պ\u0012*~S\u0011|P;6\u0010'W\u0000GhY\"\u001d*vLt\tv\u0017\u0001-\u0005\u0000)O&cBl\u0013`-w\fO\u000f,\u0001`2\u0000(^T\u0004x",
+          "pattern": "\\$\\d+"
+        },
+        {
+          "category": "21. UNCATEGORIZED",
+          "subcategory": "cost",
+          "text": "0Z\u0016E\\7\u0015Q~,L.4H`\u0015/YPkUZ]\u001dm{b7b-\u0004A\u0005gŤu2\bChdcIK|+ryS?$5}}\u000e^mx\fqj_j|U?/?_~oy\u001fp`Ym|<Ņ>\u001f9~\u000b-\u0003B\bj\u0016H-\u0005\u001bD>㠌|P5\u001bXO7\u0005޾V0!?:pm'\u001e\u0006\u0006x\tjbs\u00006PW\u000eS1a\u00191jM\u0019&)tV㾳5\\Kks,",
+          "pattern": "\\$\\d+"
+        },
+        {
+          "category": "21. UNCATEGORIZED",
+          "subcategory": "cost",
+          "text": "xNܲc.@Nh21ne\u0011\t.(4~EE\u0019 ^٭ >\u0014e\tʢ\"\u0018\u0013\u000f6x7('L#v\u0011}\u001e\u001av^c$83N-+hE \u001d%M\u0006!K\u001c/\u000brZ_ӆ-\u00132GwV{X+jtL]n)sHx$\n!d4svc1&\bC\u0001ֆD\u001a4|t(HH]zh\u0015K_̂8J\u001b6P\u001d\\$Xm`^nE\nd\u0010\u001ejxQ/X\u001fض\\*\u001fNQPДÌ",
+          "pattern": "\\$\\d+"
+        },
+        {
+          "category": "21. UNCATEGORIZED",
+          "subcategory": "cost",
+          "text": "PДÌ\\\n\u0017=o\u001brjiOM<Dd\u0012(,:*{&Dm#)\u0019m*fv{YjYbG\u00000ANFĕ6ax1$7U$Jj|#bPqIfMw\fKza'7V~C\"RI&f\nmo\"ʵ\u001a'1.+eGI8m&qَjH\u0013l\u0011<\u0018\u0007R؜q#\b%\u001dDASD\u0013܅Wi5ZC+kc\u0001Z\u0015\u0014ը g\u001fFu`\u0004(tQ[{{X\u0013\u0011;\u001e;]",
+          "pattern": "\\$\\d+"
+        }
+      ],
+      "agents": [
+        "Classification Agent"
+      ],
+      "total": 18
+    },
+    {
+      "guideline": "Recommendations Evaluation Criteria (new SOP 9_5) (1).docx",
+      "domain": "Amazon",
+      "findings": [
+        {
+          "category": "2. Workflow Steps",
+          "text": "org/wordprocessingml/2006/main\" xmlns:w14=\"http://schemas",
+          "keyword": "process"
+        },
+        {
+          "category": "4. Annotation",
+          "text": "org/markup-compatibility/2006\" xmlns:r=\"http://schemas",
+          "keyword": "mark"
+        },
+        {
+          "category": "6. Edge Cases",
+          "text": "com/office/word/2015/wordml/symex\" mc:Ignorable=\"w14 w15 w16se w16cid w16 w16cex w16sdtdh\">\n<w:docDefaults>\n<w:rPrDefault>\n<w:rFonts w:asciiTheme=\"min",
+          "keyword": "exception"
+        },
+        {
+          "category": "15. Data Formats",
+          "text": "com/office/word/2015/wordml/symex\" mc:Ignorable=\"w14 w15 w16se w16cid w16 w16cex w16sdtdh\">\n<w:docDefaults>\n<w:rPrDefault>\n<w:rFonts w:asciiTheme=\"min",
+          "keyword": "format"
+        }
+      ],
+      "agents": [
+        "Exception Handler Agent",
+        "Text Annotation Agent",
+        "Workflow Orchestration Agent"
+      ],
+      "total": 4
+    },
+    {
+      "guideline": "Shoppability SOP v1.1 (last updated_ 12_3_24).docx",
+      "domain": "Amazon",
+      "findings": [
+        {
+          "category": "18. Cost/Pricing",
+          "text": "xml}rHaF\u0005wL\u0003\u0001*U]\u0007\u0004EH\nR#Ǭlc\u001fl>~`a{D\u0000E7\nTjS\u0012\t\u0004\u0002\u001e\u001e\u001e~9ûfS&΋$K~co8\u001df$r1>ъEi_7l\n8]h\u0018 -nïL\u0016i1ĳ8%<+dN8\u0019ƧY>:5uCy6\u0002O\u000b&*",
+          "keyword": "$"
+        },
+        {
+          "category": "18. Cost/Pricing",
+          "text": "=mQ\u001ef\u001a>\u001dN|\u0011Ta<{\u0010{\u001ca il\u000ee={(f1@Hn#my9w͑F6G6\u0006;6\u0019<)\u001cg,Zt\u00161\u0006G2&;j(Iw\u0011*GYgβQ<Fj\f;O43qQ\u0011OX<{\u001a\u0016\u000buo\u0014ډC)Xjy<\u0005\u001d$R:v\u001d\n_N 7\u000f\u0011f6U\ne-\u0014P\n˵M\u001f\u001eП4DySL5\u00198zN\u0011p71;z\u0018\u001d9)7",
+          "keyword": "$"
+        },
+        {
+          "category": "18. Cost/Pricing",
+          "text": "'M52Zj$ސv\\=7\u001b]{Nǲߨx\u001c-\u000bf\u001a~`\u001b>Gy~\u000f|k\u0011H\\Ч2",
+          "keyword": "$"
+        },
+        {
+          "category": "21. UNCATEGORIZED",
+          "subcategory": "percentage",
+          "text": "TjS\u0012\t\u0004\u0002\u001e\u001e\u001e~9ûfS&΋$K~co8\u001df$r1>ъEi_7l\n8]h\u0018 -nïL\u0016i1ĳ8%<+dN8\u0019ƧY>:5uCy6\u0002O\u000b&*?=mQ\u001ef\u001a>\u001dN|\u0011Ta<{\u0010{\u001ca il\u000ee={(f1@Hn#my9w͑F6G6\u0006;6\u0019<)\u001cg,Zt\u00161\u0006G2&;j(Iw\u0011*GYgβQ<Fj\f;O43",
+          "pattern": "\\d+%"
+        },
+        {
+          "category": "21. UNCATEGORIZED",
+          "subcategory": "percentage",
+          "text": "`^@N)L\u0002\b\\den=@\u001f=/U(\u0003\u0016\u0006^\u0016+\\XD߂;M\u001f\u001eL\u0015ʡP;$ݐ`gj\u0019\\f-7\u0003J8%Y7^d1~'\bN|F\u0000WQ\u001c\u001dikR\u001f}f0;H\u0017U (K\b/Si\u001cD\b\u001dV҈ªrDA8+\u0004D\u001d y.?\u0019Wbiwp\u0015\u0017CYv\u0000u,ʗ^fw\u001aQV\u001f'WY6\u0012a\u0018O)(K\u0004=1E#⒓ރ(F_V`e%",
+          "pattern": "\\d+%"
+        },
+        {
+          "category": "21. UNCATEGORIZED",
+          "subcategory": "percentage",
+          "text": "+\n\u0014!$y\u0017\u0002%i;-}.$b(\u0016+w@xd\u0018\nNP~^\u0018O$+(h$\u0012\u000bee\u000b\u0002%P&3Q䑞m5%\u00044\u0003[P7H@\u0012\u0002E\u0003\u0015̆B@}rif_3\u0004W`8:\u0001D&PY<-Z++1\u000eZ\u0011Dnܪ\\y\u0016\u0005\u0001\u001bT!6\u001fw\u001fE\u001f$ϳˏB\u0007-#\u0011U߀\u0003\u0016\n,(խy:`MѪ\u0017_\u0000@BQ\u0016$z8\u0019*\u0001ZΥ$q",
+          "pattern": "\\d+%"
+        },
+        {
+          "category": "21. UNCATEGORIZED",
+          "subcategory": "percentage",
+          "text": "\u001b/z\n\u00198Y.\u0007,\u000eO\u0004C\"\u0006RAj\u0018\tot\"\u0018z\u0013\u0003G2>'>(\n>\u0019U<a\u0011y!Inً\u0004HW!5%KUHkQ\u0000ql\u0000lO6p#Ve6hO\u001f\u001a@\\t\\[\u0007|\tZ\u0019\bEv`6n\u0010ttl[<\u0014Jջ\u001b3\u0019\u0000-\n\u0015\u00145=\u001d&YOte$\u0004n'ERC\u0015|7Oۨ,T\u000bR`˳r#*h\u000fl4\u0014,\u001d&\u0005\bT0N\u0001ZE",
+          "pattern": "\\d+%"
+        },
+        {
+          "category": "21. UNCATEGORIZED",
+          "subcategory": "percentage",
+          "text": "\u0018_q\u000b@@p7u+\u001d$6\bnfsB\u001c0\u0018Dpaj]s\u0013&Zʦk\u0011)_1Nդ\u0011l2:sY,'ٰ!:o8%Q3\u001b\u001agZ\fSv\f o\u0010\u00170bBo%$i1\u0015(\u0018VBK17v4,/\u0005+יXE^]I\u0012Uɰ\"q@I(⅄Cp\u0004_<ʲ\u0001hu4D\u00163vߒj\u00154r9\fX]\u0007d1_suL}6E$s\u0016D\u0019F\u0012:Ef8\u0007=cݶh",
+          "pattern": "\\d+%"
+        },
+        {
+          "category": "21. UNCATEGORIZED",
+          "subcategory": "percentage",
+          "text": "\u0006\u0000\b\u0000\u0000\u0000!\u0000g\u0006\u0000\u0000 \u0000\u0000\u0015\u0000\u0000\u0000word/theme/theme1.xmlY͋\u001b7\u0014\u0017?\fsw5%`ld:)9ʶ<]H5!PS/BZzh\u001eJi^,$\u001f7\u001al9&\u0012z4{OOoGW:\\\u0010\u00165╂mh$\u001b^7W-!Q4DEaOmU%\u0003\u001cb\u000b#\u001av x+\u0017\u0003\u0018F\n\u001b\b\u0018\u000f.CN@oHB\u000f\u0011l+B!3\u001a",
+          "pattern": "\\d+%"
+        },
+        {
+          "category": "21. UNCATEGORIZED",
+          "subcategory": "cost",
+          "text": "+\nƧtGn*c\u0003ms.7\u000f\u0014@J^\u001f2\tp2\u0015ڬCƦٕ:{T\u0011\u0016gH;Φ2;.I9ke\f\u001e=N$6G8\u0011\u0015\\\u0017\fo}/Zv\u001f}!kBQ9\b<7[Q\u0010SQ\u00125z\u001bR\tK\u001fB(\f~j2\u0010\u0011%#\u0012K)\u0004L(9_(Ba\u001d\u001cgn^C1\u0002'ڡRj\u0006Њ2\u0010T\u001e\u001d\u000f\"A}\nX\"HolGjTH%[ֳj)\u000e\u001b\u0018B%ޘ",
+          "pattern": "\\$\\d+"
+        },
+        {
+          "category": "21. UNCATEGORIZED",
+          "subcategory": "cost",
+          "text": "ۘB\nJA[\t\u001bv%\u0000x*&\u0000YNR:9JFl\u0012^6\u00120H+J\u0004!%t\u0010?1\u0018ObrBG\u0000\u0001\u0014xv$8'\u0016\u001dc\u0010-\u0016Lrt\u00063=Q@Y14h&@d7 \u00158Œ\u0000\u0007\u001d˱h_ư\u0000Ki1dˌ<\u0004\u0001\u0017dr71\u0004\u0000T[mh\u001c_k`k\u001ck{\u0019N\u0010^\u001bqhoӞCI\u0012GwPG\u0002~pcK-1JE\u00033aY5\u0011h{>86o",
+          "pattern": "\\$\\d+"
+        },
+        {
+          "category": "21. UNCATEGORIZED",
+          "subcategory": "cost",
+          "text": ";/\u0005\n6}\\\fV}W@Q!\u0003B*y*\u0003Cg'\f8*%\u0003UUMCȱ\u0011d}&\u0006n\u0012\u0015c\u0013x{vNrh\u001c$0GB~Je;9Et*< \"O\u0004\u001b/z\n\u00198Y.\u0007,\u000eO\u0004C\"\u0006RAj\u0018\tot\"\u0018z\u0013\u0003G2>'>(\n>\u0019U<a\u0011y!Inً\u0004HW!5%KUHkQ\u0000ql\u0000lO6p#Ve6hO\u001f\u001a@\\t\\[\u0007|\tZ\u0019\bE",
+          "pattern": "\\$\\d+"
+        },
+        {
+          "category": "21. UNCATEGORIZED",
+          "subcategory": "cost",
+          "text": "\b2\u0019ȹs\u00150W\u0003E[]\bQ#SۙgÒ7nN}\n5hQ>\u0002S\u0011/`wG$\n\u0018_q\u000b@@p7u+\u001d$6\bnfsB\u001c0\u0018Dpaj]s\u0013&Zʦk\u0011)_1Nդ\u0011l2:sY,'ٰ!:o8%Q3\u001b\u001agZ\fSv\f o\u0010\u00170bBo%$i1\u0015(\u0018VBK17v4,/\u0005+יXE^]I\u0012Uɰ\"q@I(⅄Cp\u0004_<ʲ\u0001hu4",
+          "pattern": "\\$\\d+"
+        },
+        {
+          "category": "21. UNCATEGORIZED",
+          "subcategory": "cost",
+          "text": "v`\u0004?\u0014\u0007}\u0016@-Y\u001b\u0015q;\u001c8zW[+ś_cǄ\u000b߲ƭzS`\u001eꝞE7/Ma>N<eR5훃g#qg0$97\u000bܺݗ!\u001dϵ\u0007\u0011^Owl\n_\u001eZFa<\u0017\u001b\u001a\u0013v1\u0000\u0001u6\u001a\u0002_2\u0001o\u0003\b\u001cjEqQbD5=,N\ffvеNk\u001d/a3A`\fkD7NVw$сqz\u0012ݳz\u001d/\u0004ǋ\u0001(d<!mmDO8I\u000f3Z\u0014'Ue`\\\u000e",
+          "pattern": "\\$\\d+"
+        }
+      ],
+      "agents": [],
+      "total": 14
+    },
+    {
+      "guideline": "[Guardrails] PII Launch Kit (Vendor-Facing) v1.1 3 1.pdf",
+      "domain": "Amazon",
+      "findings": [
+        {
+          "category": "18. Cost/Pricing",
+          "text": "36)\n/Producer (Skia/PDF m131)\n/CreationDate (D:20241211235939+00'00')\n/ModDate (D:20241211235939+00'00')>>\nendobj\n3 0 obj\n<</ca 1\n/BM /Normal>>\nendobj",
+          "keyword": "$"
+        },
+        {
+          "category": "18. Cost/Pricing",
+          "text": "Ob\n~4-o=}>\u001d$\u0004//\u001fO\u001a&i\u0001f@\u0017OӯGf9-i*ʻӇN77\u001f~\tۻ\u000f8)5K==}9eE|\u0001P\u000f\u0000\f\u001d\u0000\"\u0000h+\u0002=\u0000>\u0002h\u0003\u0000\u0000\n@)\u0000ycu\u0000Z\u0000`",
+          "keyword": "$"
+        },
+        {
+          "category": "18. Cost/Pricing",
+          "text": "k\u001c\u0006\u0015QPѓ\n$&Hd^]Qf1i\u0000fdY\u0007>\u0002H@f]6JЮf▿,zìdY3:Q\u00007tJ\"b\u0019",
+          "keyword": "$"
+        },
+        {
+          "category": "21. UNCATEGORIZED",
+          "subcategory": "percentage",
+          "text": "\u001a\b[ioWkw/cZJ\u001dl\u0002t(,4^g?Z\u000e=Xz5#\u0007L΃W2=\u001cMLcN6-%ifdt\n2S5%c-mى71V&\u0010H_\u0011\u0019\u0018֬ >eFw7;~M\fç՛DJ\u0004UN]4t#MbEzg'FB~+8\u0019]㷫4\u0018AF\u0017GxV8Z9zL\"NBl~Nh%W/G\u0012\u00069_'ܳdϿ|8??{忿O7\u000f\u0012vM\u0011",
+          "pattern": "\\d+%"
+        },
+        {
+          "category": "21. UNCATEGORIZED",
+          "subcategory": "percentage",
+          "text": "Pv$v\n\u0018\u0005Q-RR~S/d\u0001G ɒ%P\u0018چ0^aMFD^5I4[kґdNh,\u001agk8\u0018Snef\n7%%цa5!jφ\u001dhZ \u0001Ҫ(e\u001d|\u001e6\u001bfQ،nY/]/a*+oڀ\u0003uNڨ;g(vk5x0hI\u0013q6kf9`TR\u0003i\"9a3,'ZD7ͣZ#50x,![䕬Zzf\t\u0002lu\u0016\"\"QE\"\u001fH;kmśƎH",
+          "pattern": "\\d+%"
+        },
+        {
+          "category": "21. UNCATEGORIZED",
+          "subcategory": "percentage",
+          "text": "ֵm<@lPeQlʟvݸ\bT\u001b8;\u000b]YU!\u0004\u0015\u001f\n\u0015An})2\u0000>r\\,sY!UE)Pp4m\u0010!0%\u0014Pqɜ\ti6Óá}\u000e*\u001d.iW0\u0011UG\u001byaZj+[<*crc\u0000n]\u0006\u001f\u0019P\u00114(W\u001bgiӍ\u0010ZikT4`+\nB1\u0007?\u0006i0v\u0005X6tj$3:{9L9\u001cߏ~\u001a\u001ao`Zث1kM\u0007θjkE~\f\u0015J9W",
+          "pattern": "\\d+%"
+        },
+        {
+          "category": "21. UNCATEGORIZED",
+          "subcategory": "cost",
+          "text": "h%W/G\u0012\u00069_'ܳdϿ|8??{忿O7\u000f\u0012vM\u0011\f\u000bCplRʯ'߿f\u0011$|T~\u0005'QBI\"$0}\u001b)I0H(<ּIM $b\u001e =Nag\u0011\u0017Lr-r\u0010$hfaÆe%ݕEU@r*Vޥ#\n͐}Ѐ}41\u0011Bk\u0011*S\f\u001ec5)yҀ0\u0014g\u000fsְ\u0001\u0015zQzt^\u000b\u0017#:ء3\u0012Ppq:pt\u001d\u0014qk{¸(W\u0006 r",
+          "pattern": "\\$\\d+"
+        },
+        {
+          "category": "21. UNCATEGORIZED",
+          "subcategory": "cost",
+          "text": "AF,I\u0011k#bUTw-H\t|\u001bH\f\fEP,\nMn$NŒ\u0000\u001c\u0000.Ʊ񷀸j\u0003=\u0002\u0019u1뽖|7ɘG\u0013Fm_$7u6\u0016]2г\u0001mO5Sgc@u|\u00134ץ2PX\u0006:\u001e\u0018Ɵ]*5A?6ZMHe9kyTV3.\u001ab3\fTL\u001d(ΤGHj;Ԡ6m\u0012ԡC6AW\u00120\u0002^ew\tB(bwխ\"t\u0015IP'Io:Y\u0002֢)m=;6FJh",
+          "pattern": "\\$\\d+"
+        },
+        {
+          "category": "21. UNCATEGORIZED",
+          "subcategory": "cost",
+          "text": "KCi9ɃMO\f\u000b05Q~of̔knh\u0017яύPU.{gj\u0014Fzf=ī(z9\t-ܨϵx\u001b)@r\u0016z\u0017D$58Vٖ4gx7r3#f$6*U/\u0018ӌU1M\u0005eL\t~Em^AwL{\u0002NtbZ=!6A?\u001f(Ϙ'\t=y$%4N\u0006i\u001ai\u00067ơ\u001d\u0003d:Q\u000e]\"\u0014fM=P.|.!\u0007xO8t9Ԃ\u001dw\u000b!i5|\u000f\u0016n\f\bB\n5",
+          "pattern": "\\$\\d+"
+        },
+        {
+          "category": "21. UNCATEGORIZED",
+          "subcategory": "cost",
+          "text": "of̔knh\u0017яύPU.{gj\u0014Fzf=ī(z9\t-ܨϵx\u001b)@r\u0016z\u0017D$58Vٖ4gx7r3#f$6*U/\u0018ӌU1M\u0005eL\t~Em^AwL{\u0002NtbZ=!6A?\u001f(Ϙ'\t=y$%4N\u0006i\u001ai\u00067ơ\u001d\u0003d:Q\u000e]\"\u0014fM=P.|.!\u0007xO8t9Ԃ\u001dw\u000b!i5|\u000f\u0016n\f\bB\n5=(=)&:oDxs3ߜ",
+          "pattern": "\\$\\d+"
+        },
+        {
+          "category": "21. UNCATEGORIZED",
+          "subcategory": "cost",
+          "text": "_eW1)]Prc896\u0011M/퐷f\nf&.|Pn+\u0006K>\u0017&\u0014ZY!>KM{\u0005Sk.Bd#W\u001fY}`$6ܔ\u001fAr[(廩\u0012ߖJtM-4W[Y+պ\u001d,\\RՒӂF\u001dX.X]Z0Aegvjv-@yDf}z2_S&7z-#ww{<+{mJ7ij\n\u0012\u0019/+*g\u0010ӗyUKОQh}Oaw\u000e8pynB=q3\u0014a1#[W",
+          "pattern": "\\$\\d+"
+        },
+        {
+          "category": "21. UNCATEGORIZED",
+          "subcategory": "cost",
+          "text": "NOzjz̥k˜Ѷk!\u0019W|`\u00145fUaEc\t\u0001؈b\\\"~\u0016Ul\\\u0006\u0012zNL\u001f.ܔA!C:7\fW\u001a.$9ŴI\u0014_|1q\u0014`$8\u000b]\u0011\u0016uya\u0019.lXp\u0010S\u0014b\f\u0018\u0010M\u0016\u0010\u0007(q.[&52\u0019\b>)>4]\u000e}uK&$p9\u0015w?C盚~\\)ESWJb<]%Re骩dw%\u0011&Ϥ)Τ1G\u0011gҔI\u0000鴙l{d˂\u001b{'ۮ",
+          "pattern": "\\$\\d+"
+        },
+        {
+          "category": "21. UNCATEGORIZED",
+          "subcategory": "cost",
+          "text": "\u0019W|`\u00145fUaEc\t\u0001؈b\\\"~\u0016Ul\\\u0006\u0012zNL\u001f.ܔA!C:7\fW\u001a.$9ŴI\u0014_|1q\u0014`$8\u000b]\u0011\u0016uya\u0019.lXp\u0010S\u0014b\f\u0018\u0010M\u0016\u0010\u0007(q.[&52\u0019\b>)>4]\u000e}uK&$p9\u0015w?C盚~\\)ESWJb<]%Re骩dw%\u0011&Ϥ)Τ1G\u0011gҔI\u0000鴙l{d˂\u001b{'ۮxt\u0017r0S4rWs1",
+          "pattern": "\\$\\d+"
+        },
+        {
+          "category": "21. UNCATEGORIZED",
+          "subcategory": "cost",
+          "text": "jz \u0018\u0002ηT\u0016-g\u000egOfeg\b*X\u0014.a\u001e\bc>y:R\n؀f;[b6\u0011(\tm\u0003#݌\f>0cP$1k\u0003Qߘ\u0005\u0013z4\u0010'\u0001)͈HH[!ԓ\u0015f\u001f\b߬\u0011u)+\n\u000b\u001bŮY3\u001al@fiɻLdss\u001cL\n\n\u0006T\u0004\u0018\f^K&4\nA@t6\u0010\u0014\u000f]4˟>R\u0012~~V\u000e\fd+$JIϭR,\tn\u000eDR`EuSTVVyE&Ui",
+          "pattern": "\\$\\d+"
+        },
+        {
+          "category": "21. UNCATEGORIZED",
+          "subcategory": "cost",
+          "text": "G\u001byaZj+[<*crc\u0000n]\u0006\u001f\u0019P\u00114(W\u001bgiӍ\u0010ZikT4`+\nB1\u0007?\u0006i0v\u0005X6tj$3:{9L9\u001cߏ~\u001a\u001ao`Zث1kM\u0007θjkE~\f\u0015J9W$\u000euˤ\f/tF`\u0014Q\u001e\u000fȥq˴Ւeei\u0014k0aC`ަcM3Fb׵-\u001c\u000b\u0001}\u0005\u0010s9oEO\u000f\u00056VBIm=|4+|\u000ex2A_<Tx\u001f:j{\u0018g",
+          "pattern": "\\$\\d+"
+        },
+        {
+          "category": "21. UNCATEGORIZED",
+          "subcategory": "cost",
+          "text": "K7֫Z\n2U/\u0010\u0010\nOI[\u001f\nOwo\u001aˬӐ3|.J2g*\u001a\u0017'KV%R<5\u0018KKy:4{\u0019㹺v(t$5?PgF\u001eaM\u0019}h\u000eT/\u000f9ޘ9+\u0017;v\u001fX(\tڴkw+v>֡\"D`\u0013Z^\u0007U9\bi\nfD\u0006ݑ͎$\u001bTmG\u00127;iIk\u0003v2Yb\u001b$)V1mF5z6>\u001e/\n\\̑3cы\u000feJ]'\u001a=m0q-,Llaq",
+          "pattern": "\\$\\d+"
+        }
+      ],
+      "agents": [],
+      "total": 16
+    }
+  ]
+}

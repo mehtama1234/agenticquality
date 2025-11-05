@@ -1,0 +1,7 @@
+Expert Type,What They Look For,Current Success Rate,Why We Need Them,Real Example
+Validation Expert,"Rules about accuracy, requirements, ""must be"" statements",87% confidence (our best),Every guideline has validation rules but written differently,"Finds: ""All data must be validated"" and ""Accuracy must exceed 95%"""
+Compliance Expert,"Legal requirements, standards, retention rules",72% confidence (good),Legal requirements appear everywhere but use different terms,"Finds: ""GDPR compliance required"" and ""Store for 7 years"""
+Privacy Expert,"Data handling, consent, privacy protection",85% confidence (strong),Privacy rules are domain-specific and complex,"Finds: ""Obtain consent before processing"" and ""Anonymize personal data"""
+Training Expert - NEEDS HELP,"Certification, competency, learning requirements",40% confidence (WEAK),Training requirements hidden in workflow descriptions,"Finds: ""Must complete module before starting"" from ""qualified annotators only"""
+Agent Behavior Expert - MAJOR WEAKNESS,"Automated tasks, monitoring, alerting systems",30% confidence (VERY WEAK),"AI agents described as workflows, not job titles","Finds: Escalation Agent from ""alert supervisor if accuracy drops"""
+Gap Analysis Expert,What we typically miss based on past performance,NEW - no data yet,Prevents repeating same mistakes,"Warns: ""We usually miss training requirements in medical guidelines"""

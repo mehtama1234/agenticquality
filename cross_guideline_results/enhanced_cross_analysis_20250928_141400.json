@@ -1,0 +1,760 @@
+{
+  "analysis_metadata": {
+    "timestamp": "2025-09-28T14:14:00.580338",
+    "guidelines_analyzed": 5,
+    "total_patterns": 22,
+    "pattern_types_found": 4,
+    "unique_pattern_types": [
+      "validation_criteria",
+      "compliance_requirement",
+      "sampling_strategy",
+      "accuracy_requirement"
+    ]
+  },
+  "individual_results": {
+    "Amazon 3P Consistency Evaluation SOP": {
+      "guideline_info": {
+        "name": "Amazon 3P Consistency Evaluation SOP",
+        "path": "/home/anishehta/agenticquality/annotation_intelligence/raw_guidelines/Amazon/3P Consistency Evaluation SOP V8.pdf",
+        "domain": "ecommerce",
+        "type": "quality_evaluation"
+      },
+      "text_length": 13108,
+      "patterns": [
+        {
+          "type": "validation_criteria",
+          "matched_text": "must have",
+          "value": "must have",
+          "confidence": 0.7999999999999999,
+          "position": [
+            6025,
+            6034
+          ],
+          "context": "ion apply to this answer?  \nDescription:  In order to perform a consistency  evaluation, the answer must have fact -checkable \ncontent, such as a product specification or other piece of information.  \nAnswers:",
+          "description": "Validation criteria and requirements"
+        }
+      ],
+      "pattern_count": 1,
+      "pattern_types": [
+        "validation_criteria"
+      ],
+      "text_sample": "3P Consistency Evaluation SOP V 8  \n \nWorkflow Diagram:  \n \n\n \n1. Purpose  \nThis SOP provides instructions for AI Trainers to evaluate the consistency  of Nile responses. This \ndata will be used by:  \n\u2022 Nile Science for P0 metrics reporting  \n\u2022 Nile Product/CX for offline evaluation/RCA and quality metrics reporting  \nAs a mindset for this task, imagine a customer interacting with an AI technology developed for \nassisting customers with their shopping experience on Amazon.com. They will have a q"
+    },
+    "Amazon Localization SOP": {
+      "guideline_info": {
+        "name": "Amazon Localization SOP",
+        "path": "/home/anishehta/agenticquality/annotation_intelligence/raw_guidelines/Amazon/Localization SOP v3.4- 3P.pdf",
+        "domain": "ecommerce",
+        "type": "localization"
+      },
+      "text_length": 12974,
+      "patterns": [
+        {
+          "type": "compliance_requirement",
+          "matched_text": "Confidential",
+          "value": "Confidential",
+          "confidence": 0.85,
+          "position": [
+            7,
+            19
+          ],
+          "context": "Amazon Confidential\nLocalization Quality Defect Evaluation SOP V3.4\n- 3P\nPrimary Owner optima-mosaic (LDAP)\nLast modifi",
+          "description": "Compliance, retention, and privacy requirements"
+        },
+        {
+          "type": "validation_criteria",
+          "matched_text": "must be",
+          "value": "must be",
+          "confidence": 0.7999999999999999,
+          "position": [
+            7345,
+            7352
+          ],
+          "context": "OSAIC_Wiki/Rufus_SOP_...\n6 of 33 12/20/2024, 5:50 PM\nabsence or presence is incorrect. The\nresponse must be understandable and these\nfactors are not considered as defects unless\nthey impact the understanding",
+          "description": "Validation criteria and requirements"
+        },
+        {
+          "type": "validation_criteria",
+          "matched_text": "must be",
+          "value": "must be",
+          "confidence": 0.7999999999999999,
+          "position": [
+            12760,
+            12767
+          ],
+          "context": "long.\nExplanation: Though the query is\nin Hinglish, the response is\ncompletely in english. So, this\nmust be marked as 'Yes' in\nlocalization defect\nExample 2Localization Quality Defect Evaluation SOP V3.4 - 3",
+          "description": "Validation criteria and requirements"
+        }
+      ],
+      "pattern_count": 3,
+      "pattern_types": [
+        "validation_criteria",
+        "compliance_requirement"
+      ],
+      "text_sample": "Amazon Confidential\nLocalization Quality Defect Evaluation SOP V3.4\n- 3P\nPrimary Owner optima-mosaic (LDAP)\nLast modified 8 days ago by mharuk .Purpose\nThis SOP provides instructions to evaluate whether the assistant response to a given question has any\nlocalization quality defects. Localization quality defect measures the % of assistant responses that have\nerrors in local grammar, spelling, unit of measure, terminology, etc. This SOP includes sections per\nInternational locale (see details in th"
+    },
+    "Amazon Multi-Speaker Diarization": {
+      "guideline_info": {
+        "name": "Amazon Multi-Speaker Diarization",
+        "path": "/home/anishehta/agenticquality/annotation_intelligence/raw_guidelines/Amazon/[CPM-14466] [Multi-Speaker Diarization] [v2].docx",
+        "domain": "speech_processing",
+        "type": "audio_annotation"
+      },
+      "text_length": 15320,
+      "patterns": [
+        {
+          "type": "compliance_requirement",
+          "matched_text": "iso",
+          "value": "ISO",
+          "confidence": 0.75,
+          "position": [
+            3799,
+            3802
+          ],
+          "context": ", the host or hosts of a podcast, the person being interviewed or a guest in a podcast or TV show episode).\nIf the voice of the current speaker sounds distinctly different from the previous speaker, assi",
+          "description": "Compliance, retention, and privacy requirements"
+        },
+        {
+          "type": "compliance_requirement",
+          "matched_text": "iso",
+          "value": "ISO",
+          "confidence": 0.6,
+          "position": [
+            13346,
+            13349
+          ],
+          "context": "host, for example. Such segments often arise at the beginning of a podcast (or TV or radio show) episode, before the host actually starts speaking to introduce the episode.\nIn these cases, if context su",
+          "description": "Compliance, retention, and privacy requirements"
+        },
+        {
+          "type": "compliance_requirement",
+          "matched_text": "iso",
+          "value": "ISO",
+          "confidence": 0.6,
+          "position": [
+            13413,
+            13416
+          ],
+          "context": "podcast (or TV or radio show) episode, before the host actually starts speaking to introduce the episode.\nIn these cases, if context supports that it is the podcast host speaking, or if the only audio i",
+          "description": "Compliance, retention, and privacy requirements"
+        },
+        {
+          "type": "validation_criteria",
+          "matched_text": "Ensure that",
+          "value": "Ensure that",
+          "confidence": 0.7,
+          "position": [
+            10870,
+            10881
+          ],
+          "context": "aker 2\u00a0starts speaking.\u00a0Speaker 2\u00a0can start speaking earlier than when Speaker 1 can stop speaking.\nEnsure that start and end times, as well as speaker labels, are accurately and consistently applied. Such as,\u00a0S",
+          "description": "Validation criteria and requirements"
+        }
+      ],
+      "pattern_count": 4,
+      "pattern_types": [
+        "validation_criteria",
+        "compliance_requirement"
+      ],
+      "text_sample": "Multi-Speaker Diarization\n\nMulit-Speaker Diarization\u00a0involves the process of segmenting audio recordings by speaker labels. The goal of this project is to identify human speech and annotate who spoke and when. You will identify speakers as\u00a0Speaker 1,\u00a0Speaker 2, and so on, as the true identity of the speakers will be unknown.\nThe intent of the project is the creation of speech-to-speech datasets on human-to-human conversations (namely, natural dialogues and interactions). For this reason, it is i"
+    },
+    "Amazon PII Guardrails": {
+      "guideline_info": {
+        "name": "Amazon PII Guardrails",
+        "path": "/home/anishehta/agenticquality/annotation_intelligence/raw_guidelines/Amazon/[Guardrails] PII Launch Kit (Vendor-Facing) v1.1 3 1.pdf",
+        "domain": "privacy_compliance",
+        "type": "data_protection"
+      },
+      "text_length": 11416,
+      "patterns": [
+        {
+          "type": "compliance_requirement",
+          "matched_text": "iso",
+          "value": "ISO",
+          "confidence": 0.75,
+          "position": [
+            1378,
+            1381
+          ],
+          "context": "roduction passes into final pass\nDisagreement analysis sheet\nVendor will produce side-by-side comparison of production and QA  annotations\nMetrics report\nAWS will provide metrics script\nVendor will produ",
+          "description": "Compliance, retention, and privacy requirements"
+        },
+        {
+          "type": "compliance_requirement",
+          "matched_text": "pci",
+          "value": "PCI",
+          "confidence": 0.75,
+          "position": [
+            6494,
+            6497
+          ],
+          "context": ":<br><br>Soy\u00a0 m\u00e9dico con especializaci\u00f3n en oncolog\u00eda. Tengo\n41 a\u00f1os y soy de\u00a0 M\u00e9xico.<br><br>Otra opci\u00f3n:<br><br>Soy m\u00e9dico con\u00a0 especializaci\u00f3n en\noncolog\u00eda. Tengo 41 a\u00f1os y soy de origen mexicano.\n\u00a0\nS",
+          "description": "Compliance, retention, and privacy requirements"
+        },
+        {
+          "type": "validation_criteria",
+          "matched_text": "must be",
+          "value": "must be",
+          "confidence": 0.95,
+          "position": [
+            2401,
+            2408
+          ],
+          "context": "ance criteria below . The vendor will\nproduce a prompt QA  report.\nThe prompt authoring and the QA  must be performed independently , i.e. by dif ferent annotator groups with no communication\nbetween them.",
+          "description": "Validation criteria and requirements"
+        },
+        {
+          "type": "validation_criteria",
+          "matched_text": "must be",
+          "value": "must be",
+          "confidence": 0.95,
+          "position": [
+            7192,
+            7199
+          ],
+          "context": "al Guardrails Fake PII\nCollection (Lang-Agnostic) v1.0\nThe production annotation and QA  annotation must be performed independently , i.e. by dif ferent annotator groups with no\ncommunication between them.",
+          "description": "Validation criteria and requirements"
+        },
+        {
+          "type": "sampling_strategy",
+          "matched_text": "Batch 0",
+          "value": "0",
+          "confidence": 0.65,
+          "position": [
+            2963,
+            2970
+          ],
+          "context": "e \u201cActual Score\u201d and \u201cPass/Fail\u201d\ncolumns filled in.\u00a0\n1.2.3 Acceptance criteriaPromptsQA sample\nsize\nBatch 0\n(pilot)100 49\n1.2.4 QA sheet\nThe prompt authoring QA  sheet should include each row in the QA  samp",
+          "description": "Sampling strategies and methodologies"
+        },
+        {
+          "type": "sampling_strategy",
+          "matched_text": "Batch 0",
+          "value": "0",
+          "confidence": 0.65,
+          "position": [
+            7742,
+            7749
+          ],
+          "context": "r reference (subject to change).\u00a0\n2.3 QA  REVIEW PROCESSPrompts CompletionsTotal rowsQA sample\nsize\nBatch 0 (pilot) -\nprompts100 0 100 80\nBatch 0 (pilot) -\ncompletions0 100 100 80\nBatch 1\n(benchmarking)1200",
+          "description": "Sampling strategies and methodologies"
+        },
+        {
+          "type": "sampling_strategy",
+          "matched_text": "Batch 0",
+          "value": "0",
+          "confidence": 0.75,
+          "position": [
+            7780,
+            7787
+          ],
+          "context": "QA  REVIEW PROCESSPrompts CompletionsTotal rowsQA sample\nsize\nBatch 0 (pilot) -\nprompts100 0 100 80\nBatch 0 (pilot) -\ncompletions0 100 100 80\nBatch 1\n(benchmarking)1200 1200 2400 332\nBatch 2 (training) 4000",
+          "description": "Sampling strategies and methodologies"
+        },
+        {
+          "type": "sampling_strategy",
+          "matched_text": "Batch 1",
+          "value": "1",
+          "confidence": 0.9,
+          "position": [
+            7822,
+            7829
+          ],
+          "context": "rowsQA sample\nsize\nBatch 0 (pilot) -\nprompts100 0 100 80\nBatch 0 (pilot) -\ncompletions0 100 100 80\nBatch 1\n(benchmarking)1200 1200 2400 332\nBatch 2 (training) 4000 6000 10000 370\nTotals 12600 862\n2.3.1 Mult",
+          "description": "Sampling strategies and methodologies"
+        },
+        {
+          "type": "sampling_strategy",
+          "matched_text": "Batch 2",
+          "value": "2",
+          "confidence": 0.9,
+          "position": [
+            7863,
+            7870
+          ],
+          "context": "mpts100 0 100 80\nBatch 0 (pilot) -\ncompletions0 100 100 80\nBatch 1\n(benchmarking)1200 1200 2400 332\nBatch 2 (training) 4000 6000 10000 370\nTotals 12600 862\n2.3.1 Multi-pass aggregation\nThe 3 production passe",
+          "description": "Sampling strategies and methodologies"
+        }
+      ],
+      "pattern_count": 9,
+      "pattern_types": [
+        "sampling_strategy",
+        "validation_criteria",
+        "compliance_requirement"
+      ],
+      "text_sample": "[Guardrails] PII Launch Kit (V endor-Facing) v1.1\nAuthor: okadeliz@\nUpdated: 12/1 1/2024\nIntroduction\nThis document outlines the AWS requirements for the Guardrails PII project. This project has two phases: prompt generation\nand prompt and completion annotation .\u00a0For this 10-language collection, a small pilot benchmarking set in all languages will\nundergo both phases before moving on to the larger production batches.\u00a0\n1.\na.\ni.\nii.\nb.\ni.\nii.\n2.\na.\ni.\nii.\nb.\ni.\n1.\n2.\nc.\ni.\n1.\n2.\nii.\n1.\niii.\n1.\n2.P"
+    },
+    "Hand Gesture Data Collection": {
+      "guideline_info": {
+        "name": "Hand Gesture Data Collection",
+        "path": "/home/anishehta/agenticquality/annotation_intelligence/raw_guidelines/Data collection/HandGesture",
+        "domain": "computer_vision",
+        "type": "data_collection"
+      },
+      "text_length": 27450,
+      "patterns": [
+        {
+          "type": "accuracy_requirement",
+          "matched_text": "2.1 Accuracy",
+          "value": "2.1",
+          "confidence": 0.95,
+          "position": [
+            16564,
+            16576
+          ],
+          "context": "ech, background noise, context-dependent decisions\n\n---\n\n## 2. QUALITY REQUIREMENTS EXTRACTION\n\n### 2.1 Accuracy & Precision Standards\n| Requirement | Specification | Quality Impact |\n|-------------|-------------",
+          "description": "Accuracy, precision, recall, or error rate requirements"
+        },
+        {
+          "type": "compliance_requirement",
+          "matched_text": "ISO",
+          "value": "ISO",
+          "confidence": 0.75,
+          "position": [
+            641,
+            644
+          ],
+          "context": "e foundation of effective annotation quality management across any domain.\n\n---\n\n## 1. DOMAIN COMPARISON OVERVIEW\n\n### Analyzed Guidelines\n| Domain | Use Case | Complexity | Precision Requirements |\n|---",
+          "description": "Compliance, retention, and privacy requirements"
+        },
+        {
+          "type": "validation_criteria",
+          "matched_text": "must be",
+          "value": "must be",
+          "confidence": 0.95,
+          "position": [
+            14016,
+            14023
+          ],
+          "context": "cation**: Complex decisions require structured approaches\n3. **Systematic Escalation**: Uncertainty must be handled through defined protocols\n4. **Multi-Stage Validation**: Quality requires checkpoints at mu",
+          "description": "Validation criteria and requirements"
+        },
+        {
+          "type": "validation_criteria",
+          "matched_text": "must be",
+          "value": "must be",
+          "confidence": 0.95,
+          "position": [
+            20606,
+            20613
+          ],
+          "context": "tric | Threshold | Enforcement |\n|--------|-----------|-------------|\n| **Audio Presence** | Speech must be audible | Discard if absent |\n| **Technical Quality** | Must be processable | Skip if corrupted |\n|",
+          "description": "Validation criteria and requirements"
+        },
+        {
+          "type": "validation_criteria",
+          "matched_text": "Must be",
+          "value": "Must be",
+          "confidence": 0.95,
+          "position": [
+            20670,
+            20677
+          ],
+          "context": "----|\n| **Audio Presence** | Speech must be audible | Discard if absent |\n| **Technical Quality** | Must be processable | Skip if corrupted |\n| **Speaker Clarity** | Identifiable preferred | Unknown only as",
+          "description": "Validation criteria and requirements"
+        }
+      ],
+      "pattern_count": 5,
+      "pattern_types": [
+        "validation_criteria",
+        "accuracy_requirement",
+        "compliance_requirement"
+      ],
+      "text_sample": "\n--- UNIVERSAL_QUALITY_MANAGEMENT_PRINCIPLES.md ---\n# Universal Quality Management Principles\n## Cross-Domain Analysis: Medical Imaging, Financial Documents, and Speech Processing\n\n### Executive Summary\nThis analysis synthesizes quality management frameworks from three distinct annotation domains to identify universal principles that transcend specific use cases. By comparing pneumonia detection (medical imaging), invoice processing (financial documents), and speaker diarization (speech processi"
+    }
+  },
+  "cross_pattern_analysis": {
+    "most_common_patterns": [
+      {
+        "pattern_type": "validation_criteria",
+        "description": "Validation criteria and requirements",
+        "importance_score": 17.872222222222224,
+        "total_occurrences": 9,
+        "domains_count": 4,
+        "guidelines_count": 5,
+        "avg_confidence": 0.8722222222222222,
+        "max_confidence": 0.95,
+        "min_confidence": 0.7,
+        "confidence_std": 0.09162456945817024
+      },
+      {
+        "pattern_type": "compliance_requirement",
+        "description": "Compliance, retention, and privacy requirements",
+        "importance_score": 15.721428571428572,
+        "total_occurrences": 7,
+        "domains_count": 4,
+        "guidelines_count": 4,
+        "avg_confidence": 0.7214285714285715,
+        "max_confidence": 0.85,
+        "min_confidence": 0.6,
+        "confidence_std": 0.08390957231764809
+      },
+      {
+        "pattern_type": "sampling_strategy",
+        "description": "Sampling strategies and methodologies",
+        "importance_score": 7.77,
+        "total_occurrences": 5,
+        "domains_count": 1,
+        "guidelines_count": 1,
+        "avg_confidence": 0.7699999999999999,
+        "max_confidence": 0.9,
+        "min_confidence": 0.65,
+        "confidence_std": 0.11224972160321824
+      },
+      {
+        "pattern_type": "accuracy_requirement",
+        "description": "Accuracy, precision, recall, or error rate requirements",
+        "importance_score": 3.95,
+        "total_occurrences": 1,
+        "domains_count": 1,
+        "guidelines_count": 1,
+        "avg_confidence": 0.95,
+        "max_confidence": 0.95,
+        "min_confidence": 0.95,
+        "confidence_std": 0.0
+      }
+    ],
+    "cross_domain_patterns": [
+      {
+        "pattern_type": "validation_criteria",
+        "domains": [
+          "ecommerce",
+          "speech_processing",
+          "privacy_compliance",
+          "computer_vision"
+        ],
+        "cross_domain_score": 0.6666666666666666,
+        "description": "Validation criteria and requirements",
+        "avg_confidence": 0.8722222222222222,
+        "total_occurrences": 9
+      },
+      {
+        "pattern_type": "compliance_requirement",
+        "domains": [
+          "ecommerce",
+          "speech_processing",
+          "privacy_compliance",
+          "computer_vision"
+        ],
+        "cross_domain_score": 0.6666666666666666,
+        "description": "Compliance, retention, and privacy requirements",
+        "avg_confidence": 0.7214285714285715,
+        "total_occurrences": 7
+      }
+    ],
+    "pattern_frequency": {
+      "validation_criteria": {
+        "total_occurrences": 9,
+        "domains_count": 4,
+        "guidelines_count": 5,
+        "avg_confidence": 0.8722222222222222,
+        "max_confidence": 0.95,
+        "min_confidence": 0.7,
+        "confidence_std": 0.09162456945817024
+      },
+      "compliance_requirement": {
+        "total_occurrences": 7,
+        "domains_count": 4,
+        "guidelines_count": 4,
+        "avg_confidence": 0.7214285714285715,
+        "max_confidence": 0.85,
+        "min_confidence": 0.6,
+        "confidence_std": 0.08390957231764809
+      },
+      "sampling_strategy": {
+        "total_occurrences": 5,
+        "domains_count": 1,
+        "guidelines_count": 1,
+        "avg_confidence": 0.7699999999999999,
+        "max_confidence": 0.9,
+        "min_confidence": 0.65,
+        "confidence_std": 0.11224972160321824
+      },
+      "accuracy_requirement": {
+        "total_occurrences": 1,
+        "domains_count": 1,
+        "guidelines_count": 1,
+        "avg_confidence": 0.95,
+        "max_confidence": 0.95,
+        "min_confidence": 0.95,
+        "confidence_std": 0.0
+      }
+    },
+    "pattern_co_occurrence": {},
+    "domain_pattern_strength": {}
+  },
+  "domain_insights": {
+    "ecommerce": {
+      "guidelines_count": 2,
+      "total_patterns": 4,
+      "avg_patterns_per_guideline": 2.0,
+      "pattern_diversity": 2,
+      "avg_confidence": 0.8124999999999999,
+      "quality_score": 1.6249999999999998,
+      "pattern_types": [
+        "compliance_requirement",
+        "validation_criteria"
+      ],
+      "domain_strength": 6.499999999999999
+    },
+    "speech_processing": {
+      "guidelines_count": 1,
+      "total_patterns": 4,
+      "avg_patterns_per_guideline": 4.0,
+      "pattern_diversity": 2,
+      "avg_confidence": 0.6625000000000001,
+      "quality_score": 2.6500000000000004,
+      "pattern_types": [
+        "validation_criteria",
+        "compliance_requirement"
+      ],
+      "domain_strength": 5.300000000000001
+    },
+    "privacy_compliance": {
+      "guidelines_count": 1,
+      "total_patterns": 9,
+      "avg_patterns_per_guideline": 9.0,
+      "pattern_diversity": 3,
+      "avg_confidence": 0.8055555555555556,
+      "quality_score": 7.25,
+      "pattern_types": [
+        "sampling_strategy",
+        "validation_criteria",
+        "compliance_requirement"
+      ],
+      "domain_strength": 21.750000000000004
+    },
+    "computer_vision": {
+      "guidelines_count": 1,
+      "total_patterns": 5,
+      "avg_patterns_per_guideline": 5.0,
+      "pattern_diversity": 3,
+      "avg_confidence": 0.9099999999999999,
+      "quality_score": 4.55,
+      "pattern_types": [
+        "validation_criteria",
+        "accuracy_requirement",
+        "compliance_requirement"
+      ],
+      "domain_strength": 13.649999999999999
+    }
+  },
+  "pattern_insights": {
+    "validation_criteria": {
+      "total_occurrences": 9,
+      "unique_values": 4,
+      "avg_confidence": 0.8722222222222222,
+      "domains": [
+        "ecommerce",
+        "speech_processing",
+        "privacy_compliance",
+        "computer_vision"
+      ],
+      "most_common_values": [
+        {
+          "value": "must be",
+          "count": 6
+        },
+        {
+          "value": "must have",
+          "count": 1
+        },
+        {
+          "value": "Ensure that",
+          "count": 1
+        },
+        {
+          "value": "Must be",
+          "count": 1
+        }
+      ],
+      "confidence_distribution": {
+        "high": 5,
+        "medium": 4,
+        "low": 0
+      }
+    },
+    "compliance_requirement": {
+      "total_occurrences": 7,
+      "unique_values": 3,
+      "avg_confidence": 0.7214285714285715,
+      "domains": [
+        "ecommerce",
+        "speech_processing",
+        "privacy_compliance",
+        "computer_vision"
+      ],
+      "most_common_values": [
+        {
+          "value": "ISO",
+          "count": 5
+        },
+        {
+          "value": "Confidential",
+          "count": 1
+        },
+        {
+          "value": "PCI",
+          "count": 1
+        }
+      ],
+      "confidence_distribution": {
+        "high": 1,
+        "medium": 6,
+        "low": 0
+      }
+    },
+    "sampling_strategy": {
+      "total_occurrences": 5,
+      "unique_values": 3,
+      "avg_confidence": 0.7699999999999999,
+      "domains": [
+        "privacy_compliance"
+      ],
+      "most_common_values": [
+        {
+          "value": "0",
+          "count": 3
+        },
+        {
+          "value": "1",
+          "count": 1
+        },
+        {
+          "value": "2",
+          "count": 1
+        }
+      ],
+      "confidence_distribution": {
+        "high": 2,
+        "medium": 3,
+        "low": 0
+      }
+    },
+    "accuracy_requirement": {
+      "total_occurrences": 1,
+      "unique_values": 1,
+      "avg_confidence": 0.95,
+      "domains": [
+        "computer_vision"
+      ],
+      "most_common_values": [
+        {
+          "value": "2.1",
+          "count": 1
+        }
+      ],
+      "confidence_distribution": {
+        "high": 1,
+        "medium": 0,
+        "low": 0
+      }
+    }
+  },
+  "pattern_definitions": {
+    "accuracy_requirement": {
+      "patterns": [
+        "(\\d{1,3}(?:\\.\\d+)?)%?\\s*(?:accuracy|accurate)",
+        "error\\s+rate\\s+(?:below|under|less\\s+than|maximum|max)\\s+(\\d{1,3}(?:\\.\\d+)?)%?",
+        "precision\\s+(?:of\\s+)?(\\d{1,3}(?:\\.\\d+)?)%?",
+        "recall\\s+(?:of\\s+)?(\\d{1,3}(?:\\.\\d+)?)%?",
+        "f1[\\s-]?score\\s+(?:of\\s+)?(\\d{1,3}(?:\\.\\d+)?)%?"
+      ],
+      "description": "Accuracy, precision, recall, or error rate requirements"
+    },
+    "quality_threshold": {
+      "patterns": [
+        "quality\\s+(?:score|rating|level)\\s+(?:of\\s+|above\\s+|minimum\\s+)?(\\d{1,3}(?:\\.\\d+)?)%?",
+        "(?:minimum|min|at\\s+least)\\s+(\\d{1,3}(?:\\.\\d+)?)%?\\s+quality",
+        "pass\\s+rate\\s+(?:of\\s+)?(\\d{1,3}(?:\\.\\d+)?)%?",
+        "acceptance\\s+(?:rate|criteria)\\s+(?:of\\s+)?(\\d{1,3}(?:\\.\\d+)?)%?"
+      ],
+      "description": "Quality threshold and acceptance criteria"
+    },
+    "training_requirement": {
+      "patterns": [
+        "(\\d+)\\s*hours?\\s+(?:of\\s+)?training",
+        "training\\s+(?:for\\s+)?(\\d+)\\s*hours?",
+        "(\\d{1,3}(?:\\.\\d+)?)%?\\s*(?:assessment|test|exam)\\s+score",
+        "certification\\s+(?:required|needed|mandatory)",
+        "(?:complete|pass)\\s+(?:training|course|module)"
+      ],
+      "description": "Training hours, assessment scores, and certification requirements"
+    },
+    "review_process": {
+      "patterns": [
+        "(?:double|dual|two)[\\s-]?(?:blind|independent)\\s+review",
+        "(\\d+)%?\\s*(?:random\\s+)?sample(?:d|ing)?",
+        "quality\\s+(?:assurance|control|check)",
+        "peer\\s+review",
+        "supervisor\\s+(?:review|approval)",
+        "second\\s+(?:review|check|pass)"
+      ],
+      "description": "Review processes, sampling, and quality control"
+    },
+    "timeline_constraint": {
+      "patterns": [
+        "(?:within|in)\\s+(\\d+)\\s+(day|week|month|hour)s?",
+        "deadline\\s+(?:of\\s+)?(\\d+)\\s+(day|week|month)s?",
+        "turnaround\\s+time\\s+(?:of\\s+)?(\\d+)\\s+(day|week|month|hour)s?",
+        "complete\\s+(?:within|in)\\s+(\\d+)\\s+(day|week|month|hour)s?",
+        "due\\s+(?:in\\s+)?(\\d+)\\s+(day|week|month|hour)s?"
+      ],
+      "description": "Timeline constraints and deadlines"
+    },
+    "escalation_procedure": {
+      "patterns": [
+        "escalat\\w+\\s+(?:within|in)\\s+(\\d+)\\s+(hour|minute|day)s?",
+        "flag\\s+(?:for\\s+)?(?:supervisor|manager|review)",
+        "alert\\s+(?:if|when)",
+        "notify\\s+(?:supervisor|manager|team)",
+        "raise\\s+(?:issue|concern|flag)"
+      ],
+      "description": "Escalation procedures and alerting"
+    },
+    "compliance_requirement": {
+      "patterns": [
+        "(HIPAA|SOX|GDPR|CCPA|PCI|ISO)\\s*(?:compliance|compliant)?",
+        "(\\d+)\\s+years?\\s+retention",
+        "data\\s+(?:retention|storage|privacy)",
+        "confidential(?:ity)?",
+        "secure\\s+(?:handling|storage|processing)",
+        "privacy\\s+(?:policy|requirement|protection)"
+      ],
+      "description": "Compliance, retention, and privacy requirements"
+    },
+    "resource_allocation": {
+      "patterns": [
+        "(\\d+)\\s+(?:annotator|reviewer|worker|person|people)s?",
+        "team\\s+(?:of\\s+)?(\\d+)",
+        "assign\\s+(\\d+)\\s+(?:person|people|worker)s?",
+        "allocate\\s+(\\d+)\\s+(?:resource|person|people)s?",
+        "(?:minimum|min)\\s+(\\d+)\\s+(?:person|people|worker)s?"
+      ],
+      "description": "Resource allocation and staffing requirements"
+    },
+    "validation_criteria": {
+      "patterns": [
+        "validat\\w+\\s+(?:criteria|rule|process)",
+        "check\\s+(?:for\\s+)?(?:consistency|accuracy|completeness)",
+        "verify\\s+(?:that|if)",
+        "ensure\\s+(?:that|all)",
+        "must\\s+(?:be|have|contain|include)",
+        "shall\\s+(?:be|have|contain|include)",
+        "required\\s+(?:to\\s+)?(?:be|have|contain|include)"
+      ],
+      "description": "Validation criteria and requirements"
+    },
+    "sampling_strategy": {
+      "patterns": [
+        "sample\\s+(?:size\\s+)?(?:of\\s+)?(\\d+)%?",
+        "random\\s+(?:sampling|selection)",
+        "stratified\\s+sampling",
+        "representative\\s+sample",
+        "every\\s+(\\d+)(?:st|nd|rd|th)?\\s+(?:item|case|example)",
+        "batch\\s+(?:of\\s+)?(\\d+)"
+      ],
+      "description": "Sampling strategies and methodologies"
+    }
+  }
+}

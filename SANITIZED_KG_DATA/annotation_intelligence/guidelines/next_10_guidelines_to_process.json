@@ -1,0 +1,67 @@
+{
+  "selection_date": "2025-09-04",
+  "purpose": "Second batch of 10 guidelines for comprehensive analysis",
+  "total_guidelines": 10,
+  "selected_guidelines": [
+    {
+      "file": "SOP.docx",
+      "path": "/home/anishehta/agenticquality/guidelines/Amazon/SOP.docx",
+      "domain": "Amazon-General",
+      "type": "Standard Operating Procedure"
+    },
+    {
+      "file": "[BDT] [Vendor-facing Guidelines] Multilingual Guardrails Fake PII Collection (Lang-Agnostic) v1.0 (1).pdf",
+      "path": "/home/anishehta/agenticquality/guidelines/Amazon/[BDT] [Vendor-facing Guidelines] Multilingual Guardrails Fake PII Collection (Lang-Agnostic) v1.0 (1).pdf",
+      "domain": "Amazon-Multilingual",
+      "type": "PII Data Collection"
+    },
+    {
+      "file": "[CPM-14466] [Multi-Speaker Diarization] [v2].docx",
+      "path": "/home/anishehta/agenticquality/guidelines/Amazon/[CPM-14466] [Multi-Speaker Diarization] [v2].docx",
+      "domain": "Amazon-Speech",
+      "type": "Audio Processing"
+    },
+    {
+      "file": "[CPM-14466] [Multi-Lingual Transcription Matching].docx",
+      "path": "/home/anishehta/agenticquality/guidelines/Amazon/[CPM-14466] [Multi-Lingual Transcription Matching].docx",
+      "domain": "Amazon-Transcription",
+      "type": "Speech-to-Text"
+    },
+    {
+      "file": "[CPM-14468][Binary Preference Speech to Speech Translation][v2].docx",
+      "path": "/home/anishehta/agenticquality/guidelines/Amazon/[CPM-14468][Binary Preference Speech to Speech Translation][v2].docx",
+      "domain": "Amazon-Translation",
+      "type": "Speech Translation"
+    },
+    {
+      "file": "[P&C] College-Level Question Sourcing HiL Data Request (1).pdf",
+      "path": "/home/anishehta/agenticquality/guidelines/Amazon/[P&C] College-Level Question Sourcing HiL Data Request (1).pdf",
+      "domain": "Amazon-Education",
+      "type": "Academic Content"
+    },
+    {
+      "file": "Shinmachi - Further Guidelines - vendor (1).pdf",
+      "path": "/home/anishehta/agenticquality/guidelines/Data collection/Shinmachi/Shinmachi - Further Guidelines - vendor (1).pdf",
+      "domain": "Shinmachi-Collection",
+      "type": "Data Collection Process"
+    },
+    {
+      "file": "Polaris Text Collection Participant Guide_v1.4.pdf",
+      "path": "/home/anishehta/agenticquality/guidelines/Data collection/Polaris Text Collection/Polaris Text Collection Participant Guide_v1.4.pdf",
+      "domain": "Polaris-Participant",
+      "type": "Participant Instructions"
+    },
+    {
+      "file": "Safety AFM V3 - REQUEST Evaluation.pdf",
+      "path": "/home/anishehta/agenticquality/guidelines/Data annotation/Human Eval Tasks Guidelines/Ogma_Cherry Opal/Safety/AFM 2/Safety AFM V3 - REQUEST Evaluation.pdf",
+      "domain": "Safety-AFM",
+      "type": "AI Safety Evaluation"
+    },
+    {
+      "file": "Safety GM_Guided Generation Safety Evaluation Guidelines - PDF v.25.06.03.pdf",
+      "path": "/home/anishehta/agenticquality/guidelines/Data annotation/Human Eval Tasks Guidelines/Ogma_Cherry Opal/Safety/GM/Safety GM_Guided Generation Safety Evaluation Guidelines - PDF v.25.06.03.pdf",
+      "domain": "Safety-GM",
+      "type": "Content Safety Guidelines"
+    }
+  ]
+}

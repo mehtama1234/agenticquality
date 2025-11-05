@@ -1,0 +1,56 @@
+{
+  "data_protection_checklist": {
+    "never_show_in_designs": [
+      "Real client company names",
+      "Actual employee names or titles",
+      "Specific project codenames",
+      "Actual accuracy numbers from client systems",
+      "Real cost figures or budget information",
+      "Specific technology stack details",
+      "Actual timeline dates or milestones",
+      "Real performance metrics or KPIs",
+      "Proprietary process names or methodologies",
+      "Actual guideline document titles"
+    ],
+    "safe_to_show_instead": [
+      "Generic company names (TechCorp, ProcessPro)",
+      "Common job titles (Manager, Director, Analyst)",
+      "Standard project types (Quality Initiative, Process Improvement)",
+      "Rounded/modified accuracy ranges (90-95%)",
+      "Order-of-magnitude cost estimates ($100K-$500K)",
+      "Generic technology categories (Cloud, AI, Database)",
+      "Relative timeframes (Q1-Q4, Next Year)",
+      "Industry-standard benchmarks (99% uptime)",
+      "Common process categories (Analysis, Validation)",
+      "Generic document types (Guidelines Manual, Standards Doc)"
+    ],
+    "design_review_questions": [
+      "Could this data identify a specific client?",
+      "Are these real performance numbers?",
+      "Do these company names exist?",
+      "Are these actual project names?",
+      "Could someone reverse-engineer client information?",
+      "Are the technical details too specific?",
+      "Do the timelines reveal real project schedules?",
+      "Are the cost figures realistic but not actual?"
+    ]
+  },
+  "anonymization_techniques": {
+    "numeric_data": "Add ±10% random variation to all numbers",
+    "company_names": "Use generic names like TechCorp, InnovateLabs",
+    "person_names": "Use common names like Sarah Chen, Mike Rodriguez",
+    "dates": "Use relative quarters (Q1 2025) instead of specific dates",
+    "costs": "Round to order of magnitude ($100K not $127,436)",
+    "percentages": "Round to nearest 5% (95% not 94.7%)",
+    "document_names": "Use generic titles (Guidelines Manual v2.1)",
+    "process_names": "Use standard categories (Quality Assessment)"
+  },
+  "figma_sharing_safety": {
+    "safe_for_public_figma": true,
+    "safe_for_client_presentation": true,
+    "safe_for_user_testing": true,
+    "safe_for_portfolio_use": true,
+    "contains_no_real_data": true,
+    "realistic_for_design_decisions": true
+  }
+}

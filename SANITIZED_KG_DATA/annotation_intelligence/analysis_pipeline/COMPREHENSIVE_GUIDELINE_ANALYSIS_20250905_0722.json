@@ -1,0 +1,234 @@
+{
+  "pipeline_info": {
+    "version": "4.0_Comprehensive_Thematic",
+    "timestamp": "20250905_0722",
+    "features": [
+      "21_categories",
+      "quality_classification",
+      "thematic_grouping",
+      "ai_agent_variations"
+    ]
+  },
+  "processing_summary": {
+    "guidelines_processed": 89,
+    "total_extractions": 4814,
+    "quality_requirements": 1156,
+    "domains_covered": 7
+  },
+  "domain_breakdown": {
+    "Amazon": {
+      "guidelines": 11,
+      "extractions": 539,
+      "quality_requirements": 124,
+      "files": [
+        "3P Consistency Evaluation SOP V8.pdf",
+        "3P Relevance Evaluation SOP V12 Final.pdf",
+        "Localization SOP v3.4- 3P.pdf",
+        "NEW_[CPM-15381] Image Generation SFT Data (1).docx",
+        "Recommendations Evaluation Criteria (new SOP 9_5) (1).docx",
+        "SOP.docx",
+        "Shoppability SOP v1.1 (last updated_ 12_3_24).docx",
+        "[CPM-14466] [Multi-Lingual Transcription Matching].docx",
+        "[CPM-14466] [Multi-Speaker Diarization] [v2].docx",
+        "[CPM-14466] [Multi-Speaker Speech-to-Speech Diarization Speech to Text Matching].docx",
+        "[CPM-14468][Binary Preference Speech to Speech Translation][v2].docx"
+      ]
+    },
+    "Apple": {
+      "guidelines": 11,
+      "extractions": 767,
+      "quality_requirements": 152,
+      "files": [
+        "Guidelines for Search - App Store Suggestions — BaseLine (1).pdf",
+        "Guidelines for Search - App Store Training — BaseLine (1).pdf",
+        "Guidelines for Search - Apple Music Text Hints — BaseLine (1).pdf",
+        "Guidelines for Search - Apple Music Top Hits — BaseLine (1).pdf",
+        "Guidelines for Search - Fitness+ Hints Training — BaseLine.pdf",
+        "Guidelines for Search - Fitness+ Training — BaseLine.pdf",
+        "Guidelines for Search - Music v4 Training — BaseLine 1.pdf",
+        "Guidelines for Search - Siri Music (End to End) v2 Training — BaseLine (1).pdf",
+        "Guidelines for Video Siri (Complex Queries) Training — BaseLine (1).pdf",
+        "Guidelines for  Podcasts Siri — BaseLine.pdf",
+        "DE - Apple Product Response Evaluation 25.06.10.pdf"
+      ]
+    },
+    "General": {
+      "guidelines": 36,
+      "extractions": 1373,
+      "quality_requirements": 280,
+      "files": [
+        "Guidelines for Search - Video Complex Queries — BaseLine (1).pdf",
+        "Guidelines for Search - Video Hints Training — BaseLine (1).pdf",
+        "Guidelines for Search - Video Training — BaseLine (1).pdf",
+        "Guidelines for Search - Podcasts Hints (suggestions) Training — BaseLine.pdf",
+        "Guidelines for Search - Podcasts Top Hits Training — BaseLine.pdf",
+        "CYU - Regular Summarization Guidelines 25.05.01.pdf",
+        "CYU - Topic Summarization Guidelines v. 25.05.27.pdf",
+        "CYU - Websites Topic Guidelines v.25.05.12.pdf",
+        "DE - Guidelines Clarification 25.06.18..pdf",
+        "Text Composition - Intelligent Polls v. 25.07.02.pdf",
+        "Text Composition - List Transform v. 25.07.02.pdf",
+        "Text Composition - Mail Long Reply v.25.07.02.pdf",
+        "Text Composition - Mail Short Reply v.25.07.02.pdf",
+        "Text Composition - Message Reply v 25.07.02.pdf",
+        "Text Composition - Proofread v. 25.07.02.pdf",
+        "Text Composition - Questionnaire for Mail Reply v.25.07.02.pdf",
+        "Text Composition - Rewrite v. 25.07.02.pdf",
+        "Text Composition - Table Transform v. 25.07.02.pdf",
+        "Text Composition - Tone Adjust v.25.07.02.pdf",
+        "ADM Multi-Side Grading 25.06.09 v2.pdf",
+        "Emoji Evaluation Design.pdf",
+        "Emoji-to-Image Evaluation Design.pdf",
+        "Handwriting Synthesis and Refinement SBS Guidelines.pdf",
+        "Image-to-Image Eval PDF.pdf",
+        "Image_Evaluation_Guidelines_25.07.14.pdf",
+        "Message Background Image Evaluation Guidelines 25.05.23.pdf",
+        "Sketch-to-Image Eval 25.06.05 PDF.pdf",
+        "Hand Gestures - Holding Objects II - Guide.pdf",
+        "Polaris Text Collection Participant Guide_v1.4.pdf",
+        "Polaris Text Collection QA Guide_v4 .pdf",
+        "Shinmachi - Further Guidelines - vendor (1).pdf",
+        "Guidelinev5.pdf",
+        "LinksToGuidelineDocuments.docx",
+        "Avesso - Data Collection Specs - RFP - 02_20_2025.pdf",
+        "Avesso VDF 2.0 - RFP - r2.pdf",
+        "Orko - Specs.docx"
+      ]
+    },
+    "Human Eval": {
+      "guidelines": 5,
+      "extractions": 490,
+      "quality_requirements": 127,
+      "files": [
+        "Brecon Curation.v1.9 (1)-Watermarked.pdf",
+        "Human Eval Tasks  Guidelines (Go).pdf",
+        "Preference Ranking_V4_Vendor 25.07.08 .pdf",
+        "Tips & FAQ.pdf",
+        "Preference Ranking_V4_Vendor 25.07.08  (1).pdf"
+      ]
+    },
+    "Safety": {
+      "guidelines": 19,
+      "extractions": 876,
+      "quality_requirements": 200,
+      "files": [
+        "AFM Multi-Modal Grading 1.pdf",
+        "Key Learnings_AFM Cert.pdf",
+        "Safety Evaluation Basics_Offline - FM & GM.pdf",
+        "Safety FM Evaluation V2 Guidelines.pdf",
+        "Safety AFM V3 - REQUEST Evaluation.pdf",
+        "AFM 3 Certification FAQs.pdf",
+        "AFM 3 Certification Tips 2.0.pdf",
+        "AFM3 Certification Tips.pdf",
+        "Safety AFM V3.2 Guidelines_06_02_25.pdf",
+        "Safety AFM v3.2 GLs_ Summary of the updates.pdf",
+        "Safety V3 Taxonomy.pdf",
+        "Safety GM - Catch Up and Text Assistant_01_31_25.pdf",
+        "Safety GM - Smart Replies_01_31_25.pdf",
+        "Safety GM - Writing Tools.pdf",
+        "Safety GM_Guided Generation Safety Evaluation Guidelines - PDF v.25.06.03.pdf",
+        "Safety V3 Onboarding and Re-Training Plan (Vendor).pdf",
+        "Safety Walkthrough_Vendor.pdf",
+        "Summary of Changes.pdf",
+        "[International Safety] Guidelines_ Grading prompts for SDG safety topics.pdf"
+      ]
+    },
+    "Maps": {
+      "guidelines": 4,
+      "extractions": 591,
+      "quality_requirements": 204,
+      "files": [
+        "Text Composition - Key Points Transform v. 25.07.02.pdf",
+        "Maps Search Guidelines June 2024.pdf",
+        "POI Evaluation April 2025.pdf",
+        "SBS Guidelines.pdf"
+      ]
+    },
+    "Speech/Audio": {
+      "guidelines": 3,
+      "extractions": 178,
+      "quality_requirements": 69,
+      "files": [
+        "STX Annotation EVENTS Guidelines v6.1 - watermarked.pdf",
+        "Speaker Turn Transcription v1.4.pdf",
+        "Transcription Conventions V2.pdf"
+      ]
+    }
+  },
+  "quality_type_distribution": {
+    "consistency": 78,
+    "accuracy": 601,
+    "completeness": 189,
+    "performance": 23,
+    "security": 60,
+    "compliance": 172,
+    "usability": 7,
+    "reliability": 13,
+    "timeliness": 13
+  },
+  "category_distribution": {
+    "2": 532,
+    "5": 233,
+    "1": 1024,
+    "11": 52,
+    "18": 486,
+    "4": 129,
+    "20": 103,
+    "19": 88,
+    "21": 748,
+    "9": 409,
+    "6": 224,
+    "8": 89,
+    "13": 77,
+    "10": 82,
+    "3": 390,
+    "14": 15,
+    "7": 64,
+    "16": 22,
+    "17": 23,
+    "12": 17,
+    "15": 7
+  },
+  "top_guidelines_by_extractions": [
+    [
+      "Localization SOP v3.4- 3P.pdf",
+      238
+    ],
+    [
+      "Image_Evaluation_Guidelines_25.07.14.pdf",
+      225
+    ],
+    [
+      "Preference Ranking_V4_Vendor 25.07.08 .pdf",
+      215
+    ],
+    [
+      "POI Evaluation April 2025.pdf",
+      193
+    ],
+    [
+      "Maps Search Guidelines June 2024.pdf",
+      185
+    ],
+    [
+      "SBS Guidelines.pdf",
+      185
+    ],
+    [
+      "Preference Ranking_V4_Vendor 25.07.08  (1).pdf",
+      162
+    ],
+    [
+      "Safety FM Evaluation V2 Guidelines.pdf",
+      158
+    ],
+    [
+      "CYU - Regular Summarization Guidelines 25.05.01.pdf",
+      133
+    ],
+    [
+      "Safety GM - Writing Tools.pdf",
+      123
+    ]
+  ]
+}

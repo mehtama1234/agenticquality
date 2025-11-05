@@ -1,0 +1,1 @@
+{"version":3,"file":"useAppEffects.d.ts","sourceRoot":"","sources":["../../src/hooks/useAppEffects.ts"],"names":[],"mappings":"AAEA,UAAU,kBAAkB;IAC1B,cAAc,EAAE,CAAC,MAAM,EAAE,OAAO,KAAK,IAAI,CAAC;CAC3C;AAED,wBAAgB,aAAa,CAAC,EAAE,cAAc,EAAE,EAAE,kBAAkB,QASnE"}

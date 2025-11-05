@@ -1,0 +1,460 @@
+{
+  "schema_info": {
+    "version": "1.0",
+    "created_at": "2025-09-04T16:51:11.481746",
+    "description": "Knowledge Graph Schema for Annotation Guidelines Intelligence",
+    "purpose": "Structure and query 21-category framework with concrete values and traceability"
+  },
+  "statistics": {
+    "node_types": 8,
+    "relationship_types": 13,
+    "common_queries": 6,
+    "total_properties": 121
+  },
+  "node_types": {
+    "Guideline": {
+      "description": "A source annotation guideline document",
+      "properties": {
+        "guideline_id": "string (unique identifier)",
+        "filename": "string (original filename)",
+        "title": "string (document title)",
+        "version": "string (document version)",
+        "domain": "string (business domain: medical, financial, etc.)",
+        "subdomain": "string (specific area: radiology, invoices, etc.)",
+        "organization": "string (Amazon, client, vendor)",
+        "created_date": "datetime",
+        "last_modified": "datetime",
+        "file_size_bytes": "integer",
+        "page_count": "integer",
+        "word_count": "integer",
+        "language": "string (en, es, fr, etc.)",
+        "document_type": "string (PDF, DOCX, TXT)",
+        "classification": "string (public, internal, confidential)",
+        "status": "string (active, deprecated, draft)"
+      },
+      "required": [
+        "guideline_id",
+        "filename",
+        "domain"
+      ],
+      "indexes": [
+        "domain",
+        "organization",
+        "status",
+        "created_date"
+      ]
+    },
+    "Category": {
+      "description": "One of the 21 framework categories",
+      "properties": {
+        "category_id": "string (1-21, e.g., '1_quality_requirements')",
+        "category_number": "integer (1-21)",
+        "name": "string (Quality Requirements, Workflow Steps, etc.)",
+        "layman_definition": "string (simple explanation)",
+        "technical_definition": "string (detailed purpose)",
+        "business_impact": "string (how this affects business)",
+        "typical_stakeholders": "array[string] (who cares about this)",
+        "priority_level": "enum[Priority] (critical, high, medium, low)",
+        "frequency_in_guidelines": "float (0.0-1.0, % of guidelines containing this)",
+        "avg_findings_per_guideline": "float",
+        "framework_version": "string (version of 21-category framework)"
+      },
+      "required": [
+        "category_id",
+        "name",
+        "priority_level"
+      ],
+      "indexes": [
+        "priority_level",
+        "frequency_in_guidelines"
+      ]
+    },
+    "Requirement": {
+      "description": "A specific requirement extracted from guidelines",
+      "properties": {
+        "requirement_id": "string (unique identifier)",
+        "exact_text": "string (exact text from guideline)",
+        "context": "string (surrounding text for understanding)",
+        "interpretation": "string (what this requirement means)",
+        "requirement_type": "enum[RequirementType] (mandatory, recommended, optional)",
+        "business_impact": "string (why this matters for business)",
+        "implementation_complexity": "enum[Priority] (low, medium, high, very_high)",
+        "estimated_effort_hours": "integer (rough implementation estimate)",
+        "target_completion_date": "date",
+        "implementation_status": "string (not_started, in_progress, completed)",
+        "validation_method": "string (how to verify compliance)",
+        "failure_consequences": "string (what happens if not met)",
+        "stakeholder_owner": "string (who owns this requirement)",
+        "tags": "array[string] (searchable keywords)",
+        "confidence_level": "enum[ConfidenceLevel]",
+        "extraction_method": "string (pattern, keyword, manual)",
+        "extracted_at": "datetime",
+        "last_reviewed": "datetime"
+      },
+      "required": [
+        "requirement_id",
+        "exact_text",
+        "requirement_type"
+      ],
+      "indexes": [
+        "requirement_type",
+        "implementation_complexity",
+        "stakeholder_owner"
+      ]
+    },
+    "ConcreteValue": {
+      "description": "A specific measurable value extracted from requirements",
+      "properties": {
+        "value_id": "string (unique identifier)",
+        "value_type": "enum[ValueType] (numeric, temporal, monetary, etc.)",
+        "raw_value": "string (original text: '95%', '$2.50', '2 hours')",
+        "numeric_value": "float (normalized number for analysis)",
+        "unit": "string (%, $, hours, seconds, etc.)",
+        "unit_type": "string (percentage, currency, time, count, etc.)",
+        "threshold_type": "string (minimum, maximum, exact, range)",
+        "lower_bound": "float (for range values)",
+        "upper_bound": "float (for range values)",
+        "is_target": "boolean (is this a goal to achieve?)",
+        "is_constraint": "boolean (is this a limit not to exceed?)",
+        "is_sla": "boolean (is this a service level agreement?)",
+        "business_context": "string (what this value means for business)",
+        "measurement_frequency": "string (real-time, daily, monthly, etc.)",
+        "data_source": "string (where this value comes from)",
+        "validation_rule": "string (how to verify this value)",
+        "benchmark_comparison": "string (industry standard, competitor, etc.)",
+        "cost_implication": "string (budget impact of this value)",
+        "risk_level": "enum[Priority] (risk if not met)"
+      },
+      "required": [
+        "value_id",
+        "value_type",
+        "raw_value"
+      ],
+      "indexes": [
+        "value_type",
+        "is_target",
+        "is_constraint",
+        "risk_level"
+      ]
+    },
+    "AIAgent": {
+      "description": "An AI agent required for automation",
+      "properties": {
+        "agent_id": "string (unique identifier)",
+        "agent_name": "string (Computer Vision Agent, NLP Agent, etc.)",
+        "agent_type": "string (vision, nlp, speech, workflow, quality, etc.)",
+        "primary_capability": "string (what this agent does best)",
+        "required_accuracy": "float (minimum accuracy requirement)",
+        "expected_accuracy": "float (realistic accuracy expectation)",
+        "input_formats": "array[string] (DICOM, PDF, JSON, etc.)",
+        "output_formats": "array[string] (JSON, XML, structured data)",
+        "processing_speed": "string (real-time, batch, etc.)",
+        "scalability_requirement": "string (1K/day, 100K/month, etc.)",
+        "integration_complexity": "enum[Priority]",
+        "development_status": "string (concept, development, testing, production)",
+        "estimated_development_cost": "float (in dollars)",
+        "estimated_development_time": "integer (in weeks)",
+        "infrastructure_requirements": "string (GPU, cloud, etc.)",
+        "training_data_requirements": "string (labeled samples needed)",
+        "human_fallback_required": "boolean (does this need human backup?)",
+        "regulatory_considerations": "string (FDA, HIPAA, etc.)",
+        "business_value": "string (time saved, cost reduced, etc.)"
+      },
+      "required": [
+        "agent_id",
+        "agent_name",
+        "agent_type"
+      ],
+      "indexes": [
+        "agent_type",
+        "development_status",
+        "integration_complexity"
+      ]
+    },
+    "Domain": {
+      "description": "Business domain (Medical, Financial, etc.)",
+      "properties": {
+        "domain_id": "string (unique identifier)",
+        "domain_name": "string (Medical, Financial, Customer Support, etc.)",
+        "description": "string (what this domain covers)",
+        "typical_data_types": "array[string] (DICOM, invoices, chat logs)",
+        "regulatory_environment": "array[string] (HIPAA, GDPR, SOX)",
+        "typical_accuracy_requirements": "string (90-99%, varies by task)",
+        "common_quality_gates": "array[string] (typical thresholds)",
+        "specialized_skills_required": "array[string] (medical training, CPA, etc.)",
+        "typical_ai_agents": "array[string] (agents commonly used)",
+        "business_criticality": "enum[Priority]",
+        "compliance_requirements": "array[string] (regulations that apply)",
+        "cost_sensitivity": "enum[Priority] (how sensitive to costs)",
+        "time_sensitivity": "enum[Priority] (how time-critical)",
+        "error_tolerance": "enum[Priority] (how tolerant of errors)"
+      },
+      "required": [
+        "domain_id",
+        "domain_name"
+      ],
+      "indexes": [
+        "business_criticality",
+        "regulatory_environment"
+      ]
+    },
+    "Organization": {
+      "description": "Organization that owns or creates guidelines",
+      "properties": {
+        "org_id": "string (unique identifier)",
+        "org_name": "string (Amazon, Client Corp, Vendor Inc)",
+        "org_type": "string (client, vendor, internal, partner)",
+        "industry": "string (technology, healthcare, finance, etc.)",
+        "size": "string (startup, mid-market, enterprise)",
+        "region": "string (US, EU, APAC, global)",
+        "compliance_requirements": "array[string] (regulations they must follow)",
+        "typical_quality_standards": "string (their usual quality expectations)",
+        "budget_constraints": "string (cost sensitivity)",
+        "technology_maturity": "string (early adopter, mainstream, conservative)"
+      },
+      "required": [
+        "org_id",
+        "org_name",
+        "org_type"
+      ],
+      "indexes": [
+        "org_type",
+        "industry"
+      ]
+    },
+    "Implementation": {
+      "description": "Implementation project or initiative",
+      "properties": {
+        "implementation_id": "string (unique identifier)",
+        "project_name": "string (Medical AI Initiative, etc.)",
+        "phase": "string (planning, development, testing, production)",
+        "start_date": "date",
+        "target_completion_date": "date",
+        "actual_completion_date": "date",
+        "budget_allocated": "float (in dollars)",
+        "budget_spent": "float (in dollars)",
+        "team_size": "integer (number of people)",
+        "success_metrics": "array[string] (how to measure success)",
+        "current_status": "string (on-track, at-risk, delayed, completed)",
+        "lessons_learned": "string (what we learned)",
+        "roi_actual": "float (actual return on investment)",
+        "roi_projected": "float (projected return on investment)"
+      },
+      "required": [
+        "implementation_id",
+        "project_name",
+        "phase"
+      ],
+      "indexes": [
+        "phase",
+        "current_status"
+      ]
+    }
+  },
+  "relationship_types": {
+    "GUIDELINE_CONTAINS_REQUIREMENT": {
+      "description": "A guideline contains a specific requirement",
+      "from": "Guideline",
+      "to": "Requirement",
+      "properties": {
+        "page_number": "integer (where found in document)",
+        "section": "string (which section of document)",
+        "position_in_document": "float (0.0-1.0, relative position)",
+        "extraction_confidence": "float (0.0-1.0)",
+        "context_relevance": "float (0.0-1.0, how relevant to category)"
+      },
+      "cardinality": "one-to-many"
+    },
+    "REQUIREMENT_BELONGS_TO_CATEGORY": {
+      "description": "A requirement belongs to one of the 21 categories",
+      "from": "Requirement",
+      "to": "Category",
+      "properties": {
+        "classification_confidence": "float (0.0-1.0)",
+        "classification_method": "string (pattern, keyword, manual)",
+        "alternative_categories": "array[string] (other possible categories)"
+      },
+      "cardinality": "many-to-one"
+    },
+    "REQUIREMENT_HAS_CONCRETE_VALUE": {
+      "description": "A requirement specifies a concrete measurable value",
+      "from": "Requirement",
+      "to": "ConcreteValue",
+      "properties": {
+        "extraction_confidence": "float (0.0-1.0)",
+        "value_context": "string (what this value measures)",
+        "validation_status": "string (validated, assumed, conflicting)"
+      },
+      "cardinality": "one-to-many"
+    },
+    "REQUIREMENT_NEEDS_AI_AGENT": {
+      "description": "A requirement can be automated by an AI agent",
+      "from": "Requirement",
+      "to": "AIAgent",
+      "properties": {
+        "automation_confidence": "float (0.0-1.0, how sure agent can handle this)",
+        "human_oversight_required": "boolean",
+        "fallback_strategy": "string (what to do if agent fails)",
+        "estimated_time_savings": "float (hours saved per instance)",
+        "estimated_accuracy": "float (expected agent accuracy)"
+      },
+      "cardinality": "many-to-many"
+    },
+    "GUIDELINE_BELONGS_TO_DOMAIN": {
+      "description": "A guideline belongs to a business domain",
+      "from": "Guideline",
+      "to": "Domain",
+      "properties": {
+        "domain_relevance": "float (0.0-1.0, how domain-specific)",
+        "cross_domain_applicability": "array[string] (other domains this applies to)"
+      },
+      "cardinality": "many-to-one"
+    },
+    "GUIDELINE_OWNED_BY_ORGANIZATION": {
+      "description": "A guideline is owned/created by an organization",
+      "from": "Guideline",
+      "to": "Organization",
+      "properties": {
+        "ownership_type": "string (created, licensed, customized)",
+        "last_updated_by": "string (person who last updated)"
+      },
+      "cardinality": "many-to-one"
+    },
+    "REQUIREMENT_DEPENDS_ON_REQUIREMENT": {
+      "description": "One requirement depends on another being met first",
+      "from": "Requirement",
+      "to": "Requirement",
+      "properties": {
+        "dependency_type": "string (prerequisite, enables, blocks)",
+        "dependency_strength": "enum[Priority] (critical, important, preferred)",
+        "dependency_description": "string (why this dependency exists)"
+      },
+      "cardinality": "many-to-many"
+    },
+    "CONCRETE_VALUE_CONFLICTS_WITH_VALUE": {
+      "description": "Two concrete values are conflicting/contradictory",
+      "from": "ConcreteValue",
+      "to": "ConcreteValue",
+      "properties": {
+        "conflict_type": "string (contradictory, overlapping, inconsistent)",
+        "resolution_needed": "boolean",
+        "resolution_priority": "enum[Priority]"
+      },
+      "cardinality": "many-to-many"
+    },
+    "AI_AGENT_INTEGRATES_WITH_AGENT": {
+      "description": "AI agents that must integrate/work together",
+      "from": "AIAgent",
+      "to": "AIAgent",
+      "properties": {
+        "integration_type": "string (pipeline, parallel, fallback)",
+        "data_flow": "string (how data flows between agents)",
+        "integration_complexity": "enum[Priority]"
+      },
+      "cardinality": "many-to-many"
+    },
+    "IMPLEMENTATION_ADDRESSES_REQUIREMENT": {
+      "description": "Implementation project addresses specific requirements",
+      "from": "Implementation",
+      "to": "Requirement",
+      "properties": {
+        "coverage_percentage": "float (0.0-1.0, how fully addressed)",
+        "implementation_approach": "string (AI, manual, hybrid)",
+        "completion_status": "string (not_started, partial, complete)"
+      },
+      "cardinality": "many-to-many"
+    },
+    "IMPLEMENTATION_USES_AI_AGENT": {
+      "description": "Implementation project uses specific AI agents",
+      "from": "Implementation",
+      "to": "AIAgent",
+      "properties": {
+        "usage_type": "string (primary, secondary, backup)",
+        "deployment_status": "string (planned, development, testing, production)",
+        "performance_actual": "float (actual performance achieved)"
+      },
+      "cardinality": "many-to-many"
+    },
+    "GUIDELINE_SIMILAR_TO_GUIDELINE": {
+      "description": "Guidelines that are similar in content/purpose",
+      "from": "Guideline",
+      "to": "Guideline",
+      "properties": {
+        "similarity_score": "float (0.0-1.0)",
+        "similarity_basis": "string (domain, requirements, approach)",
+        "common_categories": "array[string] (categories both share)"
+      },
+      "cardinality": "many-to-many"
+    },
+    "REQUIREMENT_SIMILAR_TO_REQUIREMENT": {
+      "description": "Requirements that are similar across guidelines",
+      "from": "Requirement",
+      "to": "Requirement",
+      "properties": {
+        "similarity_score": "float (0.0-1.0)",
+        "similarity_type": "string (semantic, structural, functional)"
+      },
+      "cardinality": "many-to-many"
+    }
+  },
+  "common_queries": {
+    "find_critical_requirements": {
+      "description": "Find all critical requirements across guidelines",
+      "cypher": "\n                MATCH (g:Guideline)-[:GUIDELINE_CONTAINS_REQUIREMENT]->(r:Requirement)\n                WHERE r.requirement_type = 'mandatory' \n                AND r.implementation_complexity IN ['critical', 'high']\n                RETURN g.domain, r.exact_text, r.business_impact\n                ORDER BY r.confidence_level DESC\n                "
+    },
+    "find_ai_automation_opportunities": {
+      "description": "Find requirements that can be automated by AI",
+      "cypher": "\n                MATCH (r:Requirement)-[:REQUIREMENT_NEEDS_AI_AGENT]->(a:AIAgent)\n                WHERE r.implementation_complexity <= 'medium'\n                AND a.expected_accuracy >= 0.90\n                RETURN r.exact_text, a.agent_name, a.expected_accuracy,\n                       r.estimated_effort_hours\n                ORDER BY r.estimated_effort_hours DESC\n                "
+    },
+    "find_cost_impact_requirements": {
+      "description": "Find requirements with significant cost impact",
+      "cypher": "\n                MATCH (r:Requirement)-[:REQUIREMENT_HAS_CONCRETE_VALUE]->(cv:ConcreteValue)\n                WHERE cv.value_type = 'monetary' \n                AND cv.cost_implication IS NOT NULL\n                RETURN r.exact_text, cv.raw_value, cv.cost_implication,\n                       r.business_impact\n                ORDER BY cv.numeric_value DESC\n                "
+    },
+    "find_domain_specific_patterns": {
+      "description": "Find patterns specific to a business domain",
+      "cypher": "\n                MATCH (d:Domain)<-[:GUIDELINE_BELONGS_TO_DOMAIN]-(g:Guideline)\n                      -[:GUIDELINE_CONTAINS_REQUIREMENT]->(r:Requirement)\n                      -[:REQUIREMENT_BELONGS_TO_CATEGORY]->(c:Category)\n                WHERE d.domain_name = $domain_name\n                RETURN c.name, COUNT(r) as requirement_count,\n                       AVG(r.confidence_level) as avg_confidence\n                ORDER BY requirement_count DESC\n                "
+    },
+    "find_conflicting_requirements": {
+      "description": "Find requirements that conflict across guidelines",
+      "cypher": "\n                MATCH (r1:Requirement)-[:REQUIREMENT_HAS_CONCRETE_VALUE]->(cv1:ConcreteValue)\n                      -[:CONCRETE_VALUE_CONFLICTS_WITH_VALUE]->(cv2:ConcreteValue)\n                      <-[:REQUIREMENT_HAS_CONCRETE_VALUE]-(r2:Requirement)\n                RETURN r1.exact_text as req1, cv1.raw_value as value1,\n                       r2.exact_text as req2, cv2.raw_value as value2,\n                       cv1.conflict_type\n                "
+    },
+    "trace_requirement_to_source": {
+      "description": "Full traceability from requirement back to source",
+      "cypher": "\n                MATCH (g:Guideline)-[:GUIDELINE_CONTAINS_REQUIREMENT]->(r:Requirement)\n                      -[:REQUIREMENT_BELONGS_TO_CATEGORY]->(c:Category),\n                      (g)-[:GUIDELINE_OWNED_BY_ORGANIZATION]->(o:Organization),\n                      (g)-[:GUIDELINE_BELONGS_TO_DOMAIN]->(d:Domain)\n                WHERE r.requirement_id = $requirement_id\n                RETURN g.filename, g.version, o.org_name, d.domain_name,\n                       c.name, r.exact_text, r.context,\n                       g.page_number, g.section\n                "
+    }
+  },
+  "implementation_guidelines": {
+    "recommended_graph_database": "Neo4j (best Cypher support) or Amazon Neptune",
+    "indexing_strategy": "Create indexes on frequently queried properties",
+    "data_ingestion": "Batch load from our extracted JSON files",
+    "query_optimization": "Use relationship direction and property filters",
+    "scalability_considerations": "Partition by domain for large deployments",
+    "security": "Row-level security based on organization/domain access"
+  },
+  "sample_data_model": {
+    "guideline_example": {
+      "guideline_id": "amazon_3p_consistency_v8",
+      "filename": "3P Consistency Evaluation SOP V8.pdf",
+      "domain": "Amazon-Ecommerce",
+      "organization": "Amazon",
+      "word_count": 15000,
+      "status": "active"
+    },
+    "requirement_example": {
+      "requirement_id": "req_001_quality_95pct",
+      "exact_text": "Must achieve 95% accuracy for product relevance evaluation",
+      "requirement_type": "mandatory",
+      "implementation_complexity": "high",
+      "stakeholder_owner": "Quality Team"
+    },
+    "concrete_value_example": {
+      "value_id": "val_001_accuracy_threshold",
+      "value_type": "numeric",
+      "raw_value": "95%",
+      "numeric_value": 0.95,
+      "unit": "%",
+      "is_target": true,
+      "risk_level": "critical"
+    }
+  }
+}

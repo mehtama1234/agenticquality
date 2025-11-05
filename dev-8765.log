@@ -1,0 +1,74 @@
+
+> agentic-app@0.0.0 dev
+> vite --port 8765
+
+
+  VITE v7.1.3  ready in 642 ms
+
+  ➜  Local:   http://localhost:8765/
+  ➜  Network: use --host to expose
+10:25:28 PM [vite] (client) hmr update /src/App.tsx
+10:27:02 PM [vite] (client) hmr update /src/App.tsx
+12:15:58 AM [vite] (client) hmr update /src/ShowcaseApp.tsx
+12:16:05 AM [vite] (client) hmr update /src/ShowcaseApp.tsx
+12:16:16 AM [vite] (client) hmr update /src/ShowcaseApp.tsx
+7:26:29 AM [vite] (client) hmr update /src/ShowcaseApp.tsx
+7:26:34 AM [vite] (client) hmr update /src/ShowcaseApp.tsx
+7:26:44 AM [vite] (client) hmr update /src/ShowcaseApp.tsx
+7:46:43 AM [vite] (client) hmr update /src/ShowcaseApp.tsx
+7:46:52 AM [vite] (client) hmr update /src/ShowcaseApp.tsx
+7:46:59 AM [vite] (client) hmr update /src/ShowcaseApp.tsx
+9:24:14 AM [vite] (client) hmr update /src/ShowcaseApp.tsx
+9:24:20 AM [vite] (client) hmr update /src/ShowcaseApp.tsx
+9:24:26 AM [vite] (client) hmr update /src/ShowcaseApp.tsx
+10:33:56 AM [vite] changed tsconfig file detected: /home/anishehta/agenticquality/backend-app-clean/frontend/tsconfig.json - Clearing cache and forcing full-reload to ensure TypeScript is compiled with updated config values.
+10:34:05 AM [vite] (client) page reload backend-app-clean/frontend/index.html
+5:04:11 PM [vite] (client) page reload backend-app-clean/test-guidelines.html
+5:08:16 PM [vite] (client) page reload backend-app-clean/test-guidelines.html
+5:30:38 PM [vite] (client) Pre-transform error: Failed to resolve import "framer-motion" from "src/components/showcase/UXMoEDesignReview.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /home/anishehta/agenticquality/src/components/showcase/UXMoEDesignReview.tsx:2:40
+  17 |  var _s = $RefreshSig$();
+  18 |  import { useState, useEffect } from "react";
+  19 |  import { motion, AnimatePresence } from "framer-motion";
+     |                                           ^
+  20 |  import {
+  21 |    Card,
+5:30:38 PM [vite] (client) Pre-transform error: Failed to resolve import "framer-motion" from "src/components/showcase/LLMJudgeTestingMoE.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /home/anishehta/agenticquality/src/components/showcase/LLMJudgeTestingMoE.tsx:2:40
+  17 |  var _s = $RefreshSig$();
+  18 |  import { useState } from "react";
+  19 |  import { motion } from "framer-motion";
+     |                          ^
+  20 |  import {
+  21 |    Card,
+5:30:38 PM [vite] (client) Pre-transform error: Failed to resolve import "@dnd-kit/core" from "src/components/showcase/ProjectManagementKanban.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /home/anishehta/agenticquality/src/components/showcase/ProjectManagementKanban.tsx:3:57
+  17 |  var _s = $RefreshSig$();
+  18 |  import { useState } from "react";
+  19 |  import { DndContext, closestCorners } from "@dnd-kit/core";
+     |                                              ^
+  20 |  import { SortableContext, verticalListSortingStrategy } from "@dnd-kit/sortable";
+  21 |  import {
+5:30:38 PM [vite] (client) Pre-transform error: Failed to resolve import "framer-motion" from "src/components/showcase/TestingUXMoECollaboration.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /home/anishehta/agenticquality/src/components/showcase/TestingUXMoECollaboration.tsx:2:40
+  17 |  var _s = $RefreshSig$();
+  18 |  import { useState } from "react";
+  19 |  import { motion } from "framer-motion";
+     |                          ^
+  20 |  import {
+  21 |    Card,
+5:30:38 PM [vite] (client) Pre-transform error: Failed to resolve import "framer-motion" from "src/components/agentic-qm/HumanInLoopObservability.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /home/anishehta/agenticquality/src/components/agentic-qm/HumanInLoopObservability.tsx:2:40
+  17 |  var _s = $RefreshSig$();
+  18 |  import { useState, useEffect } from "react";
+  19 |  import { motion, AnimatePresence } from "framer-motion";
+     |                                           ^
+  20 |  import {
+  21 |    Card,
+5:30:45 PM [vite] (client) ✨ new dependencies optimized: @radix-ui/react-radio-group, @radix-ui/react-accordion
+5:30:45 PM [vite] (client) ✨ optimized dependencies changed. reloading

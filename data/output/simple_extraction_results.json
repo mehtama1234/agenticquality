@@ -1,0 +1,135 @@
+{
+  "metadata": {
+    "extractor_version": "1.0-simple",
+    "guideline_length": 11929,
+    "domain": "customer-support"
+  },
+  "quality_requirements": [
+    {
+      "type": "accuracy_target",
+      "value": "92%",
+      "source_text": "92% accuracy",
+      "confidence": 0.9
+    },
+    {
+      "type": "accuracy_target",
+      "value": "88%",
+      "source_text": "88% accuracy",
+      "confidence": 0.9
+    },
+    {
+      "type": "accuracy_target",
+      "value": "95%",
+      "source_text": "95% accuracy",
+      "confidence": 0.9
+    },
+    {
+      "type": "quality_process",
+      "value": "review",
+      "source_text": "proval\": \"boolean\"\n  }\n}\n```\n\n### Step 7: Quality Review\n**Objective**: Ensure response quality and comple",
+      "confidence": 0.7
+    }
+  ],
+  "workflow_processes": [
+    {
+      "type": "workflow_step",
+      "step_number": "1",
+      "description": "Language Detection and Translation",
+      "source_text": "Step 1: Language Detection and Translation",
+      "confidence": 0.8
+    },
+    {
+      "type": "workflow_step",
+      "step_number": "2",
+      "description": "Sentiment Analysis",
+      "source_text": "Step 2: Sentiment Analysis",
+      "confidence": 0.8
+    },
+    {
+      "type": "workflow_step",
+      "step_number": "3",
+      "description": "Intent Classification",
+      "source_text": "Step 3: Intent Classification",
+      "confidence": 0.8
+    },
+    {
+      "type": "workflow_step",
+      "step_number": "4",
+      "description": "Priority Assignment",
+      "source_text": "Step 4: Priority Assignment",
+      "confidence": 0.8
+    },
+    {
+      "type": "workflow_step",
+      "step_number": "5",
+      "description": "Department Routing",
+      "source_text": "Step 5: Department Routing",
+      "confidence": 0.8
+    },
+    {
+      "type": "workflow_step",
+      "step_number": "6",
+      "description": "Response Generation",
+      "source_text": "Step 6: Response Generation",
+      "confidence": 0.8
+    },
+    {
+      "type": "workflow_step",
+      "step_number": "7",
+      "description": "Quality Review",
+      "source_text": "Step 7: Quality Review",
+      "confidence": 0.8
+    },
+    {
+      "type": "workflow_step",
+      "step_number": "1",
+      "description": "Purpose and Scope",
+      "source_text": "1. Purpose and Scope",
+      "confidence": 0.8
+    }
+  ],
+  "resource_needs": [
+    {
+      "type": "language_requirement",
+      "language": "English",
+      "source_text": "uage content\n3. Translate non-English content\n4. Preserve original",
+      "confidence": 0.8
+    },
+    {
+      "type": "language_requirement",
+      "language": "English",
+      "source_text": "uage content\n3. Translate non-English content\n4. Preserve original",
+      "confidence": 0.8
+    },
+    {
+      "type": "language_requirement",
+      "language": "Spanish",
+      "source_text": "- Primary: English\n- Tier 1: Spanish, French, German, Portuguese\n-",
+      "confidence": 0.8
+    },
+    {
+      "type": "language_requirement",
+      "language": "French",
+      "source_text": "y: English\n- Tier 1: Spanish, French, German, Portuguese\n- Tier 2:",
+      "confidence": 0.8
+    },
+    {
+      "type": "language_requirement",
+      "language": "German",
+      "source_text": "sh\n- Tier 1: Spanish, French, German, Portuguese\n- Tier 2: Japanes",
+      "confidence": 0.8
+    },
+    {
+      "type": "language_requirement",
+      "language": "Japanese",
+      "source_text": "German, Portuguese\n- Tier 2: Japanese, Chinese, Korean\n- Others: Fl",
+      "confidence": 0.8
+    }
+  ],
+  "summary": {
+    "total_requirements": 4,
+    "total_processes": 8,
+    "total_resources": 6,
+    "complexity_level": "high"
+  }
+}

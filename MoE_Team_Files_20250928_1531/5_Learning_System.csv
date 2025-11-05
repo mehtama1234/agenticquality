@@ -1,0 +1,5 @@
+Learning Level,What Remembers,What It Learns,How It Improves,Example
+Individual Expert Memory,Each specialist remembers their own successes and failures,Which patterns they are good/bad at finding,Gets better at their specialty over time,Validation Expert learns medical accuracy requirements are usually 95%+
+Cross-Expert Learning,How specialists work together,Which combinations work best,Better teamwork and knowledge sharing,Privacy Expert teaches Compliance Expert about GDPR details
+System-Level Memory,Overall performance patterns,Which routing decisions work best,Better task assignment,Learns medical guidelines need Privacy + Compliance + Training experts
+Meta-Learning,How well the whole system is working,What types of improvements to make,System redesigns itself,"Notices we miss 70% of agents, creates new Agent Behavior Expert"

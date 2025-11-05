@@ -1,0 +1,39 @@
+{
+  "id": "wf-1756516685980-kdtm718ft",
+  "name": "Medical Image Quality Assurance",
+  "steps": [
+    {
+      "name": "Image Validation",
+      "type": "validator",
+      "inputs": [
+        "image",
+        "metadata"
+      ]
+    },
+    {
+      "name": "Anomaly Detection",
+      "type": "classifier",
+      "inputs": [
+        "validated_image"
+      ]
+    },
+    {
+      "name": "Annotation Verification",
+      "type": "analyzer",
+      "inputs": [
+        "annotations"
+      ]
+    }
+  ],
+  "agents": 3,
+  "domain": "medical",
+  "guidelineFile": "medical-imaging-annotation.md",
+  "testData": {
+    "image": "chest-xray-001.dcm",
+    "metadata": {
+      "patientId": "P12345",
+      "modality": "X-RAY",
+      "date": "2025-08-30"
+    }
+  }
+}

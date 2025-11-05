@@ -1,0 +1,309 @@
+{
+  "analysis_metadata": {
+    "timestamp": "2025-09-28T14:10:37.299413",
+    "guidelines_analyzed": 2,
+    "total_patterns": 7,
+    "pattern_types_found": 1
+  },
+  "individual_results": {
+    "Amazon 3P Consistency Evaluation SOP": {
+      "guideline_info": {
+        "name": "Amazon 3P Consistency Evaluation SOP",
+        "path": "/home/anishehta/agenticquality/annotation_intelligence/raw_guidelines/Amazon/3P Consistency Evaluation SOP V8.pdf",
+        "domain": "ecommerce",
+        "type": "quality_evaluation"
+      },
+      "text_length": 6150,
+      "patterns": [
+        {
+          "type": "quality_metrics",
+          "matched_text": "quality metric",
+          "value": "quality metric",
+          "confidence": 0.7,
+          "position": [
+            292,
+            306
+          ],
+          "context": "\n\u2022 Nile Product/CX for offline evaluation/RCA and quality metrics reporting  \nAs a mindset for this task, imagine ",
+          "description": "Quality measurement requirements"
+        }
+      ],
+      "pattern_count": 1,
+      "domains_covered": "set()"
+    },
+    "Amazon Localization SOP": {
+      "guideline_info": {
+        "name": "Amazon Localization SOP",
+        "path": "/home/anishehta/agenticquality/annotation_intelligence/raw_guidelines/Amazon/Localization SOP v3.4- 3P.pdf",
+        "domain": "ecommerce",
+        "type": "localization"
+      },
+      "text_length": 5817,
+      "patterns": [],
+      "pattern_count": 0,
+      "domains_covered": "set()"
+    },
+    "Amazon Multi-Speaker Diarization": {
+      "guideline_info": {
+        "name": "Amazon Multi-Speaker Diarization",
+        "path": "/home/anishehta/agenticquality/annotation_intelligence/raw_guidelines/Amazon/[CPM-14466] [Multi-Speaker Diarization] [v2].docx",
+        "domain": "speech_processing",
+        "type": "audio_annotation"
+      },
+      "text_length": 5996,
+      "patterns": [],
+      "pattern_count": 0,
+      "domains_covered": "set()"
+    },
+    "Amazon PII Guardrails": {
+      "guideline_info": {
+        "name": "Amazon PII Guardrails",
+        "path": "/home/anishehta/agenticquality/annotation_intelligence/raw_guidelines/Amazon/[Guardrails] PII Launch Kit (Vendor-Facing) v1.1 3 1.pdf",
+        "domain": "privacy_compliance",
+        "type": "data_protection"
+      },
+      "text_length": 9909,
+      "patterns": [],
+      "pattern_count": 0,
+      "domains_covered": "set()"
+    },
+    "Hand Gesture Data Collection": {
+      "guideline_info": {
+        "name": "Hand Gesture Data Collection",
+        "path": "/home/anishehta/agenticquality/annotation_intelligence/raw_guidelines/Data collection/HandGesture",
+        "domain": "computer_vision",
+        "type": "data_collection"
+      },
+      "text_length": 31343,
+      "patterns": [
+        {
+          "type": "quality_metrics",
+          "matched_text": "Quality metric",
+          "value": "Quality metric",
+          "confidence": 0.7999999999999999,
+          "position": [
+            7553,
+            7567
+          ],
+          "context": "- Edge case documentation \u2192 Guideline expansion\n- Quality metrics \u2192 Process optimization\n\n#### Universal Feedback ",
+          "description": "Quality measurement requirements"
+        },
+        {
+          "type": "quality_metrics",
+          "matched_text": "quality metric",
+          "value": "quality metric",
+          "confidence": 0.7999999999999999,
+          "position": [
+            12739,
+            12753
+          ],
+          "context": ")\n1. **Precision Engine**: Implement configurable quality metrics and thresholds\n2. **Classification Framework**: ",
+          "description": "Quality measurement requirements"
+        },
+        {
+          "type": "quality_metrics",
+          "matched_text": "3 Quality",
+          "value": "3",
+          "confidence": 0.7999999999999999,
+          "position": [
+            17595,
+            17604
+          ],
+          "context": "h status | Context for conversation flow |\n\n### 2.3 Quality Gates & Validation\n| Gate | Criteria | Action |\n|",
+          "description": "Quality measurement requirements"
+        },
+        {
+          "type": "quality_metrics",
+          "matched_text": "2 Quality",
+          "value": "2",
+          "confidence": 0.7999999999999999,
+          "position": [
+            20481,
+            20490
+          ],
+          "context": "bel Consistency**: No speaker ID conflicts\n\n### 5.2 Quality Thresholds\n| Metric | Threshold | Enforcement |\n|",
+          "description": "Quality measurement requirements"
+        },
+        {
+          "type": "quality_metrics",
+          "matched_text": "1 Quality",
+          "value": "1",
+          "confidence": 0.7999999999999999,
+          "position": [
+            23806,
+            23815
+          ],
+          "context": "ment calls |\n\n---\n\n## 10. SUCCESS METRICS\n\n### 10.1 Quality KPIs\n- **Temporal Accuracy**: 100ms precision com",
+          "description": "Quality measurement requirements"
+        },
+        {
+          "type": "quality_metrics",
+          "matched_text": "1 Quality",
+          "value": "1",
+          "confidence": 0.7999999999999999,
+          "position": [
+            24358,
+            24367
+          ],
+          "context": "equency\n\n---\n\n## 11. FEEDBACK & ITERATION\n\n### 11.1 Quality Verification Process\n- **Verifier Review**: Secon",
+          "description": "Quality measurement requirements"
+        }
+      ],
+      "pattern_count": 6,
+      "domains_covered": "set()"
+    },
+    "Polaris Text Collection": {
+      "guideline_info": {
+        "name": "Polaris Text Collection",
+        "path": "/home/anishehta/agenticquality/annotation_intelligence/raw_guidelines/Data collection/Polaris Text Collection",
+        "domain": "nlp",
+        "type": "text_collection"
+      },
+      "text_length": 14512,
+      "patterns": [],
+      "pattern_count": 0,
+      "domains_covered": "set()"
+    },
+    "Lighthouse VCG Guidelines": {
+      "guideline_info": {
+        "name": "Lighthouse VCG Guidelines",
+        "path": "/home/anishehta/agenticquality/annotation_intelligence/raw_guidelines/Data annotation/Lighthouse/VCG",
+        "domain": "content_generation",
+        "type": "content_evaluation"
+      },
+      "text_length": 12535,
+      "patterns": [],
+      "pattern_count": 0,
+      "domains_covered": "set()"
+    },
+    "Maps Annotation Guidelines": {
+      "guideline_info": {
+        "name": "Maps Annotation Guidelines",
+        "path": "/home/anishehta/agenticquality/annotation_intelligence/raw_guidelines/Data annotation/Maps",
+        "domain": "geospatial",
+        "type": "spatial_annotation"
+      },
+      "text_length": 70742,
+      "patterns": [],
+      "pattern_count": 0,
+      "domains_covered": "set()"
+    }
+  },
+  "cross_pattern_analysis": {
+    "most_common_patterns": [
+      {
+        "pattern_type": "quality_metrics",
+        "description": "Quality measurement requirements",
+        "total_occurrences": 7,
+        "domains_count": 2,
+        "guidelines_count": 2,
+        "avg_confidence": 0.7857142857142856
+      }
+    ],
+    "cross_domain_patterns": [
+      {
+        "pattern_type": "quality_metrics",
+        "domains": [
+          "computer_vision",
+          "ecommerce"
+        ],
+        "cross_domain_score": 0.25,
+        "description": "Quality measurement requirements"
+      }
+    ],
+    "pattern_frequency": {
+      "quality_metrics": {
+        "total_occurrences": 7,
+        "domains_count": 2,
+        "guidelines_count": 2,
+        "avg_confidence": 0.7857142857142856
+      }
+    },
+    "domain_pattern_matrix": {}
+  },
+  "domain_insights": {
+    "ecommerce": {
+      "guidelines_count": 2,
+      "total_patterns": 1,
+      "avg_patterns_per_guideline": 0.5,
+      "avg_confidence": 0.7,
+      "quality_score": 0.35
+    },
+    "speech_processing": {
+      "guidelines_count": 1,
+      "total_patterns": 0,
+      "avg_patterns_per_guideline": 0.0,
+      "avg_confidence": 0.0,
+      "quality_score": 0.0
+    },
+    "privacy_compliance": {
+      "guidelines_count": 1,
+      "total_patterns": 0,
+      "avg_patterns_per_guideline": 0.0,
+      "avg_confidence": 0.0,
+      "quality_score": 0.0
+    },
+    "computer_vision": {
+      "guidelines_count": 1,
+      "total_patterns": 6,
+      "avg_patterns_per_guideline": 6.0,
+      "avg_confidence": 0.7999999999999999,
+      "quality_score": 4.8
+    },
+    "nlp": {
+      "guidelines_count": 1,
+      "total_patterns": 0,
+      "avg_patterns_per_guideline": 0.0,
+      "avg_confidence": 0.0,
+      "quality_score": 0.0
+    },
+    "content_generation": {
+      "guidelines_count": 1,
+      "total_patterns": 0,
+      "avg_patterns_per_guideline": 0.0,
+      "avg_confidence": 0.0,
+      "quality_score": 0.0
+    },
+    "geospatial": {
+      "guidelines_count": 1,
+      "total_patterns": 0,
+      "avg_patterns_per_guideline": 0.0,
+      "avg_confidence": 0.0,
+      "quality_score": 0.0
+    }
+  },
+  "pattern_definitions": {
+    "accuracy_requirement": {
+      "regex": "(\\d{2,3})\\s*%?\\s*accura(cy|te)|error\\s+rate\\s+(?:below|under|less\\s+than)\\s+(\\d+)\\s*%",
+      "description": "Accuracy or error rate requirements"
+    },
+    "training_requirement": {
+      "regex": "(\\d+)\\s*hours?\\s+(?:of\\s+)?training|(\\d{2,3})\\s*%?\\s*assessment\\s+score",
+      "description": "Training hours or assessment score requirements"
+    },
+    "review_process": {
+      "regex": "(?:double|dual|two)[\\s-]?(?:blind|independent)\\s+review|(\\d+)\\s*%?\\s*(?:random\\s+)?sample",
+      "description": "Review processes and sampling requirements"
+    },
+    "escalation_procedure": {
+      "regex": "escalat\\w+\\s+within\\s+(\\d+)\\s+(hour|minute|day)",
+      "description": "Escalation time requirements"
+    },
+    "compliance_requirement": {
+      "regex": "(HIPAA|SOX|GDPR|CCPA)\\s+complian(?:ce|t)|(\\d+)\\s+years?\\s+retention",
+      "description": "Compliance and retention requirements"
+    },
+    "quality_metrics": {
+      "regex": "quality\\s+(?:score|metric|measure)|(\\d+)\\s*%?\\s*quality",
+      "description": "Quality measurement requirements"
+    },
+    "timeline_constraint": {
+      "regex": "within\\s+(\\d+)\\s+(day|week|month)|deadline|due\\s+date",
+      "description": "Timeline and deadline requirements"
+    },
+    "resource_allocation": {
+      "regex": "(\\d+)\\s+(?:annotator|reviewer|worker)s?|team\\s+of\\s+(\\d+)",
+      "description": "Resource and staffing requirements"
+    }
+  }
+}

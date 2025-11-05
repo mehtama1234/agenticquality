@@ -1,0 +1,36 @@
+{
+  "id": "wf-1756516685992-q216epgy5",
+  "name": "Support Ticket Processing",
+  "steps": [
+    {
+      "name": "Sentiment Analysis",
+      "type": "analyzer",
+      "inputs": [
+        "ticket_text"
+      ]
+    },
+    {
+      "name": "Intent Classification",
+      "type": "classifier",
+      "inputs": [
+        "ticket_text"
+      ]
+    },
+    {
+      "name": "Response Generation",
+      "type": "generator",
+      "inputs": [
+        "intent",
+        "sentiment"
+      ]
+    }
+  ],
+  "agents": 3,
+  "domain": "customer-support",
+  "guidelineFile": "customer-support-annotation.md",
+  "testData": {
+    "ticket_text": "I am very frustrated with the delayed shipment of my order #12345",
+    "customerId": "C98765",
+    "channel": "email"
+  }
+}

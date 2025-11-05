@@ -1,0 +1,35 @@
+{
+  "id": "wf-1756516685985-eac2q5z6w",
+  "name": "Financial Document Processing",
+  "steps": [
+    {
+      "name": "Document Classification",
+      "type": "classifier",
+      "inputs": [
+        "document"
+      ]
+    },
+    {
+      "name": "Data Extraction",
+      "type": "extractor",
+      "inputs": [
+        "classified_doc"
+      ]
+    },
+    {
+      "name": "Validation",
+      "type": "validator",
+      "inputs": [
+        "extracted_data"
+      ]
+    }
+  ],
+  "agents": 3,
+  "domain": "financial",
+  "guidelineFile": "financial-document-annotation.md",
+  "testData": {
+    "document": "invoice-2025-001.pdf",
+    "vendor": "Acme Corp",
+    "amount": 5000
+  }
+}

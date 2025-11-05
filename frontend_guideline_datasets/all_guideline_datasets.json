@@ -1,0 +1,1492 @@
+{
+  "guideline-amazon_consistency": {
+    "metadata": {
+      "id": "guideline-amazon_consistency",
+      "source": "guideline",
+      "domain": "ecommerce",
+      "label": "Amazon 3P Consistency Evaluation",
+      "description": "E-commerce product consistency evaluation guidelines",
+      "icon": "\ud83d\uded2",
+      "primaryColor": "#FF6B35",
+      "accentColor": "#FFE5DC",
+      "lastUpdated": "2025-09-28T14:59:33.420416",
+      "dataCompleteness": 100
+    },
+    "guidelines": {
+      "total": 1,
+      "processed": 1,
+      "items": [
+        {
+          "id": "amazon_consistency",
+          "title": "Amazon 3P Consistency Evaluation",
+          "domain": "ecommerce",
+          "pages": 0,
+          "dateProcessed": "2025-09-28T14:59:33.420428",
+          "extractionTime": 0
+        }
+      ]
+    },
+    "agents": {
+      "total": 0,
+      "byType": {
+        "aiAgents": 0,
+        "qualityAgents": 0,
+        "hybridAgents": 0
+      },
+      "items": []
+    },
+    "rubrics": {
+      "total": 0,
+      "byType": {
+        "BINARY": 0,
+        "THRESHOLD": 0,
+        "MULTI_CRITERIA": 0,
+        "HYBRID": 0,
+        "CUSTOM": 0
+      },
+      "items": []
+    },
+    "requirements": {
+      "total": 0,
+      "byCategory": {},
+      "byPriority": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "items": []
+    },
+    "extractionCategories": {
+      "total": 0,
+      "items": []
+    },
+    "workflow": {
+      "stages": [],
+      "totalDuration": "0 minutes",
+      "automationLevel": 0,
+      "qualityGates": []
+    },
+    "personas": {
+      "total": 0,
+      "items": []
+    },
+    "knowledgeGraph": {
+      "nodes": 0,
+      "relationships": 0,
+      "items": []
+    },
+    "businessMetrics": {
+      "timeReduction": {
+        "current": "120 minutes",
+        "optimized": "120 minutes",
+        "percentage": 40
+      },
+      "accuracyImprovement": {
+        "baseline": 70,
+        "current": 70,
+        "target": 95
+      },
+      "costSavings": {
+        "annual": 0,
+        "perTransaction": 25,
+        "breakdown": {
+          "automation": 0.0,
+          "quality_improvement": 0.0
+        }
+      },
+      "scaleCapability": {
+        "current": 100,
+        "optimized": 100,
+        "multiplier": 2
+      },
+      "automationRate": {
+        "current": 25,
+        "target": 30,
+        "fullyAutomated": 10,
+        "semiAutomated": 20
+      },
+      "roi": {
+        "months": 12,
+        "totalSavings": 0,
+        "investmentRequired": 0
+      }
+    },
+    "humanFeedback": {
+      "total": 0,
+      "approvalRate": 85,
+      "correctionRate": 15,
+      "items": [],
+      "learningInsights": [
+        {
+          "id": "insight_001",
+          "pattern": "Domain-specific validation improves accuracy",
+          "frequency": 8,
+          "impact": "high",
+          "recommendation": "Implement domain-specific quality gates",
+          "priority": "high",
+          "confidenceGain": 12
+        }
+      ]
+    },
+    "universalComponents": [
+      {
+        "id": "comp_001",
+        "name": "Domain-Specific Validator",
+        "coverage": "100%",
+        "reusability": 85,
+        "purpose": "Validates content according to domain rules",
+        "status": "ready"
+      },
+      {
+        "id": "comp_002",
+        "name": "Quality Gate Orchestrator",
+        "coverage": "95%",
+        "reusability": 90,
+        "purpose": "Manages quality checkpoints in workflow",
+        "status": "ready"
+      }
+    ]
+  },
+  "guideline-amazon_relevance": {
+    "metadata": {
+      "id": "guideline-amazon_relevance",
+      "source": "guideline",
+      "domain": "ecommerce",
+      "label": "Amazon 3P Relevance Evaluation",
+      "description": "E-commerce product relevance evaluation guidelines",
+      "icon": "\ud83d\uded2",
+      "primaryColor": "#FF6B35",
+      "accentColor": "#FFE5DC",
+      "lastUpdated": "2025-09-28T14:59:33.593388",
+      "dataCompleteness": 100
+    },
+    "guidelines": {
+      "total": 1,
+      "processed": 1,
+      "items": [
+        {
+          "id": "amazon_relevance",
+          "title": "Amazon 3P Relevance Evaluation",
+          "domain": "ecommerce",
+          "pages": 0,
+          "dateProcessed": "2025-09-28T14:59:33.593399",
+          "extractionTime": 0
+        }
+      ]
+    },
+    "agents": {
+      "total": 0,
+      "byType": {
+        "aiAgents": 0,
+        "qualityAgents": 0,
+        "hybridAgents": 0
+      },
+      "items": []
+    },
+    "rubrics": {
+      "total": 0,
+      "byType": {
+        "BINARY": 0,
+        "THRESHOLD": 0,
+        "MULTI_CRITERIA": 0,
+        "HYBRID": 0,
+        "CUSTOM": 0
+      },
+      "items": []
+    },
+    "requirements": {
+      "total": 0,
+      "byCategory": {},
+      "byPriority": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "items": []
+    },
+    "extractionCategories": {
+      "total": 0,
+      "items": []
+    },
+    "workflow": {
+      "stages": [],
+      "totalDuration": "0 minutes",
+      "automationLevel": 0,
+      "qualityGates": []
+    },
+    "personas": {
+      "total": 0,
+      "items": []
+    },
+    "knowledgeGraph": {
+      "nodes": 0,
+      "relationships": 0,
+      "items": []
+    },
+    "businessMetrics": {
+      "timeReduction": {
+        "current": "120 minutes",
+        "optimized": "120 minutes",
+        "percentage": 40
+      },
+      "accuracyImprovement": {
+        "baseline": 70,
+        "current": 70,
+        "target": 95
+      },
+      "costSavings": {
+        "annual": 0,
+        "perTransaction": 25,
+        "breakdown": {
+          "automation": 0.0,
+          "quality_improvement": 0.0
+        }
+      },
+      "scaleCapability": {
+        "current": 100,
+        "optimized": 100,
+        "multiplier": 2
+      },
+      "automationRate": {
+        "current": 25,
+        "target": 30,
+        "fullyAutomated": 10,
+        "semiAutomated": 20
+      },
+      "roi": {
+        "months": 12,
+        "totalSavings": 0,
+        "investmentRequired": 0
+      }
+    },
+    "humanFeedback": {
+      "total": 0,
+      "approvalRate": 85,
+      "correctionRate": 15,
+      "items": [],
+      "learningInsights": [
+        {
+          "id": "insight_001",
+          "pattern": "Domain-specific validation improves accuracy",
+          "frequency": 8,
+          "impact": "high",
+          "recommendation": "Implement domain-specific quality gates",
+          "priority": "high",
+          "confidenceGain": 12
+        }
+      ]
+    },
+    "universalComponents": [
+      {
+        "id": "comp_001",
+        "name": "Domain-Specific Validator",
+        "coverage": "100%",
+        "reusability": 85,
+        "purpose": "Validates content according to domain rules",
+        "status": "ready"
+      },
+      {
+        "id": "comp_002",
+        "name": "Quality Gate Orchestrator",
+        "coverage": "95%",
+        "reusability": 90,
+        "purpose": "Manages quality checkpoints in workflow",
+        "status": "ready"
+      }
+    ]
+  },
+  "guideline-amazon_localization": {
+    "metadata": {
+      "id": "guideline-amazon_localization",
+      "source": "guideline",
+      "domain": "localization",
+      "label": "Amazon Localization Guidelines",
+      "description": "Multi-language content localization guidelines",
+      "icon": "\ud83c\udf0d",
+      "primaryColor": "#4ECDC4",
+      "accentColor": "#E0F7F5",
+      "lastUpdated": "2025-09-28T14:59:36.715437",
+      "dataCompleteness": 100
+    },
+    "guidelines": {
+      "total": 1,
+      "processed": 1,
+      "items": [
+        {
+          "id": "amazon_localization",
+          "title": "Amazon Localization Guidelines",
+          "domain": "localization",
+          "pages": 0,
+          "dateProcessed": "2025-09-28T14:59:36.715456",
+          "extractionTime": 0
+        }
+      ]
+    },
+    "agents": {
+      "total": 0,
+      "byType": {
+        "aiAgents": 0,
+        "qualityAgents": 0,
+        "hybridAgents": 0
+      },
+      "items": []
+    },
+    "rubrics": {
+      "total": 0,
+      "byType": {
+        "BINARY": 0,
+        "THRESHOLD": 0,
+        "MULTI_CRITERIA": 0,
+        "HYBRID": 0,
+        "CUSTOM": 0
+      },
+      "items": []
+    },
+    "requirements": {
+      "total": 0,
+      "byCategory": {},
+      "byPriority": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "items": []
+    },
+    "extractionCategories": {
+      "total": 0,
+      "items": []
+    },
+    "workflow": {
+      "stages": [],
+      "totalDuration": "0 minutes",
+      "automationLevel": 0,
+      "qualityGates": []
+    },
+    "personas": {
+      "total": 0,
+      "items": []
+    },
+    "knowledgeGraph": {
+      "nodes": 0,
+      "relationships": 0,
+      "items": []
+    },
+    "businessMetrics": {
+      "timeReduction": {
+        "current": "120 minutes",
+        "optimized": "120 minutes",
+        "percentage": 40
+      },
+      "accuracyImprovement": {
+        "baseline": 70,
+        "current": 70,
+        "target": 95
+      },
+      "costSavings": {
+        "annual": 0,
+        "perTransaction": 25,
+        "breakdown": {
+          "automation": 0.0,
+          "quality_improvement": 0.0
+        }
+      },
+      "scaleCapability": {
+        "current": 100,
+        "optimized": 100,
+        "multiplier": 2
+      },
+      "automationRate": {
+        "current": 25,
+        "target": 30,
+        "fullyAutomated": 10,
+        "semiAutomated": 20
+      },
+      "roi": {
+        "months": 12,
+        "totalSavings": 0,
+        "investmentRequired": 0
+      }
+    },
+    "humanFeedback": {
+      "total": 0,
+      "approvalRate": 85,
+      "correctionRate": 15,
+      "items": [],
+      "learningInsights": [
+        {
+          "id": "insight_001",
+          "pattern": "Domain-specific validation improves accuracy",
+          "frequency": 8,
+          "impact": "high",
+          "recommendation": "Implement domain-specific quality gates",
+          "priority": "high",
+          "confidenceGain": 12
+        }
+      ]
+    },
+    "universalComponents": [
+      {
+        "id": "comp_001",
+        "name": "Domain-Specific Validator",
+        "coverage": "100%",
+        "reusability": 85,
+        "purpose": "Validates content according to domain rules",
+        "status": "ready"
+      },
+      {
+        "id": "comp_002",
+        "name": "Quality Gate Orchestrator",
+        "coverage": "95%",
+        "reusability": 90,
+        "purpose": "Manages quality checkpoints in workflow",
+        "status": "ready"
+      }
+    ]
+  },
+  "guideline-amazon_pii": {
+    "metadata": {
+      "id": "guideline-amazon_pii",
+      "source": "guideline",
+      "domain": "privacy",
+      "label": "Amazon PII Protection Guidelines",
+      "description": "Personal information protection and privacy guidelines",
+      "icon": "\ud83d\udd12",
+      "primaryColor": "#45B7D1",
+      "accentColor": "#E5F3FF",
+      "lastUpdated": "2025-09-28T14:59:36.800723",
+      "dataCompleteness": 100
+    },
+    "guidelines": {
+      "total": 1,
+      "processed": 1,
+      "items": [
+        {
+          "id": "amazon_pii",
+          "title": "Amazon PII Protection Guidelines",
+          "domain": "privacy",
+          "pages": 0,
+          "dateProcessed": "2025-09-28T14:59:36.800737",
+          "extractionTime": 0
+        }
+      ]
+    },
+    "agents": {
+      "total": 0,
+      "byType": {
+        "aiAgents": 0,
+        "qualityAgents": 0,
+        "hybridAgents": 0
+      },
+      "items": []
+    },
+    "rubrics": {
+      "total": 0,
+      "byType": {
+        "BINARY": 0,
+        "THRESHOLD": 0,
+        "MULTI_CRITERIA": 0,
+        "HYBRID": 0,
+        "CUSTOM": 0
+      },
+      "items": []
+    },
+    "requirements": {
+      "total": 0,
+      "byCategory": {},
+      "byPriority": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "items": []
+    },
+    "extractionCategories": {
+      "total": 0,
+      "items": []
+    },
+    "workflow": {
+      "stages": [],
+      "totalDuration": "0 minutes",
+      "automationLevel": 0,
+      "qualityGates": []
+    },
+    "personas": {
+      "total": 0,
+      "items": []
+    },
+    "knowledgeGraph": {
+      "nodes": 0,
+      "relationships": 0,
+      "items": []
+    },
+    "businessMetrics": {
+      "timeReduction": {
+        "current": "120 minutes",
+        "optimized": "120 minutes",
+        "percentage": 40
+      },
+      "accuracyImprovement": {
+        "baseline": 70,
+        "current": 70,
+        "target": 95
+      },
+      "costSavings": {
+        "annual": 0,
+        "perTransaction": 25,
+        "breakdown": {
+          "automation": 0.0,
+          "quality_improvement": 0.0
+        }
+      },
+      "scaleCapability": {
+        "current": 100,
+        "optimized": 100,
+        "multiplier": 2
+      },
+      "automationRate": {
+        "current": 25,
+        "target": 30,
+        "fullyAutomated": 10,
+        "semiAutomated": 20
+      },
+      "roi": {
+        "months": 12,
+        "totalSavings": 0,
+        "investmentRequired": 0
+      }
+    },
+    "humanFeedback": {
+      "total": 0,
+      "approvalRate": 85,
+      "correctionRate": 15,
+      "items": [],
+      "learningInsights": [
+        {
+          "id": "insight_001",
+          "pattern": "Domain-specific validation improves accuracy",
+          "frequency": 8,
+          "impact": "high",
+          "recommendation": "Implement domain-specific quality gates",
+          "priority": "high",
+          "confidenceGain": 12
+        }
+      ]
+    },
+    "universalComponents": [
+      {
+        "id": "comp_001",
+        "name": "Domain-Specific Validator",
+        "coverage": "100%",
+        "reusability": 85,
+        "purpose": "Validates content according to domain rules",
+        "status": "ready"
+      },
+      {
+        "id": "comp_002",
+        "name": "Quality Gate Orchestrator",
+        "coverage": "95%",
+        "reusability": 90,
+        "purpose": "Manages quality checkpoints in workflow",
+        "status": "ready"
+      }
+    ]
+  },
+  "guideline-hand_gestures": {
+    "metadata": {
+      "id": "guideline-hand_gestures",
+      "source": "guideline",
+      "domain": "computer_vision",
+      "label": "Hand Gesture Data Collection",
+      "description": "Computer vision hand gesture annotation guidelines",
+      "icon": "\ud83d\udc41\ufe0f",
+      "primaryColor": "#96CEB4",
+      "accentColor": "#E8F5E8",
+      "lastUpdated": "2025-09-28T14:59:36.899016",
+      "dataCompleteness": 100
+    },
+    "guidelines": {
+      "total": 1,
+      "processed": 1,
+      "items": [
+        {
+          "id": "hand_gestures",
+          "title": "Hand Gesture Data Collection",
+          "domain": "computer_vision",
+          "pages": 0,
+          "dateProcessed": "2025-09-28T14:59:36.899027",
+          "extractionTime": 0
+        }
+      ]
+    },
+    "agents": {
+      "total": 0,
+      "byType": {
+        "aiAgents": 0,
+        "qualityAgents": 0,
+        "hybridAgents": 0
+      },
+      "items": []
+    },
+    "rubrics": {
+      "total": 0,
+      "byType": {
+        "BINARY": 0,
+        "THRESHOLD": 0,
+        "MULTI_CRITERIA": 0,
+        "HYBRID": 0,
+        "CUSTOM": 0
+      },
+      "items": []
+    },
+    "requirements": {
+      "total": 0,
+      "byCategory": {},
+      "byPriority": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "items": []
+    },
+    "extractionCategories": {
+      "total": 0,
+      "items": []
+    },
+    "workflow": {
+      "stages": [],
+      "totalDuration": "0 minutes",
+      "automationLevel": 0,
+      "qualityGates": []
+    },
+    "personas": {
+      "total": 0,
+      "items": []
+    },
+    "knowledgeGraph": {
+      "nodes": 0,
+      "relationships": 0,
+      "items": []
+    },
+    "businessMetrics": {
+      "timeReduction": {
+        "current": "120 minutes",
+        "optimized": "120 minutes",
+        "percentage": 40
+      },
+      "accuracyImprovement": {
+        "baseline": 70,
+        "current": 70,
+        "target": 95
+      },
+      "costSavings": {
+        "annual": 0,
+        "perTransaction": 25,
+        "breakdown": {
+          "automation": 0.0,
+          "quality_improvement": 0.0
+        }
+      },
+      "scaleCapability": {
+        "current": 100,
+        "optimized": 100,
+        "multiplier": 2
+      },
+      "automationRate": {
+        "current": 25,
+        "target": 30,
+        "fullyAutomated": 10,
+        "semiAutomated": 20
+      },
+      "roi": {
+        "months": 12,
+        "totalSavings": 0,
+        "investmentRequired": 0
+      }
+    },
+    "humanFeedback": {
+      "total": 0,
+      "approvalRate": 85,
+      "correctionRate": 15,
+      "items": [],
+      "learningInsights": [
+        {
+          "id": "insight_001",
+          "pattern": "Domain-specific validation improves accuracy",
+          "frequency": 8,
+          "impact": "high",
+          "recommendation": "Implement domain-specific quality gates",
+          "priority": "high",
+          "confidenceGain": 12
+        }
+      ]
+    },
+    "universalComponents": [
+      {
+        "id": "comp_001",
+        "name": "Domain-Specific Validator",
+        "coverage": "100%",
+        "reusability": 85,
+        "purpose": "Validates content according to domain rules",
+        "status": "ready"
+      },
+      {
+        "id": "comp_002",
+        "name": "Quality Gate Orchestrator",
+        "coverage": "95%",
+        "reusability": 90,
+        "purpose": "Manages quality checkpoints in workflow",
+        "status": "ready"
+      }
+    ]
+  },
+  "guideline-polaris_qa": {
+    "metadata": {
+      "id": "guideline-polaris_qa",
+      "source": "guideline",
+      "domain": "text_quality",
+      "label": "Polaris Text Collection QA",
+      "description": "Text collection quality assurance guidelines",
+      "icon": "\ud83d\udcdd",
+      "primaryColor": "#FECA57",
+      "accentColor": "#FFF9E5",
+      "lastUpdated": "2025-09-28T14:59:37.019861",
+      "dataCompleteness": 100
+    },
+    "guidelines": {
+      "total": 1,
+      "processed": 1,
+      "items": [
+        {
+          "id": "polaris_qa",
+          "title": "Polaris Text Collection QA",
+          "domain": "text_quality",
+          "pages": 0,
+          "dateProcessed": "2025-09-28T14:59:37.019879",
+          "extractionTime": 0
+        }
+      ]
+    },
+    "agents": {
+      "total": 0,
+      "byType": {
+        "aiAgents": 0,
+        "qualityAgents": 0,
+        "hybridAgents": 0
+      },
+      "items": []
+    },
+    "rubrics": {
+      "total": 0,
+      "byType": {
+        "BINARY": 0,
+        "THRESHOLD": 0,
+        "MULTI_CRITERIA": 0,
+        "HYBRID": 0,
+        "CUSTOM": 0
+      },
+      "items": []
+    },
+    "requirements": {
+      "total": 0,
+      "byCategory": {},
+      "byPriority": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "items": []
+    },
+    "extractionCategories": {
+      "total": 0,
+      "items": []
+    },
+    "workflow": {
+      "stages": [],
+      "totalDuration": "0 minutes",
+      "automationLevel": 0,
+      "qualityGates": []
+    },
+    "personas": {
+      "total": 0,
+      "items": []
+    },
+    "knowledgeGraph": {
+      "nodes": 0,
+      "relationships": 0,
+      "items": []
+    },
+    "businessMetrics": {
+      "timeReduction": {
+        "current": "120 minutes",
+        "optimized": "120 minutes",
+        "percentage": 40
+      },
+      "accuracyImprovement": {
+        "baseline": 70,
+        "current": 70,
+        "target": 95
+      },
+      "costSavings": {
+        "annual": 0,
+        "perTransaction": 25,
+        "breakdown": {
+          "automation": 0.0,
+          "quality_improvement": 0.0
+        }
+      },
+      "scaleCapability": {
+        "current": 100,
+        "optimized": 100,
+        "multiplier": 2
+      },
+      "automationRate": {
+        "current": 25,
+        "target": 30,
+        "fullyAutomated": 10,
+        "semiAutomated": 20
+      },
+      "roi": {
+        "months": 12,
+        "totalSavings": 0,
+        "investmentRequired": 0
+      }
+    },
+    "humanFeedback": {
+      "total": 0,
+      "approvalRate": 85,
+      "correctionRate": 15,
+      "items": [],
+      "learningInsights": [
+        {
+          "id": "insight_001",
+          "pattern": "Domain-specific validation improves accuracy",
+          "frequency": 8,
+          "impact": "high",
+          "recommendation": "Implement domain-specific quality gates",
+          "priority": "high",
+          "confidenceGain": 12
+        }
+      ]
+    },
+    "universalComponents": [
+      {
+        "id": "comp_001",
+        "name": "Domain-Specific Validator",
+        "coverage": "100%",
+        "reusability": 85,
+        "purpose": "Validates content according to domain rules",
+        "status": "ready"
+      },
+      {
+        "id": "comp_002",
+        "name": "Quality Gate Orchestrator",
+        "coverage": "95%",
+        "reusability": 90,
+        "purpose": "Manages quality checkpoints in workflow",
+        "status": "ready"
+      }
+    ]
+  },
+  "guideline-shinmachi": {
+    "metadata": {
+      "id": "guideline-shinmachi",
+      "source": "guideline",
+      "domain": "data_collection",
+      "label": "Shinmachi Data Collection",
+      "description": "Specialized data collection methodology guidelines",
+      "icon": "\ud83d\udcca",
+      "primaryColor": "#FF9FF3",
+      "accentColor": "#FFEEFE",
+      "lastUpdated": "2025-09-28T14:59:38.236965",
+      "dataCompleteness": 100
+    },
+    "guidelines": {
+      "total": 1,
+      "processed": 1,
+      "items": [
+        {
+          "id": "shinmachi",
+          "title": "Shinmachi Data Collection",
+          "domain": "data_collection",
+          "pages": 0,
+          "dateProcessed": "2025-09-28T14:59:38.236979",
+          "extractionTime": 0
+        }
+      ]
+    },
+    "agents": {
+      "total": 0,
+      "byType": {
+        "aiAgents": 0,
+        "qualityAgents": 0,
+        "hybridAgents": 0
+      },
+      "items": []
+    },
+    "rubrics": {
+      "total": 0,
+      "byType": {
+        "BINARY": 0,
+        "THRESHOLD": 0,
+        "MULTI_CRITERIA": 0,
+        "HYBRID": 0,
+        "CUSTOM": 0
+      },
+      "items": []
+    },
+    "requirements": {
+      "total": 0,
+      "byCategory": {},
+      "byPriority": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "items": []
+    },
+    "extractionCategories": {
+      "total": 0,
+      "items": []
+    },
+    "workflow": {
+      "stages": [],
+      "totalDuration": "0 minutes",
+      "automationLevel": 0,
+      "qualityGates": []
+    },
+    "personas": {
+      "total": 0,
+      "items": []
+    },
+    "knowledgeGraph": {
+      "nodes": 0,
+      "relationships": 0,
+      "items": []
+    },
+    "businessMetrics": {
+      "timeReduction": {
+        "current": "120 minutes",
+        "optimized": "120 minutes",
+        "percentage": 40
+      },
+      "accuracyImprovement": {
+        "baseline": 70,
+        "current": 70,
+        "target": 95
+      },
+      "costSavings": {
+        "annual": 0,
+        "perTransaction": 25,
+        "breakdown": {
+          "automation": 0.0,
+          "quality_improvement": 0.0
+        }
+      },
+      "scaleCapability": {
+        "current": 100,
+        "optimized": 100,
+        "multiplier": 2
+      },
+      "automationRate": {
+        "current": 25,
+        "target": 30,
+        "fullyAutomated": 10,
+        "semiAutomated": 20
+      },
+      "roi": {
+        "months": 12,
+        "totalSavings": 0,
+        "investmentRequired": 0
+      }
+    },
+    "humanFeedback": {
+      "total": 0,
+      "approvalRate": 85,
+      "correctionRate": 15,
+      "items": [],
+      "learningInsights": [
+        {
+          "id": "insight_001",
+          "pattern": "Domain-specific validation improves accuracy",
+          "frequency": 8,
+          "impact": "high",
+          "recommendation": "Implement domain-specific quality gates",
+          "priority": "high",
+          "confidenceGain": 12
+        }
+      ]
+    },
+    "universalComponents": [
+      {
+        "id": "comp_001",
+        "name": "Domain-Specific Validator",
+        "coverage": "100%",
+        "reusability": 85,
+        "purpose": "Validates content according to domain rules",
+        "status": "ready"
+      },
+      {
+        "id": "comp_002",
+        "name": "Quality Gate Orchestrator",
+        "coverage": "95%",
+        "reusability": 90,
+        "purpose": "Manages quality checkpoints in workflow",
+        "status": "ready"
+      }
+    ]
+  },
+  "guideline-college_qa": {
+    "metadata": {
+      "id": "guideline-college_qa",
+      "source": "guideline",
+      "domain": "education",
+      "label": "College-Level Q&A Guidelines",
+      "description": "Educational content quality assurance guidelines",
+      "icon": "\ud83c\udf93",
+      "primaryColor": "#54A0FF",
+      "accentColor": "#E5F0FF",
+      "lastUpdated": "2025-09-28T14:59:38.390096",
+      "dataCompleteness": 100
+    },
+    "guidelines": {
+      "total": 1,
+      "processed": 1,
+      "items": [
+        {
+          "id": "college_qa",
+          "title": "College-Level Q&A Guidelines",
+          "domain": "education",
+          "pages": 0,
+          "dateProcessed": "2025-09-28T14:59:38.390113",
+          "extractionTime": 0
+        }
+      ]
+    },
+    "agents": {
+      "total": 0,
+      "byType": {
+        "aiAgents": 0,
+        "qualityAgents": 0,
+        "hybridAgents": 0
+      },
+      "items": []
+    },
+    "rubrics": {
+      "total": 0,
+      "byType": {
+        "BINARY": 0,
+        "THRESHOLD": 0,
+        "MULTI_CRITERIA": 0,
+        "HYBRID": 0,
+        "CUSTOM": 0
+      },
+      "items": []
+    },
+    "requirements": {
+      "total": 0,
+      "byCategory": {},
+      "byPriority": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "items": []
+    },
+    "extractionCategories": {
+      "total": 0,
+      "items": []
+    },
+    "workflow": {
+      "stages": [],
+      "totalDuration": "0 minutes",
+      "automationLevel": 0,
+      "qualityGates": []
+    },
+    "personas": {
+      "total": 0,
+      "items": []
+    },
+    "knowledgeGraph": {
+      "nodes": 0,
+      "relationships": 0,
+      "items": []
+    },
+    "businessMetrics": {
+      "timeReduction": {
+        "current": "120 minutes",
+        "optimized": "120 minutes",
+        "percentage": 40
+      },
+      "accuracyImprovement": {
+        "baseline": 70,
+        "current": 70,
+        "target": 95
+      },
+      "costSavings": {
+        "annual": 0,
+        "perTransaction": 25,
+        "breakdown": {
+          "automation": 0.0,
+          "quality_improvement": 0.0
+        }
+      },
+      "scaleCapability": {
+        "current": 100,
+        "optimized": 100,
+        "multiplier": 2
+      },
+      "automationRate": {
+        "current": 25,
+        "target": 30,
+        "fullyAutomated": 10,
+        "semiAutomated": 20
+      },
+      "roi": {
+        "months": 12,
+        "totalSavings": 0,
+        "investmentRequired": 0
+      }
+    },
+    "humanFeedback": {
+      "total": 0,
+      "approvalRate": 85,
+      "correctionRate": 15,
+      "items": [],
+      "learningInsights": [
+        {
+          "id": "insight_001",
+          "pattern": "Domain-specific validation improves accuracy",
+          "frequency": 8,
+          "impact": "high",
+          "recommendation": "Implement domain-specific quality gates",
+          "priority": "high",
+          "confidenceGain": 12
+        }
+      ]
+    },
+    "universalComponents": [
+      {
+        "id": "comp_001",
+        "name": "Domain-Specific Validator",
+        "coverage": "100%",
+        "reusability": 85,
+        "purpose": "Validates content according to domain rules",
+        "status": "ready"
+      },
+      {
+        "id": "comp_002",
+        "name": "Quality Gate Orchestrator",
+        "coverage": "95%",
+        "reusability": 90,
+        "purpose": "Manages quality checkpoints in workflow",
+        "status": "ready"
+      }
+    ]
+  },
+  "guideline-multilingual_pii": {
+    "metadata": {
+      "id": "guideline-multilingual_pii",
+      "source": "guideline",
+      "domain": "multilingual",
+      "label": "Multilingual PII Detection",
+      "description": "Cross-language privacy protection guidelines",
+      "icon": "\ud83d\udde3\ufe0f",
+      "primaryColor": "#5F27CD",
+      "accentColor": "#F0E5FF",
+      "lastUpdated": "2025-09-28T14:59:38.491535",
+      "dataCompleteness": 100
+    },
+    "guidelines": {
+      "total": 1,
+      "processed": 1,
+      "items": [
+        {
+          "id": "multilingual_pii",
+          "title": "Multilingual PII Detection",
+          "domain": "multilingual",
+          "pages": 0,
+          "dateProcessed": "2025-09-28T14:59:38.491547",
+          "extractionTime": 0
+        }
+      ]
+    },
+    "agents": {
+      "total": 0,
+      "byType": {
+        "aiAgents": 0,
+        "qualityAgents": 0,
+        "hybridAgents": 0
+      },
+      "items": []
+    },
+    "rubrics": {
+      "total": 0,
+      "byType": {
+        "BINARY": 0,
+        "THRESHOLD": 0,
+        "MULTI_CRITERIA": 0,
+        "HYBRID": 0,
+        "CUSTOM": 0
+      },
+      "items": []
+    },
+    "requirements": {
+      "total": 0,
+      "byCategory": {},
+      "byPriority": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "items": []
+    },
+    "extractionCategories": {
+      "total": 0,
+      "items": []
+    },
+    "workflow": {
+      "stages": [],
+      "totalDuration": "0 minutes",
+      "automationLevel": 0,
+      "qualityGates": []
+    },
+    "personas": {
+      "total": 0,
+      "items": []
+    },
+    "knowledgeGraph": {
+      "nodes": 0,
+      "relationships": 0,
+      "items": []
+    },
+    "businessMetrics": {
+      "timeReduction": {
+        "current": "120 minutes",
+        "optimized": "120 minutes",
+        "percentage": 40
+      },
+      "accuracyImprovement": {
+        "baseline": 70,
+        "current": 70,
+        "target": 95
+      },
+      "costSavings": {
+        "annual": 0,
+        "perTransaction": 25,
+        "breakdown": {
+          "automation": 0.0,
+          "quality_improvement": 0.0
+        }
+      },
+      "scaleCapability": {
+        "current": 100,
+        "optimized": 100,
+        "multiplier": 2
+      },
+      "automationRate": {
+        "current": 25,
+        "target": 30,
+        "fullyAutomated": 10,
+        "semiAutomated": 20
+      },
+      "roi": {
+        "months": 12,
+        "totalSavings": 0,
+        "investmentRequired": 0
+      }
+    },
+    "humanFeedback": {
+      "total": 0,
+      "approvalRate": 85,
+      "correctionRate": 15,
+      "items": [],
+      "learningInsights": [
+        {
+          "id": "insight_001",
+          "pattern": "Domain-specific validation improves accuracy",
+          "frequency": 8,
+          "impact": "high",
+          "recommendation": "Implement domain-specific quality gates",
+          "priority": "high",
+          "confidenceGain": 12
+        }
+      ]
+    },
+    "universalComponents": [
+      {
+        "id": "comp_001",
+        "name": "Domain-Specific Validator",
+        "coverage": "100%",
+        "reusability": 85,
+        "purpose": "Validates content according to domain rules",
+        "status": "ready"
+      },
+      {
+        "id": "comp_002",
+        "name": "Quality Gate Orchestrator",
+        "coverage": "95%",
+        "reusability": 90,
+        "purpose": "Manages quality checkpoints in workflow",
+        "status": "ready"
+      }
+    ]
+  },
+  "guideline-polaris_participant": {
+    "metadata": {
+      "id": "guideline-polaris_participant",
+      "source": "guideline",
+      "domain": "text_collection",
+      "label": "Polaris Participant Guidelines",
+      "description": "Text collection participant instruction guidelines",
+      "icon": "\ud83d\udcda",
+      "primaryColor": "#00D2D3",
+      "accentColor": "#E0FFFE",
+      "lastUpdated": "2025-09-28T14:59:38.599754",
+      "dataCompleteness": 100
+    },
+    "guidelines": {
+      "total": 1,
+      "processed": 1,
+      "items": [
+        {
+          "id": "polaris_participant",
+          "title": "Polaris Participant Guidelines",
+          "domain": "text_collection",
+          "pages": 0,
+          "dateProcessed": "2025-09-28T14:59:38.599764",
+          "extractionTime": 0
+        }
+      ]
+    },
+    "agents": {
+      "total": 0,
+      "byType": {
+        "aiAgents": 0,
+        "qualityAgents": 0,
+        "hybridAgents": 0
+      },
+      "items": []
+    },
+    "rubrics": {
+      "total": 0,
+      "byType": {
+        "BINARY": 0,
+        "THRESHOLD": 0,
+        "MULTI_CRITERIA": 0,
+        "HYBRID": 0,
+        "CUSTOM": 0
+      },
+      "items": []
+    },
+    "requirements": {
+      "total": 0,
+      "byCategory": {},
+      "byPriority": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "items": []
+    },
+    "extractionCategories": {
+      "total": 0,
+      "items": []
+    },
+    "workflow": {
+      "stages": [],
+      "totalDuration": "0 minutes",
+      "automationLevel": 0,
+      "qualityGates": []
+    },
+    "personas": {
+      "total": 0,
+      "items": []
+    },
+    "knowledgeGraph": {
+      "nodes": 0,
+      "relationships": 0,
+      "items": []
+    },
+    "businessMetrics": {
+      "timeReduction": {
+        "current": "120 minutes",
+        "optimized": "120 minutes",
+        "percentage": 40
+      },
+      "accuracyImprovement": {
+        "baseline": 70,
+        "current": 70,
+        "target": 95
+      },
+      "costSavings": {
+        "annual": 0,
+        "perTransaction": 25,
+        "breakdown": {
+          "automation": 0.0,
+          "quality_improvement": 0.0
+        }
+      },
+      "scaleCapability": {
+        "current": 100,
+        "optimized": 100,
+        "multiplier": 2
+      },
+      "automationRate": {
+        "current": 25,
+        "target": 30,
+        "fullyAutomated": 10,
+        "semiAutomated": 20
+      },
+      "roi": {
+        "months": 12,
+        "totalSavings": 0,
+        "investmentRequired": 0
+      }
+    },
+    "humanFeedback": {
+      "total": 0,
+      "approvalRate": 85,
+      "correctionRate": 15,
+      "items": [],
+      "learningInsights": [
+        {
+          "id": "insight_001",
+          "pattern": "Domain-specific validation improves accuracy",
+          "frequency": 8,
+          "impact": "high",
+          "recommendation": "Implement domain-specific quality gates",
+          "priority": "high",
+          "confidenceGain": 12
+        }
+      ]
+    },
+    "universalComponents": [
+      {
+        "id": "comp_001",
+        "name": "Domain-Specific Validator",
+        "coverage": "100%",
+        "reusability": 85,
+        "purpose": "Validates content according to domain rules",
+        "status": "ready"
+      },
+      {
+        "id": "comp_002",
+        "name": "Quality Gate Orchestrator",
+        "coverage": "95%",
+        "reusability": 90,
+        "purpose": "Manages quality checkpoints in workflow",
+        "status": "ready"
+      }
+    ]
+  }
+}

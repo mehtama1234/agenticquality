@@ -1,0 +1,641 @@
+{
+  "anonymization_info": {
+    "created_at": "2025-09-04T17:02:32.839314",
+    "purpose": "Anonymized data for Figma UX design - NO CLIENT DATA",
+    "data_protection": "All values modified, names changed, specifics generalized",
+    "safe_for_sharing": true,
+    "contains_real_data": false,
+    "realistic_but_fake": true
+  },
+  "sample_personas": {
+    "executive": {
+      "name": "Sarah Chen, VP of Operations",
+      "company": "TechCorp Solutions",
+      "typical_queries": [
+        "Show me all critical requirements with budget impact > $50K",
+        "What's the ROI projection for automation initiatives?",
+        "Which domains have the highest operational risk?"
+      ]
+    },
+    "operations_manager": {
+      "name": "Mike Rodriguez, Operations Manager",
+      "company": "ProcessPro Inc",
+      "typical_queries": [
+        "What requirements must be completed before Q3 2025?",
+        "Show dependencies for document processing implementation",
+        "Which requirements need Quality Team approval?"
+      ]
+    },
+    "compliance_officer": {
+      "name": "Dr. Lisa Wang, Compliance Officer",
+      "company": "QualityFirst Systems",
+      "typical_queries": [
+        "Show all compliance requirements across processing guidelines",
+        "Which requirements are mandatory vs recommended?",
+        "Find all data security and privacy requirements"
+      ]
+    }
+  },
+  "sample_dashboard": {
+    "overview_cards": [
+      {
+        "title": "Total Guidelines",
+        "value": "23",
+        "subtitle": "Processed and analyzed",
+        "trend": "+4 this month",
+        "color": "blue",
+        "click_action": "Navigate to Guidelines Library"
+      },
+      {
+        "title": "Total Requirements",
+        "value": "3,674",
+        "subtitle": "Extracted with traceability",
+        "trend": "+453 from latest batch",
+        "color": "green",
+        "click_action": "Navigate to Requirements Explorer"
+      },
+      {
+        "title": "Critical Requirements",
+        "value": "541",
+        "subtitle": "Need immediate attention",
+        "trend": "18% of total",
+        "color": "red",
+        "click_action": "Filter to Critical priority"
+      },
+      {
+        "title": "Automation Ready",
+        "value": "65%",
+        "subtitle": "Requirements can be automated",
+        "trend": "2091 requirements",
+        "color": "purple",
+        "click_action": "Navigate to AI Agents Portfolio"
+      },
+      {
+        "title": "Potential Savings",
+        "value": "$1.1M",
+        "subtitle": "Annual cost reduction estimate",
+        "trend": "Based on 56% time savings",
+        "color": "green",
+        "click_action": "Navigate to Cost Analysis"
+      }
+    ],
+    "domain_distribution": {
+      "chart_type": "donut",
+      "data": [
+        {
+          "domain": "Document Processing",
+          "count": 8,
+          "percentage": 35,
+          "color": "#3B82F6"
+        },
+        {
+          "domain": "Quality Assessment",
+          "count": 5,
+          "percentage": 22,
+          "color": "#10B981"
+        },
+        {
+          "domain": "Content Analysis",
+          "count": 3,
+          "percentage": 17,
+          "color": "#8B5CF6"
+        },
+        {
+          "domain": "Process Automation",
+          "count": 4,
+          "percentage": 11,
+          "color": "#F59E0B"
+        },
+        {
+          "domain": "Data Classification",
+          "count": 3,
+          "percentage": 11,
+          "color": "#EF4444"
+        },
+        {
+          "domain": "Other",
+          "count": 2,
+          "percentage": 12,
+          "color": "#6B7280"
+        }
+      ]
+    }
+  },
+  "sample_search_results": {
+    "query": "quality standards above 90%",
+    "results_count": 14,
+    "results": [
+      {
+        "requirement_id": "req_314",
+        "title": "Quality Standard A",
+        "snippet": "Processing time should not exceed 3 hours",
+        "category": "Quality Requirements",
+        "priority": "Medium",
+        "source": "Quality Metrics Framework, Page 31",
+        "domain": "Document Processing",
+        "business_impact": "Ensures accuracy standards",
+        "stakeholder": "Chris Lee, Compliance Officer",
+        "tags": [
+          "accuracy",
+          "review",
+          "guideline"
+        ]
+      },
+      {
+        "requirement_id": "req_734",
+        "title": "Quality Standard B",
+        "snippet": "Data processing must handle 4180 records daily",
+        "category": "Quality Requirements",
+        "priority": "High",
+        "source": "Content Review Standards, Page 30",
+        "domain": "Content Moderation",
+        "business_impact": "Ensures compliance standards",
+        "stakeholder": "Sarah Johnson, Compliance Officer",
+        "tags": [
+          "quality",
+          "review",
+          "specification"
+        ]
+      },
+      {
+        "requirement_id": "req_698",
+        "title": "Quality Standard C",
+        "snippet": "Quality scores must maintain 86% consistency",
+        "category": "Quality Requirements",
+        "priority": "Critical",
+        "source": "Annotation Workflow Guide, Page 16",
+        "domain": "Information Extraction",
+        "business_impact": "Ensures quality standards",
+        "stakeholder": "Dr. Lisa Rodriguez, Technical Lead",
+        "tags": [
+          "accuracy",
+          "analysis",
+          "specification"
+        ]
+      },
+      {
+        "requirement_id": "req_776",
+        "title": "Quality Standard D",
+        "snippet": "System must achieve 92% accuracy for content analysis",
+        "category": "Quality Requirements",
+        "priority": "Medium",
+        "source": "Annotation Workflow Guide, Page 24",
+        "domain": "Data Classification",
+        "business_impact": "Ensures compliance standards",
+        "stakeholder": "Michael Chen, Process Engineer",
+        "tags": [
+          "accuracy",
+          "review",
+          "specification"
+        ]
+      },
+      {
+        "requirement_id": "req_483",
+        "title": "Quality Standard E",
+        "snippet": "Data processing must handle 5823 records daily",
+        "category": "Quality Requirements",
+        "priority": "High",
+        "source": "Quality Standards Handbook v2.1, Page 5",
+        "domain": "Text Analysis",
+        "business_impact": "Ensures compliance standards",
+        "stakeholder": "Kevin Wang, Analytics Manager",
+        "tags": [
+          "quality",
+          "analysis",
+          "specification"
+        ]
+      },
+      {
+        "requirement_id": "req_854",
+        "title": "Quality Standard F",
+        "snippet": "Validation accuracy target: 95% for standard",
+        "category": "Quality Requirements",
+        "priority": "Medium",
+        "source": "Annotation Workflow Guide, Page 25",
+        "domain": "Visual Inspection",
+        "business_impact": "Ensures quality standards",
+        "stakeholder": "Robert Taylor, Operations Specialist",
+        "tags": [
+          "performance",
+          "validation",
+          "guideline"
+        ]
+      },
+      {
+        "requirement_id": "req_102",
+        "title": "Quality Standard G",
+        "snippet": "Quality scores must maintain 93% consistency",
+        "category": "Quality Requirements",
+        "priority": "Medium",
+        "source": "Content Review Standards, Page 20",
+        "domain": "Text Analysis",
+        "business_impact": "Ensures accuracy standards",
+        "stakeholder": "Daniel Miller, Operations Specialist",
+        "tags": [
+          "standard",
+          "analysis",
+          "threshold"
+        ]
+      },
+      {
+        "requirement_id": "req_233",
+        "title": "Quality Standard H",
+        "snippet": "Error rates should remain below 3.6132033459728503%",
+        "category": "Quality Requirements",
+        "priority": "Medium",
+        "source": "Process Optimization Guide, Page 46",
+        "domain": "Workflow Management",
+        "business_impact": "Ensures efficiency standards",
+        "stakeholder": "Alex Kim, Data Manager",
+        "tags": [
+          "standard",
+          "processing",
+          "guideline"
+        ]
+      },
+      {
+        "requirement_id": "req_753",
+        "title": "Quality Standard I",
+        "snippet": "Throughput must support 22435 items per day",
+        "category": "Quality Requirements",
+        "priority": "Critical",
+        "source": "Quality Standards Handbook v2.1, Page 14",
+        "domain": "Pattern Recognition",
+        "business_impact": "Ensures quality standards",
+        "stakeholder": "Jessica Brown, Data Manager",
+        "tags": [
+          "standard",
+          "validation",
+          "requirement"
+        ]
+      },
+      {
+        "requirement_id": "req_350",
+        "title": "Quality Standard J",
+        "snippet": "Data processing must handle 2025 documents daily",
+        "category": "Quality Requirements",
+        "priority": "Medium",
+        "source": "Quality Metrics Framework, Page 31",
+        "domain": "Pattern Recognition",
+        "business_impact": "Ensures quality standards",
+        "stakeholder": "Jessica Brown, Operations Director",
+        "tags": [
+          "standard",
+          "review",
+          "threshold"
+        ]
+      },
+      {
+        "requirement_id": "req_831",
+        "title": "Quality Standard K",
+        "snippet": "Validation accuracy target: 90% for standard",
+        "category": "Quality Requirements",
+        "priority": "Medium",
+        "source": "Content Review Standards, Page 50",
+        "domain": "Process Automation",
+        "business_impact": "Ensures quality standards",
+        "stakeholder": "Michael Chen, Operations Director",
+        "tags": [
+          "quality",
+          "review",
+          "requirement"
+        ]
+      },
+      {
+        "requirement_id": "req_227",
+        "title": "Quality Standard L",
+        "snippet": "Validation accuracy target: 96% for premium",
+        "category": "Quality Requirements",
+        "priority": "High",
+        "source": "Quality Standards Handbook v2.1, Page 42",
+        "domain": "Quality Assessment",
+        "business_impact": "Ensures compliance standards",
+        "stakeholder": "James Anderson, Compliance Officer",
+        "tags": [
+          "performance",
+          "review",
+          "threshold"
+        ]
+      },
+      {
+        "requirement_id": "req_596",
+        "title": "Quality Standard M",
+        "snippet": "System must achieve 98% accuracy for quality assessment",
+        "category": "Quality Requirements",
+        "priority": "Medium",
+        "source": "Classification Requirements Doc, Page 17",
+        "domain": "Visual Inspection",
+        "business_impact": "Ensures quality standards",
+        "stakeholder": "Nicole White, Compliance Officer",
+        "tags": [
+          "accuracy",
+          "analysis",
+          "requirement"
+        ]
+      },
+      {
+        "requirement_id": "req_553",
+        "title": "Quality Standard N",
+        "snippet": "Validation accuracy target: 99% for premium",
+        "category": "Quality Requirements",
+        "priority": "High",
+        "source": "Quality Standards Handbook v2.1, Page 31",
+        "domain": "Workflow Management",
+        "business_impact": "Ensures compliance standards",
+        "stakeholder": "Kevin Wang, Quality Analyst",
+        "tags": [
+          "accuracy",
+          "analysis",
+          "requirement"
+        ]
+      }
+    ],
+    "suggested_filters": {
+      "domains": [
+        "Information Extraction",
+        "Content Moderation",
+        "Data Classification",
+        "Visual Inspection"
+      ],
+      "categories": [
+        "Quality Requirements",
+        "Process Standards",
+        "Performance Metrics"
+      ],
+      "priorities": [
+        "Critical",
+        "High",
+        "Medium"
+      ],
+      "stakeholders": [
+        "Operations Specialist",
+        "Process Lead",
+        "Data Manager"
+      ]
+    }
+  },
+  "sample_requirement_detail": {
+    "requirement_id": "req_2961",
+    "title": "Quality Processing Standard",
+    "exact_text": "System must achieve 92% accuracy for content processing with consistency score >0.83 across all processing types including document analysis, content review, and quality validation",
+    "category": {
+      "name": "Quality Requirements",
+      "number": 1,
+      "priority": "Critical",
+      "color": "#DC2626"
+    },
+    "requirement_type": "Mandatory",
+    "business_impact": "Ensures processing quality meets industry standards and reduces error-related costs",
+    "implementation_complexity": "High",
+    "estimated_effort_hours": 234,
+    "stakeholder_owner": "Robert Taylor, Process Engineer",
+    "target_completion": "Q3 2025",
+    "implementation_status": "Planning",
+    "source_traceability": {
+      "guideline": "Validation Procedures Manual",
+      "page_number": 11,
+      "section": "Quality Standards",
+      "organization": "ScaleUp Technologies",
+      "domain": "Data Validation",
+      "extraction_confidence": 0.8620525642379014,
+      "last_reviewed": "2025-08-23"
+    },
+    "concrete_values": [
+      {
+        "value": "92%",
+        "type": "Accuracy Threshold",
+        "is_target": true,
+        "risk_level": "Critical",
+        "validation_method": "Statistical validation testing"
+      },
+      {
+        "value": "0.89",
+        "type": "Consistency Score",
+        "is_constraint": true,
+        "risk_level": "High",
+        "validation_method": "Cross-validation analysis"
+      }
+    ],
+    "ai_agents_needed": [
+      {
+        "agent_name": "Content Analysis Agent",
+        "current_accuracy": "91.8%",
+        "required_accuracy": "92%",
+        "automation_confidence": 0.8169897513581679,
+        "development_status": "Testing",
+        "estimated_completion": "Q4 2025"
+      }
+    ]
+  },
+  "sample_ai_agents": [
+    {
+      "agent_id": "agent_1",
+      "agent_name": "Content Analysis Agent",
+      "agent_type": "Analysis",
+      "icon": "📄",
+      "primary_capability": "Automated analysis and quality assessment",
+      "current_accuracy": 93.25380732931951,
+      "required_accuracy": 93.87197269960411,
+      "development_status": "Development",
+      "integration_complexity": "Medium",
+      "requirements_coverage": 151,
+      "annual_savings": "$184K",
+      "time_reduction": "71%",
+      "input_formats": [
+        "JSON",
+        "TXT",
+        "CSV"
+      ],
+      "output_formats": [
+        "JSON",
+        "Structured Reports"
+      ],
+      "infrastructure_needs": [
+        "GPU Processing",
+        "High Memory"
+      ],
+      "deployment_timeline": "Q2 2025",
+      "team_contact": "Alex Kim, Technical Lead"
+    },
+    {
+      "agent_id": "agent_2",
+      "agent_name": "Quality Assessment Agent",
+      "agent_type": "Quality",
+      "icon": "🎯",
+      "primary_capability": "Automated quality and quality assessment",
+      "current_accuracy": 90.9048475404676,
+      "required_accuracy": 92.38913691397023,
+      "development_status": "Testing",
+      "integration_complexity": "Medium",
+      "requirements_coverage": 174,
+      "annual_savings": "$268K",
+      "time_reduction": "71%",
+      "input_formats": [
+        "XML",
+        "CSV",
+        "PDF"
+      ],
+      "output_formats": [
+        "JSON",
+        "Structured Reports"
+      ],
+      "infrastructure_needs": [
+        "High Memory",
+        "Cloud Computing"
+      ],
+      "deployment_timeline": "Q2 2025",
+      "team_contact": "Maria Garcia, Technical Lead"
+    },
+    {
+      "agent_id": "agent_3",
+      "agent_name": "Document Processing Agent",
+      "agent_type": "Processing",
+      "icon": "📊",
+      "primary_capability": "Automated processing and quality assessment",
+      "current_accuracy": 88.97118514455687,
+      "required_accuracy": 90.29939052939771,
+      "development_status": "Planning",
+      "integration_complexity": "Medium",
+      "requirements_coverage": 72,
+      "annual_savings": "$322K",
+      "time_reduction": "53%",
+      "input_formats": [
+        "JSON",
+        "PDF",
+        "XML"
+      ],
+      "output_formats": [
+        "JSON",
+        "Structured Reports"
+      ],
+      "infrastructure_needs": [
+        "GPU Processing",
+        "High Memory"
+      ],
+      "deployment_timeline": "Q4 2025",
+      "team_contact": "Emily Thompson, Technical Lead"
+    },
+    {
+      "agent_id": "agent_4",
+      "agent_name": "Pattern Recognition Agent",
+      "agent_type": "Recognition",
+      "icon": "🔍",
+      "primary_capability": "Automated recognition and quality assessment",
+      "current_accuracy": 92.57388096015617,
+      "required_accuracy": 90.41999270675416,
+      "development_status": "Testing",
+      "integration_complexity": "High",
+      "requirements_coverage": 72,
+      "annual_savings": "$306K",
+      "time_reduction": "74%",
+      "input_formats": [
+        "TXT",
+        "PDF",
+        "XML"
+      ],
+      "output_formats": [
+        "JSON",
+        "Structured Reports"
+      ],
+      "infrastructure_needs": [
+        "Fast Storage",
+        "GPU Processing"
+      ],
+      "deployment_timeline": "Q3 2025",
+      "team_contact": "Chris Lee, Technical Lead"
+    },
+    {
+      "agent_id": "agent_5",
+      "agent_name": "Workflow Automation Agent",
+      "agent_type": "Automation",
+      "icon": "⚡",
+      "primary_capability": "Automated automation and quality assessment",
+      "current_accuracy": 88.14162897785586,
+      "required_accuracy": 91.24454750585643,
+      "development_status": "Testing",
+      "integration_complexity": "High",
+      "requirements_coverage": 63,
+      "annual_savings": "$315K",
+      "time_reduction": "66%",
+      "input_formats": [
+        "JSON",
+        "PDF",
+        "XML"
+      ],
+      "output_formats": [
+        "JSON",
+        "Structured Reports"
+      ],
+      "infrastructure_needs": [
+        "Cloud Computing",
+        "High Memory"
+      ],
+      "deployment_timeline": "Q2 2025",
+      "team_contact": "Maria Garcia, Technical Lead"
+    }
+  ],
+  "anonymized_categories": [
+    {
+      "name": "Quality Requirements",
+      "description": "Standards and thresholds for acceptable work quality",
+      "examples": [
+        "90%+ accuracy targets",
+        "Consistency thresholds",
+        "Error rate limits"
+      ],
+      "safe_to_show": true
+    },
+    {
+      "name": "Process Standards",
+      "description": "Step-by-step procedures and workflows",
+      "examples": [
+        "Multi-stage validation",
+        "Sequential processing",
+        "Quality checkpoints"
+      ],
+      "safe_to_show": true
+    },
+    {
+      "name": "Performance Metrics",
+      "description": "Measurable indicators of system performance",
+      "examples": [
+        "Response time targets",
+        "Throughput requirements",
+        "Availability standards"
+      ],
+      "safe_to_show": true
+    }
+  ],
+  "design_safe_examples": {
+    "accuracy_values": [
+      "88%",
+      "92%",
+      "95%",
+      "97%"
+    ],
+    "time_values": [
+      "2 seconds",
+      "5 minutes",
+      "1 hour",
+      "1 day"
+    ],
+    "cost_values": [
+      "$50K",
+      "$150K",
+      "$300K",
+      "$500K"
+    ],
+    "volume_values": [
+      "1K/day",
+      "10K/month",
+      "50K/week"
+    ],
+    "generic_terms": [
+      "processing",
+      "analysis",
+      "validation",
+      "review",
+      "assessment"
+    ]
+  }
+}

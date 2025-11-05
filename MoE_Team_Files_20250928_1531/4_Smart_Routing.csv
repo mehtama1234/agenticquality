@@ -1,0 +1,6 @@
+Situation,Confidence Level,Who Handles It,Why This Approach,Human Role
+"Clear validation rule: ""Must achieve 95% accuracy""",High (87%),AI does it automatically,Validation expert is very good at this,Human just reviews final result
+"Compliance mention: ""Follow ISO standards""",Medium (72%),AI + Human work together,"AI finds the pattern, human confirms it applies",Human validates AI finding and adds context
+"Hidden agent: ""System monitors for outliers""",Low (30%),"Human leads, AI helps","AI often misses these, human expertise needed","Human identifies pattern, AI provides similar examples"
+"Training requirement: ""Qualified staff only""",Very Low (40%),"Human leads, AI helps",Training requirements often hidden in workflows,"Human interprets workflow, AI suggests related patterns"
+New domain we have not seen before,Unknown,"Human first, then build AI expertise",AI has no experience with this domain yet,Human teaches AI what to look for

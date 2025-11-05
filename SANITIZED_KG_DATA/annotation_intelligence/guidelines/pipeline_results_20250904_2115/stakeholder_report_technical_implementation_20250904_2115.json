@@ -1,0 +1,43 @@
+{
+  "report_type": "Technical Implementation",
+  "created_at": "2025-09-04T21:15:27.778456",
+  "audience": "Engineering teams and architects",
+  "architecture_requirements": {
+    "total_requirements": 30,
+    "category_breakdown": [
+      {
+        "category": "7. Compliance & Constraints",
+        "count": 15,
+        "percentage": 50.0,
+        "priority": "Critical",
+        "frequency_label": "Very High"
+      },
+      {
+        "category": "9. AI Agent Requirements",
+        "count": 15,
+        "percentage": 50.0,
+        "priority": "Critical",
+        "frequency_label": "Very High"
+      }
+    ],
+    "priority_distribution": {
+      "Critical": 30
+    },
+    "knowledge_graph_stats": {
+      "total_nodes": 68,
+      "total_relationships": 30,
+      "uncategorized_nodes": 0
+    }
+  },
+  "implementation_plan": {
+    "phase_1": "Critical categories implementation (6 months)",
+    "phase_2": "High priority features deployment (6 months)",
+    "phase_3": "Comprehensive platform rollout (6 months)",
+    "total_timeline": "18 months end-to-end"
+  },
+  "technical_specs": {
+    "ai_agents_required": 15,
+    "integration_points": 0,
+    "data_processing_volume": "30 requirements with full traceability"
+  }
+}

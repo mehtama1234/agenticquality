@@ -1,0 +1,109 @@
+{
+  "ai_agent_requirements": [
+    {
+      "agent_type": "pii_detection_agent",
+      "domain": "data_annotation_pii",
+      "purpose": "automated_pre_annotation",
+      "accuracy_target": 0.85,
+      "speed_multiplier": 3.0,
+      "complexity": "medium",
+      "integration_points": [
+        "pre_annotation",
+        "quality_assistance"
+      ]
+    },
+    {
+      "agent_type": "quality_scoring_agent",
+      "domain": "data_annotation_pii",
+      "purpose": "real_time_quality_monitoring",
+      "thresholds": [
+        70.0,
+        95.0
+      ],
+      "alert_mechanisms": [
+        "red_yellow_green",
+        "email_notifications"
+      ],
+      "sampling_rate": 0.2
+    },
+    {
+      "agent_type": "consistency_agent",
+      "domain": "data_annotation_pii",
+      "purpose": "inter_annotator_agreement",
+      "disagreement_detection": true,
+      "guideline_routing": true,
+      "learning_capability": true
+    }
+  ],
+  "human_role_requirements": [
+    {
+      "role_type": "senior_qa_validator",
+      "domain": "data_annotation_pii",
+      "experience_required": "2_years_plus",
+      "responsibilities": [
+        "final_quality_authority",
+        "guideline_decisions",
+        "batch_approval"
+      ],
+      "skills": [
+        "privacy_law",
+        "statistical_analysis",
+        "team_management"
+      ]
+    },
+    {
+      "role_type": "annotation_accuracy_specialist",
+      "domain": "data_annotation_pii",
+      "focus": "character_level_precision",
+      "validation_tasks": [
+        "position_verification",
+        "redaction_testing"
+      ],
+      "tools": [
+        "character_counting",
+        "redaction_preview"
+      ]
+    }
+  ],
+  "operational_patterns": [
+    {
+      "pattern_type": "team_scaling",
+      "domain": "data_annotation_pii",
+      "phase_requirements": {
+        "pilot": {
+          "annotators": "2-3",
+          "qa_ratio": 0.5,
+          "texts": 100
+        },
+        "benchmark": {
+          "annotators": "5-10",
+          "qa_ratio": 0.2,
+          "texts": 1000
+        },
+        "production": {
+          "annotators": "20-30",
+          "qa_ratio": 0.1,
+          "texts": "10000+"
+        }
+      },
+      "quality_gates": [
+        "70_percent_language",
+        "95_percent_accuracy"
+      ],
+      "automation_potential": 0.7
+    },
+    {
+      "pattern_type": "compensation_structure",
+      "domain": "data_annotation_pii",
+      "pay_ranges": {
+        "annotators": "$15-20/hour",
+        "qa_reviewers": "$20-25/hour",
+        "coordinators": "$40-50/hour"
+      },
+      "productivity_targets": {
+        "texts_per_day": "200-300",
+        "accuracy_minimum": 0.95
+      }
+    }
+  ]
+}

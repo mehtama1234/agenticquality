@@ -1,0 +1,473 @@
+{
+  "figma_dynamic_kg_mockups": {
+    "purpose": "Anonymized mockup data for dynamic KG visualization in Figma",
+    "created_for": "Figma UX Team",
+    "data_safety": "All data is anonymized and safe for public use",
+    "1_real_time_decision_stream": {
+      "title": "Live Decision Stream",
+      "decisions": [
+        {
+          "timestamp": "14:23:45",
+          "agent_id": "router_001",
+          "agent_name": "Document Router",
+          "agent_icon": "🔀",
+          "confidence": 0.96,
+          "confidence_color": "#10B981",
+          "decision_type": "routing",
+          "summary": "Invoice document → OCR Agent",
+          "reasoning_preview": "Document type: Invoice, Quality: High, Language: English",
+          "execution_time_ms": 45,
+          "status": "success",
+          "expandable": true
+        },
+        {
+          "timestamp": "14:23:46",
+          "agent_id": "ocr_001",
+          "agent_name": "OCR Processor",
+          "agent_icon": "📄",
+          "confidence": 0.87,
+          "confidence_color": "#F59E0B",
+          "decision_type": "extraction",
+          "summary": "Extracted: Invoice #INV-2024-1234",
+          "reasoning_preview": "Text clarity: 87%, Confidence below threshold",
+          "execution_time_ms": 1230,
+          "status": "warning",
+          "alert": "Below 90% threshold",
+          "expandable": true
+        },
+        {
+          "timestamp": "14:23:47",
+          "agent_id": "quality_001",
+          "agent_name": "Quality Checker",
+          "agent_icon": "✓",
+          "confidence": 0.91,
+          "confidence_color": "#F59E0B",
+          "decision_type": "quality",
+          "summary": "Escalate to human review",
+          "reasoning_preview": "OCR confidence 87% < 90% required",
+          "execution_time_ms": 120,
+          "status": "escalation",
+          "action_required": true,
+          "expandable": true
+        }
+      ],
+      "stats": {
+        "decisions_per_minute": 127,
+        "average_confidence": 0.91,
+        "escalation_rate": "12%",
+        "processing_time_avg": "485ms"
+      }
+    },
+    "2_pattern_detection_dashboard": {
+      "title": "Pattern Detection & Learning",
+      "time_range": "Last 24 hours",
+      "active_patterns": [
+        {
+          "pattern_id": "pat_001",
+          "type": "error",
+          "icon": "🔴",
+          "name": "OCR Quality Issues",
+          "description": "Recurring failures on scanned documents",
+          "frequency": 34,
+          "affected_agents": [
+            "ocr_001",
+            "ocr_002"
+          ],
+          "confidence": 0.92,
+          "trend": "increasing",
+          "severity": "high",
+          "examples": [
+            {
+              "time": "13:45",
+              "doc": "scan_4521.pdf",
+              "error": "low_quality"
+            },
+            {
+              "time": "14:02",
+              "doc": "scan_4538.pdf",
+              "error": "low_quality"
+            },
+            {
+              "time": "14:18",
+              "doc": "scan_4547.pdf",
+              "error": "low_quality"
+            }
+          ]
+        },
+        {
+          "pattern_id": "pat_002",
+          "type": "escalation",
+          "icon": "⚡",
+          "name": "Medical Image Escalations",
+          "description": "High escalation rate for chest X-rays",
+          "frequency": 56,
+          "affected_agents": [
+            "cv_001",
+            "cv_002",
+            "cv_003"
+          ],
+          "confidence": 0.88,
+          "trend": "stable",
+          "severity": "medium",
+          "avg_confidence_on_escalation": 0.88,
+          "threshold": 0.95
+        },
+        {
+          "pattern_id": "pat_003",
+          "type": "performance",
+          "icon": "🐌",
+          "name": "Processing Bottleneck",
+          "description": "Slow processing on large documents",
+          "frequency": 23,
+          "affected_agents": [
+            "nlp_001"
+          ],
+          "avg_processing_time": 8750,
+          "threshold": 5000,
+          "trend": "improving",
+          "severity": "medium"
+        }
+      ],
+      "pattern_timeline": {
+        "hours": [
+          "9am",
+          "12pm",
+          "3pm",
+          "6pm",
+          "9pm"
+        ],
+        "data": {
+          "error": [
+            2,
+            5,
+            8,
+            12,
+            7
+          ],
+          "escalation": [
+            8,
+            12,
+            15,
+            10,
+            11
+          ],
+          "performance": [
+            1,
+            3,
+            7,
+            9,
+            3
+          ]
+        }
+      },
+      "learning_outcomes": [
+        {
+          "outcome_id": "learn_001",
+          "icon": "💡",
+          "insight": "Scanned document quality directly impacts OCR accuracy",
+          "impact": "34 failed extractions could be prevented",
+          "recommendation": "Add image enhancement preprocessing step",
+          "expected_improvement": "25% error reduction",
+          "confidence": "high",
+          "risk": "low",
+          "implementation_time": "2 days",
+          "affected_agents": [
+            "ocr_001",
+            "ocr_002"
+          ]
+        },
+        {
+          "outcome_id": "learn_002",
+          "icon": "📊",
+          "insight": "Medical image confidence threshold too high for current model",
+          "impact": "56 unnecessary escalations in 24h",
+          "recommendation": "Lower threshold from 95% to 92% for validated cases",
+          "expected_improvement": "40% reduction in escalations",
+          "confidence": "medium",
+          "risk": "medium",
+          "requires_validation": true
+        }
+      ]
+    },
+    "3_decision_explainability": {
+      "decision_id": "dec_789xyz",
+      "timestamp": "2024-09-05 14:23:46",
+      "decision_chain": [
+        {
+          "step": 1,
+          "agent": "router_001",
+          "agent_name": "Document Router",
+          "confidence": 0.96,
+          "action": "Route to OCR",
+          "duration": "45ms"
+        },
+        {
+          "step": 2,
+          "agent": "ocr_001",
+          "agent_name": "OCR Processor",
+          "confidence": 0.87,
+          "action": "Extract text",
+          "duration": "1,230ms"
+        },
+        {
+          "step": 3,
+          "agent": "quality_001",
+          "agent_name": "Quality Checker",
+          "confidence": 0.91,
+          "action": "Escalate",
+          "duration": "120ms"
+        }
+      ],
+      "reasoning_chain": [
+        "Document received: PDF format, 2.4MB size",
+        "Document type detection: Invoice (confidence: 96%)",
+        "Quality assessment: Scanned document, 300 DPI",
+        "Language detection: English (confidence: 99%)",
+        "Routing decision: Send to OCR_001 for text extraction",
+        "OCR processing: Extracted 847 characters",
+        "Text clarity score: 87% (below 90% threshold)",
+        "Key fields extracted: Invoice number, date, amount",
+        "Confidence calculation based on clarity and completeness",
+        "Quality check: 87% < 90% threshold",
+        "Escalation protocol triggered for human review"
+      ],
+      "related_requirements": [
+        {
+          "req_id": "req_ocr_001",
+          "title": "OCR Accuracy Threshold",
+          "text": "OCR extraction must achieve 90% confidence for automatic processing",
+          "source": "Document_Processing_Guidelines.pdf, Page 7",
+          "category": "Quality Requirements",
+          "priority": "high"
+        }
+      ],
+      "performance_metrics": {
+        "total_execution_time": "1,395ms",
+        "cpu_utilization": "45%",
+        "memory_usage": "512MB",
+        "api_calls": 3,
+        "cache_hits": 2
+      },
+      "available_actions": [
+        "Override Decision",
+        "Adjust Threshold",
+        "Flag as Edge Case",
+        "Download Full Report"
+      ]
+    },
+    "4_agent_performance_cards": [
+      {
+        "agent_id": "cv_001",
+        "agent_name": "Medical Image Analyzer",
+        "agent_type": "Computer Vision",
+        "icon": "👁️",
+        "status": "active",
+        "status_color": "#10B981",
+        "performance": {
+          "current_accuracy": 94.2,
+          "target_accuracy": 95.0,
+          "trend": "improving",
+          "trend_icon": "↗️",
+          "decisions_today": 487,
+          "decisions_total": 15234
+        },
+        "confidence_breakdown": {
+          "high_confidence_95_plus": 68,
+          "medium_confidence_85_95": 24,
+          "low_confidence_below_85": 8
+        },
+        "alerts": [
+          {
+            "type": "warning",
+            "message": "Accuracy trending below target",
+            "severity": "medium"
+          }
+        ],
+        "recent_patterns": [
+          "High escalation rate on chest X-rays"
+        ],
+        "last_updated": "2 minutes ago"
+      },
+      {
+        "agent_id": "nlp_001",
+        "agent_name": "Text Analyzer",
+        "agent_type": "Natural Language",
+        "icon": "💬",
+        "status": "active",
+        "status_color": "#10B981",
+        "performance": {
+          "current_accuracy": 96.8,
+          "target_accuracy": 94.0,
+          "trend": "stable",
+          "trend_icon": "→",
+          "decisions_today": 892,
+          "decisions_total": 28451
+        },
+        "confidence_breakdown": {
+          "high_confidence_95_plus": 82,
+          "medium_confidence_85_95": 15,
+          "low_confidence_below_85": 3
+        },
+        "alerts": [],
+        "recent_patterns": [
+          "Processing delays on documents >100 pages"
+        ],
+        "last_updated": "5 minutes ago"
+      }
+    ],
+    "5_learning_center_actions": {
+      "pending_actions": [
+        {
+          "action_id": "act_001",
+          "priority": "high",
+          "title": "Adjust Medical Image Confidence Threshold",
+          "description": "Lower threshold from 95% to 92% for chest X-ray classification",
+          "impact": {
+            "escalation_reduction": "40%",
+            "time_savings": "2 hours/day",
+            "affected_decisions": "~120/day"
+          },
+          "risk_assessment": {
+            "level": "medium",
+            "description": "Slight increase in false positives possible",
+            "mitigation": "Monitor closely for 1 week"
+          },
+          "evidence": {
+            "pattern_frequency": 56,
+            "confidence_gap": "3%",
+            "human_validation_rate": "98% correct"
+          },
+          "actions": [
+            "Apply Now",
+            "Test First",
+            "Schedule",
+            "Reject"
+          ]
+        },
+        {
+          "action_id": "act_002",
+          "priority": "medium",
+          "title": "Implement OCR Preprocessing",
+          "description": "Add image enhancement for scanned documents",
+          "impact": {
+            "error_reduction": "25%",
+            "quality_improvement": "15%",
+            "affected_decisions": "~80/day"
+          },
+          "risk_assessment": {
+            "level": "low",
+            "description": "Minimal risk, adds 200ms processing",
+            "mitigation": "None required"
+          },
+          "implementation": {
+            "effort": "2 days",
+            "team": "ML Engineering",
+            "dependencies": [
+              "Image processing library update"
+            ]
+          },
+          "actions": [
+            "Approve",
+            "Request Details",
+            "Defer"
+          ]
+        }
+      ],
+      "applied_learnings": [
+        {
+          "learning_id": "applied_001",
+          "applied_date": "3 days ago",
+          "title": "NLP Confidence Adjustment",
+          "result": "23% reduction in false escalations",
+          "status": "success",
+          "metrics_before": {
+            "escalation_rate": "18%",
+            "accuracy": "94.1%"
+          },
+          "metrics_after": {
+            "escalation_rate": "13.8%",
+            "accuracy": "94.3%"
+          }
+        }
+      ]
+    },
+    "6_edge_cases_explorer": {
+      "new_edge_cases": [
+        {
+          "case_id": "edge_001",
+          "icon": "🔍",
+          "title": "Rotated Invoice Scans",
+          "frequency": 23,
+          "success_rate": 12,
+          "description": "Invoices scanned at 90° or 180° rotation",
+          "example": "Invoice appears sideways or upside down",
+          "current_handling": "Auto-escalate to human",
+          "proposed_solution": "Add rotation detection preprocessing",
+          "effort": "1 week",
+          "priority": "medium"
+        },
+        {
+          "case_id": "edge_002",
+          "icon": "🌐",
+          "title": "Multi-column Financial Reports",
+          "frequency": 15,
+          "success_rate": 34,
+          "description": "Complex table layouts with nested columns",
+          "example": "Quarterly reports with 5+ columns",
+          "current_handling": "Partial extraction only",
+          "proposed_solution": "Implement table detection model",
+          "effort": "2 weeks",
+          "priority": "high"
+        }
+      ],
+      "resolution_strategies": {
+        "automated": 45,
+        "semi_automated": 32,
+        "manual_only": 23
+      }
+    },
+    "navigation_structure": {
+      "primary_nav": [
+        {
+          "name": "Decision Stream",
+          "icon": "📊",
+          "badge": "LIVE"
+        },
+        {
+          "name": "Pattern Detection",
+          "icon": "🔍",
+          "badge": "3"
+        },
+        {
+          "name": "Agent Performance",
+          "icon": "🤖",
+          "badge": null
+        },
+        {
+          "name": "Learning Center",
+          "icon": "🧠",
+          "badge": "2"
+        },
+        {
+          "name": "Edge Cases",
+          "icon": "⚡",
+          "badge": "5"
+        }
+      ],
+      "quick_actions": [
+        {
+          "action": "Apply Learnings",
+          "count": 2
+        },
+        {
+          "action": "Review Escalations",
+          "count": 12
+        },
+        {
+          "action": "Adjust Thresholds",
+          "count": 3
+        }
+      ]
+    }
+  }
+}
